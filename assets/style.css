@@ -126,3 +126,6 @@ footer.site { margin-top: 2.5rem; font-size: .82rem; color: var(--muted); }
 .privbar { background: var(--imp-bg); color: var(--imp-bar); border-bottom: 1px solid var(--imp-bar); text-align: center; font-size: .78rem; font-weight: 700; padding: 5px 10px; letter-spacing: .05em; }
 .card ul.links { list-style: none; padding: 0; margin: 8px 0 0; font-size: .95rem; }
 .card ul.links li { margin: .25rem 0; }
+
+/* landing page: one course per row; listed from the bottom up: S4 at the bottom, then S5, SQL on top */
+.cards.stack-up { grid-template-columns: 1fr; gap: 22px; }
