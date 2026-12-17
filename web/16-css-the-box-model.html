@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Box Model — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — The Box Model">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details open><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html" class="active" aria-current="page"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 2 · CSS</p><h1>The Box Model</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#padding-and-margin">Padding and margin</a></li><li><a href="#borders">Borders</a></li><li><a href="#width-and-the-real-size-of-a-box">Width and the real size of a box</a></li><li><a href="#centering-and-shadows">Centering and shadows</a></li></ul></nav><p>For the browser, <strong>every element is a rectangular box</strong>. To control the size and the spacing of the elements, you must understand the layers of this box.</p>
+<div class="codeblock"><pre><code>+------------------------- margin -------------------------+
+|   +--------------------- border -------------------+    |
+|   |   +----------------- padding ---------------+  |    |
+|   |   |                                         |  |    |
+|   |   |             CONTENT                     |  |    |
+|   |   |        (text, image…)                 |  |    |
+|   |   +-----------------------------------------+  |    |
+|   +-------------------------------------------------+    |
++----------------------------------------------------------+</code></pre></div>
+<div class="tablewrap"><table><thead><tr><th>Layer</th><th>Role</th><th>Property</th></tr></thead><tbody><tr><td><strong>Content</strong></td><td>The text or image itself</td><td><code>width</code>, <code>height</code></td></tr><tr><td><strong>Padding</strong></td><td>The space <strong>inside</strong> the box, between the content and the border</td><td><code>padding</code></td></tr><tr><td><strong>Border</strong></td><td>The line around the padding</td><td><code>border</code></td></tr><tr><td><strong>Margin</strong></td><td>The space <strong>outside</strong> the box, between this box and its neighbours</td><td><code>margin</code></td></tr></tbody></table></div>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.box</span> {
+    <span class="tb">width</span>: <span class="tn">200px</span>;
+    <span class="tb">padding</span>: <span class="tn">20px</span>;
+    <span class="tb">border</span>: <span class="tn">4px</span> solid <span class="tn">#2e75b6</span>;
+    <span class="tb">margin</span>: <span class="tn">30px</span>;
+    <span class="tb">background-color</span>: <span class="tn">#e8f1fa</span>;
+  }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"box"</span>&gt;A box with padding, a border and a margin.&lt;/<span class="tk">div</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .box {
+    width: 200px;
+    padding: 20px;
+    border: 4px solid #2e75b6;
+    margin: 30px;
+    background-color: #e8f1fa;
+  }
+</style>
+<div class=&quot;box&quot;>A box with padding, a border and a margin.</div></body></html>" title="Result of the example" loading="lazy" style="height:190px"></iframe></div></div>
+<h2 id="padding-and-margin">Padding and margin</h2>
+<p>You can give one value (all the sides), or several values:</p>
+<div class="tablewrap"><table><thead><tr><th>Syntax</th><th>Meaning</th></tr></thead><tbody><tr><td><code>padding: 10px;</code></td><td>the 4 sides: 10px</td></tr><tr><td><code>padding: 10px 20px;</code></td><td>top and bottom 10px, <strong>left and right 20px</strong></td></tr><tr><td><code>padding: 5px 10px 15px 20px;</code></td><td>top, right, bottom, left (clockwise, starting at the top)</td></tr><tr><td><code>margin-left: 30px;</code></td><td>only one side (<code>-top</code>, <code>-right</code>, <code>-bottom</code>, <code>-left</code>)</td></tr></tbody></table></div>
+<h2 id="borders">Borders</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.b1</span> { <span class="tb">border</span>: <span class="tn">2px</span> solid black; <span class="tb">padding</span>: <span class="tn">6px</span>; <span class="tb">margin-bottom</span>: <span class="tn">8px</span>; }
+  <span class="tb">.b2</span> { <span class="tb">border</span>: <span class="tn">3px</span> dashed crimson; <span class="tb">border-radius</span>: <span class="tn">12px</span>; <span class="tb">padding</span>: <span class="tn">6px</span>; <span class="tb">margin-bottom</span>: <span class="tn">8px</span>; }
+  <span class="tb">.b3</span> { <span class="tb">border-bottom</span>: <span class="tn">4px</span> double teal; <span class="tb">padding</span>: <span class="tn">6px</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"b1"</span>&gt;solid&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"b2"</span>&gt;dashed with rounded corners&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"b3"</span>&gt;only a bottom border&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .b1 { border: 2px solid black; padding: 6px; margin-bottom: 8px; }
+  .b2 { border: 3px dashed crimson; border-radius: 12px; padding: 6px; margin-bottom: 8px; }
+  .b3 { border-bottom: 4px double teal; padding: 6px; }
+</style>
+<p class=&quot;b1&quot;>solid</p>
+<p class=&quot;b2&quot;>dashed with rounded corners</p>
+<p class=&quot;b3&quot;>only a bottom border</p></body></html>" title="Result of the example" loading="lazy" style="height:190px"></iframe></div></div>
+<p>The shorthand <code>border: 2px solid black;</code> means <strong>width, style, color</strong>. Frequent styles: <code>solid</code>, <code>dashed</code>, <code>dotted</code>, <code>double</code>, <code>none</code>.</p>
+<h2 id="width-and-the-real-size-of-a-box">Width and the real size of a box</h2>
+<p>By default, <code>width</code> is only the width of the <strong>content</strong>: the padding and the border are <strong>added</strong> to it. A box with <code>width: 200px</code>, <code>padding: 20px</code> and a border of 4px is really <strong>248px</strong> wide. It is a common source of surprises!</p>
+<div class="codeblock"><pre><code>* {
+  <span class="tb">box-sizing</span>: border-box;
+}</code></pre></div>
+<p>With <code>box-sizing: border-box</code>, <code>width</code> includes the padding and the border: the box is exactly 200px wide. Add this rule at the top of all your style sheets.</p>
+<h2 id="centering-and-shadows">Centering and shadows</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.card</span> {
+    <span class="tb">width</span>: <span class="tn">220px</span>;
+    <span class="tb">margin</span>: <span class="tn">10px</span> auto;
+    <span class="tb">padding</span>: <span class="tn">14px</span>;
+    <span class="tb">border-radius</span>: <span class="tn">10px</span>;
+    <span class="tb">background</span>: white;
+    <span class="tb">box-shadow</span>: <span class="tn">0</span> <span class="tn">3px</span> <span class="tn">10px</span> rgba(<span class="tn">0</span>, <span class="tn">0</span>, <span class="tn">0</span>, <span class="tn">0.3</span>);
+  }
+  <span class="tk">body</span> { <span class="tb">background</span>: <span class="tn">#eef2f6</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"card"</span>&gt;A centered card with a shadow.&lt;/<span class="tk">div</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .card {
+    width: 220px;
+    margin: 10px auto;
+    padding: 14px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  }
+  body { background: #eef2f6; }
+</style>
+<div class=&quot;card&quot;>A centered card with a shadow.</div></body></html>" title="Result of the example" loading="lazy" style="height:130px"></iframe></div></div>
+<ul><li><code>margin: 0 auto;</code> <strong>centers a block horizontally</strong> (it needs a <code>width</code>).</li><li><code>border-radius</code> rounds the corners.</li><li><code>box-shadow: x y blur color</code> adds a shadow.</li><li>Margins of two vertical neighbours can <strong>collapse</strong> into one: the larger of the two is used.</li></ul>
+<div class="pager"><a class="prev" href="15-css-exercises-2-4.html" rel="prev"><small>← Previous</small>Exercises (2/4)</a><a class="next" href="17-css-exercises-3-4.html" rel="next"><small>Next →</small>Exercises (3/4)</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

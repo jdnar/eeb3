@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introduction to HTML — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Introduction to HTML">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html" class="active" aria-current="page"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 1 · HTML</p><h1>Introduction to HTML</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#html-and-css">HTML and CSS</a></li><li><a href="#your-first-web-page">Your first web page</a></li><li><a href="#how-does-a-browser-show-a-page">How does a browser show a page?</a></li><li><a href="#tags-elements-and-attributes">Tags, elements and attributes</a></li></ul></nav><p><strong>HTML</strong> (HyperText Markup Language) is the language used to describe the content of a web page. It is not a programming language: it does not calculate anything. It <strong>marks up</strong> a text to tell the browser what each part is: a title, a paragraph, a list, a link, an image…</p>
+<h2 id="html-and-css">HTML and CSS</h2>
+<div class="tablewrap"><table><thead><tr><th>Language</th><th>Role</th><th>Example</th></tr></thead><tbody><tr><td>HTML</td><td>Structure and content</td><td>This is a title, this is a paragraph, this is a link</td></tr><tr><td>CSS</td><td>Appearance</td><td>The title is blue and centered, the text uses a big font</td></tr></tbody></table></div>
+<p>You will learn HTML first. Without CSS a page looks very plain, but it is already complete and readable: that is the point of separating content (HTML) from appearance (CSS).</p>
+<h2 id="your-first-web-page">Your first web page</h2>
+<ol><li>Create a folder named <code>web-course</code>.</li><li>Open your text editor and create a new file. Save it as <code>index.html</code> in that folder.</li><li>Type the code below.</li><li>Double-click the file (or drag it into the browser) to open it.</li></ol>
+<div class="demo"><div class="codeblock"><pre><code><span class="tc">&lt;!DOCTYPE html&gt;</span>
+&lt;<span class="tk">html</span> <span class="tb">lang</span>=<span class="ts">"en"</span>&gt;
+&lt;<span class="tk">head</span>&gt;
+  &lt;<span class="tk">meta</span> <span class="tb">charset</span>=<span class="ts">"utf-8"</span>&gt;
+  &lt;<span class="tk">title</span>&gt;My first page&lt;/<span class="tk">title</span>&gt;
+&lt;/<span class="tk">head</span>&gt;
+&lt;<span class="tk">body</span>&gt;
+  &lt;<span class="tk">h1</span>&gt;Hello, world!&lt;/<span class="tk">h1</span>&gt;
+  &lt;<span class="tk">p</span>&gt;This is my first web page.&lt;/<span class="tk">p</span>&gt;
+&lt;/<span class="tk">body</span>&gt;
+&lt;/<span class="tk">html</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html>
+<html lang=&quot;en&quot;>
+<head>
+  <meta charset=&quot;utf-8&quot;>
+  <title>My first page</title>
+</head>
+<body>
+  <h1>Hello, world!</h1>
+  <p>This is my first web page.</p>
+</body>
+</html>" title="Result of the example" loading="lazy" style="height:110px"></iframe></div></div>
+<p>The title <em>My first page</em> appears in the <strong>tab</strong> of the browser, and everything inside <code>&lt;body&gt;</code> appears in the page itself.</p>
+<div class="callout tip"><strong>Tip:</strong> The file name <code>index.html</code> is special: web servers show it automatically when someone visits a folder. Use it for the home page of your site.</div>
+<h2 id="how-does-a-browser-show-a-page">How does a browser show a page?</h2>
+<ol><li>You type an address (or open a file). The browser asks for the HTML file.</li><li>The browser <strong>reads</strong> the HTML code from top to bottom.</li><li>For every tag, it builds the matching element: title, paragraph, image…</li><li>It then <strong>displays</strong> the result on the screen.</li></ol>
+<p>If the page uses images or a style sheet, the browser asks for those files too. If you make a mistake, the browser does not show an error message: it tries to guess what you meant. That is why it is important to test often.</p>
+<h2 id="tags-elements-and-attributes">Tags, elements and attributes</h2>
+<p>Most HTML elements have an <strong>opening tag</strong>, a <strong>content</strong> and a <strong>closing tag</strong>. Tags are written between <code>&lt;</code> and <code>&gt;</code>; the closing tag has a slash.</p>
+<div class="codeblock"><pre><code>&lt;tag&gt;content&lt;/tag&gt;        &lt;p&gt;Hello&lt;/p&gt;</code></pre></div>
+<p>Some tags have <strong>attributes</strong> that give more information. An attribute has a name and a value in quotes, and is written in the opening tag.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"https://www.wikipedia.org"</span> <span class="tb">target</span>=<span class="ts">"_blank"</span>&gt;Visit Wikipedia&lt;/<span class="tk">a</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><a href=&quot;https://www.wikipedia.org&quot; target=&quot;_blank&quot;>Visit Wikipedia</a></body></html>" title="Result of the example" loading="lazy" style="height:60px"></iframe></div></div>
+<p>Here <code>a</code> is the tag, <code>href</code> and <code>target</code> are attributes, and <em>Visit Wikipedia</em> is the content. You will meet the details in the next pages.</p>
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>Start here</a><a class="next" href="02-html-html-structure.html" rel="next"><small>Next →</small>HTML Structure</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

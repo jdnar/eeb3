@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introduction to CSS — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Introduction to CSS">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details open><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html" class="active" aria-current="page"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 2 · CSS</p><h1>Introduction to CSS</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#a-css-rule">A CSS rule</a></li><li><a href="#three-ways-to-add-css">Three ways to add CSS</a></li><li><a href="#linking-an-external-style-sheet">Linking an external style sheet</a></li><li><a href="#inheritance-and-the-cascade">Inheritance and the cascade</a></li></ul></nav><p><strong>CSS</strong> (Cascading Style Sheets) describes the <strong>appearance</strong> of the HTML elements: colors, fonts, sizes, spacing, position… The HTML stays the same; the CSS dresses it.</p>
+<h2 id="a-css-rule">A CSS rule</h2>
+<p>CSS is made of <strong>rules</strong>. Each rule says: <em>select these elements and apply these styles</em>.</p>
+<div class="codeblock"><pre><code><span class="tk">selector</span> {
+  <span class="tb">property</span>: value;
+  <span class="tb">property</span>: value;
+}</code></pre></div>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tk">h1</span> {
+    <span class="tb">color</span>: darkblue;
+    <span class="tb">text-align</span>: center;
+  }
+  <span class="tk">p</span> {
+    <span class="tb">font-family</span>: Arial, sans-serif;
+    <span class="tb">color</span>: gray;
+  }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">h1</span>&gt;A styled title&lt;/<span class="tk">h1</span>&gt;
+&lt;<span class="tk">p</span>&gt;A styled paragraph.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  h1 {
+    color: darkblue;
+    text-align: center;
+  }
+  p {
+    font-family: Arial, sans-serif;
+    color: gray;
+  }
+</style>
+<h1>A styled title</h1>
+<p>A styled paragraph.</p></body></html>" title="Result of the example" loading="lazy" style="height:140px"></iframe></div></div>
+<ul><li>The <strong>selector</strong> (<code>h1</code>) tells which elements are concerned.</li><li>Each <strong>declaration</strong> is a pair <code>property: value;</code> between curly braces.</li><li>Every declaration ends with a <strong>semicolon</strong>.</li><li>Comments are written <code>/* like this */</code>.</li></ul>
+<h2 id="three-ways-to-add-css">Three ways to add CSS</h2>
+<div class="tablewrap"><table><thead><tr><th>Way</th><th>Example</th><th>Use</th></tr></thead><tbody><tr><td><strong>Inline</strong></td><td><code>&lt;p style="color: red;"&gt;</code></td><td>To avoid: it mixes HTML and CSS and only affects one element</td></tr><tr><td><strong>Internal</strong></td><td><code>&lt;style&gt; … &lt;/style&gt;</code> in the <code>&lt;head&gt;</code></td><td>For a single small page or a quick test</td></tr><tr><td><strong>External</strong></td><td>a file <code>style.css</code> linked with <code>&lt;link&gt;</code></td><td><strong>The best way</strong>: one file can style the whole website</td></tr></tbody></table></div>
+<h2 id="linking-an-external-style-sheet">Linking an external style sheet</h2>
+<ol><li>Create a file named <code>style.css</code> next to your HTML file.</li><li>Link it in the <code>&lt;head&gt;</code> of <strong>every</strong> page:</li></ol>
+<div class="codeblock"><pre><code>&lt;<span class="tk">head</span>&gt;
+  &lt;<span class="tk">meta</span> <span class="tb">charset</span>=<span class="ts">"utf-8"</span>&gt;
+  &lt;<span class="tk">title</span>&gt;My page&lt;/<span class="tk">title</span>&gt;
+  &lt;<span class="tk">link</span> <span class="tb">rel</span>=<span class="ts">"stylesheet"</span> <span class="tb">href</span>=<span class="ts">"style.css"</span>&gt;
+&lt;/<span class="tk">head</span>&gt;</code></pre></div>
+<div class="codeblock"><pre><code><span class="tc">/* style.css */</span>
+<span class="tk">body</span> {
+  <span class="tb">font-family</span>: Arial, sans-serif;
+}</code></pre></div>
+<div class="callout tip"><strong>Tip:</strong> If nothing changes, check three things: you saved <strong>both</strong> files, the path in <code>href</code> is right (<code>style.css</code> or <code>css/style.css</code>) and you refreshed the page (F5 or Ctrl+F5).</div>
+<h2 id="inheritance-and-the-cascade">Inheritance and the cascade</h2>
+<p>Some properties (such as <code>color</code> or <code>font-family</code>) are <strong>inherited</strong>: if you set them on <code>&lt;body&gt;</code>, all the elements inside use them, unless they have their own value.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tk">body</span> { <span class="tb">color</span>: darkgreen; }
+  <span class="tk">h2</span> { <span class="tb">color</span>: crimson; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">h2</span>&gt;This title is red&lt;/<span class="tk">h2</span>&gt;
+&lt;<span class="tk">p</span>&gt;This paragraph inherits the green of the body.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  body { color: darkgreen; }
+  h2 { color: crimson; }
+</style>
+<h2>This title is red</h2>
+<p>This paragraph inherits the green of the body.</p></body></html>" title="Result of the example" loading="lazy" style="height:120px"></iframe></div></div>
+<p>When two rules conflict for the same element, the <strong>more specific</strong> rule wins; if they are equally specific, the <strong>last one</strong> wins. This is why the language is called <em>Cascading</em> Style Sheets.</p>
+<div class="pager"><a class="prev" href="10-html-project-1-a-personal-website.html" rel="prev"><small>← Previous</small>Project 1: A Personal Website</a><a class="next" href="12-css-selectors.html" rel="next"><small>Next →</small>Selectors</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

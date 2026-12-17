@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exercises (4/4) — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Exercises (4/4)">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details open><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html" class="active" aria-current="page"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 2 · CSS</p><h1>Exercises (4/4)</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#exercise-1-a-horizontal-menu">Exercise 1: a horizontal menu</a></li><li><a href="#exercise-2-three-cards-in-a-row">Exercise 2: three cards in a row</a></li><li><a href="#exercise-3-header-content-and-footer">Exercise 3: header, content and footer</a></li><li><a href="#exercise-4-a-responsive-page">Exercise 4: a responsive page</a></li><li><a href="#exercise-5-a-badge">Exercise 5: a badge</a></li></ul></nav><p>Practise the layout tools. Test your pages by resizing the browser window.</p>
+<h2 id="exercise-1-a-horizontal-menu">Exercise 1: a horizontal menu</h2>
+<div class="codeblock"><pre><code>&lt;<span class="tk">nav</span>&gt;
+  &lt;<span class="tk">ul</span>&gt;
+    &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#"</span>&gt;Home&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+    &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#"</span>&gt;News&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+    &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#"</span>&gt;Team&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+    &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#"</span>&gt;Contact&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+  &lt;/<span class="tk">ul</span>&gt;
+&lt;/<span class="tk">nav</span>&gt;</code></pre></div>
+<div class="tasks"><strong>Your turn</strong><ol><li>Remove the bullets and the default margins of the list, and display the links in a <strong>row</strong> with <code>display: flex</code>.</li><li>Give the menu a dark background, white links with padding, and a lighter background when the mouse is over a link.</li><li>Push the last link (<em>Contact</em>) to the <strong>right</strong> of the bar (hint: <code>margin-left: auto;</code> on the last <code>li</code>).</li></ol></div>
+<h2 id="exercise-2-three-cards-in-a-row">Exercise 2: three cards in a row</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Create a <code>div.cards</code> containing three <code>div.card</code>, each with a title and a short text.</li><li>Display the cards in a row, with a gap of 20px and the same width (<code>flex: 1</code>). Give them the style of the card you made in the previous exercises.</li></ol></div>
+<h2 id="exercise-3-header-content-and-footer">Exercise 3: header, content and footer</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Build a page with a <code>&lt;header&gt;</code>, a <code>&lt;main&gt;</code> split into a <strong>side column</strong> (<code>&lt;aside&gt;</code>, 200px) and a <strong>main column</strong> (<code>&lt;section&gt;</code>, taking the rest of the width), and a <code>&lt;footer&gt;</code>.</li><li>Give each part a different background color, and center the text of the footer.</li></ol></div>
+<h2 id="exercise-4-a-responsive-page">Exercise 4: a responsive page</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Take the page of the previous exercise and make the images flexible with <code>max-width: 100%</code>.</li><li>Add a media query: when the window is <strong>at most 700px wide</strong>, <code>main</code> becomes a column and the <code>aside</code> takes the whole width.</li></ol></div>
+<h2 id="exercise-5-a-badge">Exercise 5: a badge</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Put a red round label <em>New!</em> in the <strong>top-right corner</strong> of one of your cards (use <code>position: relative</code> on the card and <code>position: absolute</code> on the label).</li></ol></div>
+<div class="pager"><a class="prev" href="18-css-layout-with-flexbox.html" rel="prev"><small>← Previous</small>Layout with Flexbox</a><a class="next" href="20-css-project-2-style-the-personal-website.html" rel="next"><small>Next →</small>Project 2: Style the Personal Website</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

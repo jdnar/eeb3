@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout with Flexbox — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Layout with Flexbox">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details open><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html" class="active" aria-current="page"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 2 · CSS</p><h1>Layout with Flexbox</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#block-and-inline-elements">Block and inline elements</a></li><li><a href="#flexbox">Flexbox</a></li><li><a href="#a-horizontal-menu">A horizontal menu</a></li><li><a href="#positioning-a-short-introduction">Positioning (a short introduction)</a></li><li><a href="#a-page-that-adapts-to-small-screens">A page that adapts to small screens</a></li></ul></nav><h2 id="block-and-inline-elements">Block and inline elements</h2>
+<p>By default elements are displayed in one of two ways. The property <code>display</code> changes it.</p>
+<div class="tablewrap"><table><thead><tr><th>Value</th><th>Behavior</th><th>Examples</th></tr></thead><tbody><tr><td><code>block</code></td><td>Starts on a new line and takes <strong>all the width</strong>; width, height and margins work</td><td><code>div</code>, <code>p</code>, <code>h1</code>, <code>ul</code>, <code>section</code></td></tr><tr><td><code>inline</code></td><td>Stays <strong>inside the line of text</strong>; width and height do not work</td><td><code>span</code>, <code>a</code>, <code>strong</code>, <code>img</code></td></tr><tr><td><code>inline-block</code></td><td>Stays in the line <strong>and</strong> accepts width, height and margins</td><td>buttons</td></tr><tr><td><code>none</code></td><td>The element is <strong>not displayed</strong></td><td></td></tr></tbody></table></div>
+<h2 id="flexbox">Flexbox</h2>
+<p><strong>Flexbox</strong> is the modern tool to arrange elements in a row or in a column. You apply <code>display: flex</code> to the <strong>container</strong>, and its direct children become <em>flex items</em>.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.row</span> { <span class="tb">display</span>: flex; <span class="tb">gap</span>: <span class="tn">10px</span>; }
+  <span class="tb">.row</span> <span class="tk">div</span> { <span class="tb">background</span>: <span class="tn">#2e75b6</span>; <span class="tb">color</span>: white; <span class="tb">padding</span>: <span class="tn">14px</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"row"</span>&gt;
+  &lt;<span class="tk">div</span>&gt;One&lt;/<span class="tk">div</span>&gt;
+  &lt;<span class="tk">div</span>&gt;Two&lt;/<span class="tk">div</span>&gt;
+  &lt;<span class="tk">div</span>&gt;Three&lt;/<span class="tk">div</span>&gt;
+&lt;/<span class="tk">div</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .row { display: flex; gap: 10px; }
+  .row div { background: #2e75b6; color: white; padding: 14px; }
+</style>
+<div class=&quot;row&quot;>
+  <div>One</div>
+  <div>Two</div>
+  <div>Three</div>
+</div></body></html>" title="Result of the example" loading="lazy" style="height:90px"></iframe></div></div>
+<h3 id="alignment">Alignment</h3>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.bar</span> { <span class="tb">display</span>: flex; <span class="tb">justify-content</span>: space-between; <span class="tb">align-items</span>: center;
+         <span class="tb">background</span>: <span class="tn">#1f3a5f</span>; <span class="tb">color</span>: white; <span class="tb">padding</span>: <span class="tn">10px</span> <span class="tn">16px</span>; <span class="tb">height</span>: <span class="tn">60px</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"bar"</span>&gt;
+  &lt;<span class="tk">strong</span>&gt;My site&lt;/<span class="tk">strong</span>&gt;
+  &lt;<span class="tk">span</span>&gt;Menu&lt;/<span class="tk">span</span>&gt;
+&lt;/<span class="tk">div</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .bar { display: flex; justify-content: space-between; align-items: center;
+         background: #1f3a5f; color: white; padding: 10px 16px; height: 60px; }
+</style>
+<div class=&quot;bar&quot;>
+  <strong>My site</strong>
+  <span>Menu</span>
+</div></body></html>" title="Result of the example" loading="lazy" style="height:90px"></iframe></div></div>
+<div class="tablewrap"><table><thead><tr><th>Property</th><th>Role</th><th>Values</th></tr></thead><tbody><tr><td><code>flex-direction</code></td><td>Direction of the main axis</td><td><code>row</code> (default), <code>column</code></td></tr><tr><td><code>justify-content</code></td><td>Alignment along the <strong>main</strong> axis</td><td><code>flex-start</code>, <code>center</code>, <code>flex-end</code>, <code>space-between</code>, <code>space-around</code></td></tr><tr><td><code>align-items</code></td><td>Alignment along the <strong>other</strong> axis</td><td><code>stretch</code>, <code>flex-start</code>, <code>center</code>, <code>flex-end</code></td></tr><tr><td><code>gap</code></td><td>Space between the items</td><td><code>10px</code></td></tr><tr><td><code>flex-wrap</code></td><td>Allows the items to go to the next line</td><td><code>nowrap</code>, <code>wrap</code></td></tr></tbody></table></div>
+<h3 id="sharing-the-space">Sharing the space</h3>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.cols</span> { <span class="tb">display</span>: flex; <span class="tb">gap</span>: <span class="tn">10px</span>; }
+  <span class="tb">.cols</span> <span class="tk">div</span> { <span class="tb">padding</span>: <span class="tn">14px</span>; <span class="tb">color</span>: white; }
+  <span class="tb">.side</span> { <span class="tb">background</span>: <span class="tn">#0f8b8d</span>; <span class="tb">width</span>: <span class="tn">100px</span>; }
+  <span class="tb">.main</span> { <span class="tb">background</span>: <span class="tn">#d9822b</span>; <span class="tb">flex</span>: <span class="tn">1</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"cols"</span>&gt;
+  &lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"side"</span>&gt;Side (100px)&lt;/<span class="tk">div</span>&gt;
+  &lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"main"</span>&gt;Main: takes the remaining space (flex: 1)&lt;/<span class="tk">div</span>&gt;
+&lt;/<span class="tk">div</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .cols { display: flex; gap: 10px; }
+  .cols div { padding: 14px; color: white; }
+  .side { background: #0f8b8d; width: 100px; }
+  .main { background: #d9822b; flex: 1; }
+</style>
+<div class=&quot;cols&quot;>
+  <div class=&quot;side&quot;>Side (100px)</div>
+  <div class=&quot;main&quot;>Main: takes the remaining space (flex: 1)</div>
+</div></body></html>" title="Result of the example" loading="lazy" style="height:90px"></iframe></div></div>
+<h2 id="a-horizontal-menu">A horizontal menu</h2>
+<p>The list of links of a menu becomes a row with two small rules.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tk">nav</span> <span class="tk">ul</span> { <span class="tb">display</span>: flex; <span class="tb">gap</span>: <span class="tn">6px</span>; <span class="tb">list-style</span>: none; <span class="tb">margin</span>: <span class="tn">0</span>; <span class="tb">padding</span>: <span class="tn">0</span>; <span class="tb">background</span>: <span class="tn">#1f3a5f</span>; }
+  <span class="tk">nav</span> <span class="tk">a</span> { <span class="tb">display</span>: block; <span class="tb">padding</span>: <span class="tn">10px</span> <span class="tn">16px</span>; <span class="tb">color</span>: white; <span class="tb">text-decoration</span>: none; }
+  <span class="tk">nav</span> <span class="tk">a</span><span class="ts">:hover</span> { <span class="tb">background</span>: <span class="tn">#2e75b6</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">nav</span>&gt;
+  &lt;<span class="tk">ul</span>&gt;
+    &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#"</span>&gt;Home&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+    &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#"</span>&gt;Photos&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+    &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#"</span>&gt;Contact&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+  &lt;/<span class="tk">ul</span>&gt;
+&lt;/<span class="tk">nav</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  nav ul { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; background: #1f3a5f; }
+  nav a { display: block; padding: 10px 16px; color: white; text-decoration: none; }
+  nav a:hover { background: #2e75b6; }
+</style>
+<nav>
+  <ul>
+    <li><a href=&quot;#&quot;>Home</a></li>
+    <li><a href=&quot;#&quot;>Photos</a></li>
+    <li><a href=&quot;#&quot;>Contact</a></li>
+  </ul>
+</nav></body></html>" title="Result of the example" loading="lazy" style="height:90px"></iframe></div></div>
+<h2 id="positioning-a-short-introduction">Positioning (a short introduction)</h2>
+<ul><li><code>position: relative</code> moves an element <strong>from its normal place</strong> with <code>top</code>, <code>left</code>… and serves as a reference for its children.</li><li><code>position: absolute</code> removes the element from the flow and places it <strong>relative to the nearest positioned parent</strong>.</li><li><code>position: fixed</code> sticks the element to the <strong>window</strong> (a header that stays at the top when you scroll).</li></ul>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.frame</span> { <span class="tb">position</span>: relative; <span class="tb">height</span>: <span class="tn">80px</span>; <span class="tb">background</span>: <span class="tn">#e8f1fa</span>; <span class="tb">border</span>: <span class="tn">1px</span> solid <span class="tn">#2e75b6</span>; }
+  <span class="tb">.badge</span> { <span class="tb">position</span>: absolute; <span class="tb">top</span>: <span class="tn">8px</span>; <span class="tb">right</span>: <span class="tn">8px</span>; <span class="tb">background</span>: crimson; <span class="tb">color</span>: white; <span class="tb">padding</span>: <span class="tn">4px</span> <span class="tn">10px</span>; <span class="tb">border-radius</span>: <span class="tn">12px</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">div</span> <span class="tb">class</span>=<span class="ts">"frame"</span>&gt;A frame
+  &lt;<span class="tk">span</span> <span class="tb">class</span>=<span class="ts">"badge"</span>&gt;New!&lt;/<span class="tk">span</span>&gt;
+&lt;/<span class="tk">div</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .frame { position: relative; height: 80px; background: #e8f1fa; border: 1px solid #2e75b6; }
+  .badge { position: absolute; top: 8px; right: 8px; background: crimson; color: white; padding: 4px 10px; border-radius: 12px; }
+</style>
+<div class=&quot;frame&quot;>A frame
+  <span class=&quot;badge&quot;>New!</span>
+</div></body></html>" title="Result of the example" loading="lazy" style="height:110px"></iframe></div></div>
+<h2 id="a-page-that-adapts-to-small-screens">A page that adapts to small screens</h2>
+<p>On a phone, a page must adapt itself. Two simple tricks:</p>
+<div class="codeblock"><pre><code><span class="tk">img</span> {
+  <span class="tb">max-width</span>: <span class="tn">100%</span>;     <span class="tc">/* an image never goes out of its container */</span>
+  <span class="tb">height</span>: auto;
+}
+
+<span class="tk">@media</span> (<span class="tk">max-width</span>: 600px) {
+  <span class="tb">.cols</span> {
+    <span class="tb">flex-direction</span>: column;   <span class="tc">/* on small screens the columns are stacked */</span>
+  }
+}</code></pre></div>
+<p>A <strong>media query</strong> (<code>@media</code>) contains rules that apply only when its condition is true, here when the window is at most 600px wide. Do not forget <code>&lt;meta name="viewport" …&gt;</code> in the head of your pages.</p>
+<div class="pager"><a class="prev" href="17-css-exercises-3-4.html" rel="prev"><small>← Previous</small>Exercises (3/4)</a><a class="next" href="19-css-exercises-4-4.html" rel="next"><small>Next →</small>Exercises (4/4)</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

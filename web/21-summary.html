@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summary — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html" class="active" aria-current="page"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<h1>Summary</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#html-the-tags">HTML: the tags</a></li><li><a href="#css-a-rule-and-the-selectors">CSS: a rule and the selectors</a></li><li><a href="#css-the-properties">CSS: the properties</a></li><li><a href="#common-mistakes-to-avoid">Common mistakes to avoid</a></li></ul></nav><p>Keep this page next to you while you work. It lists the tags and properties that you will use most often.</p>
+<h2 id="html-the-tags">HTML: the tags</h2>
+<div class="tablewrap"><table><thead><tr><th>Tag</th><th>Use</th></tr></thead><tbody><tr><td><code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code></td><td>Skeleton of a page</td></tr><tr><td><code>&lt;title&gt;</code>, <code>&lt;meta&gt;</code>, <code>&lt;link&gt;</code></td><td>Information in the head (title, encoding, style sheet)</td></tr><tr><td><code>&lt;h1&gt;</code> … <code>&lt;h6&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code></td><td>Headings, paragraph, line break, horizontal line</td></tr><tr><td><code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;sub&gt;</code>, <code>&lt;sup&gt;</code>, <code>&lt;code&gt;</code></td><td>Important, emphasized, highlighted, subscript, superscript, code</td></tr><tr><td><code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></td><td>Lists</td></tr><tr><td><code>&lt;a href=""&gt;</code></td><td>Link (page, anchor <code>#id</code>, <code>mailto:</code>)</td></tr><tr><td><code>&lt;img src="" alt=""&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code></td><td>Images</td></tr><tr><td><code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>, <code>colspan</code>, <code>rowspan</code></td><td>Tables</td></tr><tr><td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code></td><td>Semantic layout of the page</td></tr><tr><td><code>&lt;div&gt;</code>, <code>&lt;span&gt;</code></td><td>Generic containers (block / inline)</td></tr><tr><td><code>&lt;form&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;button&gt;</code></td><td>Forms</td></tr><tr><td><code>id</code>, <code>class</code></td><td>Attributes to identify elements for the CSS</td></tr></tbody></table></div>
+<h2 id="css-a-rule-and-the-selectors">CSS: a rule and the selectors</h2>
+<div class="codeblock"><pre><code><span class="tk">selector</span> {
+  <span class="tb">property</span>: value;
+}</code></pre></div>
+<div class="tablewrap"><table><thead><tr><th>Selector</th><th>Selects</th></tr></thead><tbody><tr><td><code>p</code></td><td>all the <code>p</code></td></tr><tr><td><code>.name</code></td><td>the elements with <code>class="name"</code></td></tr><tr><td><code>#name</code></td><td>the element with <code>id="name"</code></td></tr><tr><td><code>h1, h2</code></td><td>both kinds of elements</td></tr><tr><td><code>nav a</code></td><td>the <code>a</code> inside a <code>nav</code></td></tr><tr><td><code>ul &gt; li</code></td><td>the <code>li</code> directly inside a <code>ul</code></td></tr><tr><td><code>a:hover</code></td><td>a link when the mouse is over it</td></tr></tbody></table></div>
+<h2 id="css-the-properties">CSS: the properties</h2>
+<div class="tablewrap"><table><thead><tr><th>Topic</th><th>Properties</th></tr></thead><tbody><tr><td>Color</td><td><code>color</code>, <code>background-color</code>, <code>opacity</code></td></tr><tr><td>Text</td><td><code>font-family</code>, <code>font-size</code>, <code>font-weight</code>, <code>font-style</code>, <code>text-align</code>, <code>text-decoration</code>, <code>text-transform</code>, <code>line-height</code></td></tr><tr><td>Box</td><td><code>width</code>, <code>max-width</code>, <code>height</code>, <code>padding</code>, <code>border</code>, <code>border-radius</code>, <code>margin</code>, <code>box-shadow</code>, <code>box-sizing</code></td></tr><tr><td>Display</td><td><code>display</code> (<code>block</code>, <code>inline</code>, <code>inline-block</code>, <code>none</code>, <code>flex</code>)</td></tr><tr><td>Flexbox</td><td><code>flex-direction</code>, <code>justify-content</code>, <code>align-items</code>, <code>gap</code>, <code>flex-wrap</code>, <code>flex</code></td></tr><tr><td>Position</td><td><code>position</code>, <code>top</code>, <code>right</code>, <code>bottom</code>, <code>left</code></td></tr><tr><td>Responsive</td><td><code>@media (max-width: 600px) { … }</code>, <code>max-width: 100%</code></td></tr></tbody></table></div>
+<h2 id="common-mistakes-to-avoid">Common mistakes to avoid</h2>
+<ul><li>A tag that is <strong>not closed</strong>, or tags that cross each other.</li><li>Forgetting the quotes of an attribute value or the <code>alt</code> of an image.</li><li>Wrong <strong>path</strong> in <code>href</code> or <code>src</code> (check the folder and the upper/lower case).</li><li>Forgetting the <strong>semicolon</strong> at the end of a CSS declaration, or a closing <code>}</code>.</li><li>Writing <code>class</code> selectors without the dot (<code>.</code>) or <code>id</code> selectors without the hash (<code>#</code>).</li><li>Modifying the CSS and forgetting to <strong>save and refresh</strong> the page.</li></ul>
+<div class="pager"><a class="prev" href="20-css-project-2-style-the-personal-website.html" rel="prev"><small>← Previous</small>Project 2: Style the Personal Website</a><span class="gap"></span></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

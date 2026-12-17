@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Layout with Semantic Tags — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Page Layout with Semantic Tags">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html" class="active" aria-current="page"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 1 · HTML</p><h1>Page Layout with Semantic Tags</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#semantic-tags">Semantic tags</a></li><li><a href="#a-complete-page">A complete page</a></li><li><a href="#div-and-span">div and span</a></li><li><a href="#id-and-class">id and class</a></li><li><a href="#a-first-look-at-forms">A first look at forms</a></li></ul></nav><p>So far you have used tags that describe <strong>small</strong> pieces of content. Now you will learn the tags that describe the <strong>organization of a whole page</strong>.</p>
+<h2 id="semantic-tags">Semantic tags</h2>
+<p>A tag is <strong>semantic</strong> when its name says what it is for. A page usually has a header, a navigation menu, a main part and a footer:</p>
+<div class="codeblock"><pre><code>+--------------------------------------+
+| &lt;header&gt;   logo, title               |
++--------------------------------------+
+| &lt;nav&gt;      menu                      |
++--------------------------+-----------+
+| &lt;main&gt;                   | &lt;aside&gt;   |
+|   &lt;section&gt; / &lt;article&gt;  | extra     |
+|                          | content   |
++--------------------------+-----------+
+| &lt;footer&gt;   copyright, contact        |
++--------------------------------------+</code></pre></div>
+<div class="tablewrap"><table><thead><tr><th>Tag</th><th>Use</th></tr></thead><tbody><tr><td><code>&lt;header&gt;</code></td><td>The introduction of the page (or of a section): logo, title…</td></tr><tr><td><code>&lt;nav&gt;</code></td><td>A group of <strong>navigation links</strong> (the main menu).</td></tr><tr><td><code>&lt;main&gt;</code></td><td>The <strong>main content</strong> of the page. There is only one per page.</td></tr><tr><td><code>&lt;section&gt;</code></td><td>A thematic group of content, usually with a heading.</td></tr><tr><td><code>&lt;article&gt;</code></td><td>A piece of content that makes sense on its own (a news item, a blog post).</td></tr><tr><td><code>&lt;aside&gt;</code></td><td>Related content placed on the side (a tip, a list of links).</td></tr><tr><td><code>&lt;footer&gt;</code></td><td>The end of the page (or of a section): copyright, contact…</td></tr></tbody></table></div>
+<p>These tags look exactly like <code>&lt;div&gt;</code> in the browser, but they help <strong>search engines</strong>, <strong>screen readers</strong> and, above all, <strong>you</strong>: your code becomes much easier to read.</p>
+<h2 id="a-complete-page">A complete page</h2>
+<div class="codeblock"><pre><code>&lt;<span class="tk">body</span>&gt;
+  &lt;<span class="tk">header</span>&gt;
+    &lt;<span class="tk">h1</span>&gt;My football club&lt;/<span class="tk">h1</span>&gt;
+  &lt;/<span class="tk">header</span>&gt;
+  &lt;<span class="tk">nav</span>&gt;
+    &lt;<span class="tk">ul</span>&gt;
+      &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"index.html"</span>&gt;Home&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+      &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"team.html"</span>&gt;The team&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+    &lt;/<span class="tk">ul</span>&gt;
+  &lt;/<span class="tk">nav</span>&gt;
+  &lt;<span class="tk">main</span>&gt;
+    &lt;<span class="tk">section</span>&gt;
+      &lt;<span class="tk">h2</span>&gt;Latest news&lt;/<span class="tk">h2</span>&gt;
+      &lt;<span class="tk">article</span>&gt;
+        &lt;<span class="tk">h3</span>&gt;We won the match!&lt;/<span class="tk">h3</span>&gt;
+        &lt;<span class="tk">p</span>&gt;Last Saturday we won 3-1.&lt;/<span class="tk">p</span>&gt;
+      &lt;/<span class="tk">article</span>&gt;
+    &lt;/<span class="tk">section</span>&gt;
+  &lt;/<span class="tk">main</span>&gt;
+  &lt;<span class="tk">footer</span>&gt;
+    &lt;<span class="tk">p</span>&gt;&amp;copy; 2026 My football club&lt;/<span class="tk">p</span>&gt;
+  &lt;/<span class="tk">footer</span>&gt;
+&lt;/<span class="tk">body</span>&gt;</code></pre></div>
+<h2 id="div-and-span">div and span</h2>
+<p>When no semantic tag fits, use a generic container:</p>
+<ul><li><code>&lt;div&gt;</code> is a <strong>block</strong> container: it starts on a new line and takes the whole width.</li><li><code>&lt;span&gt;</code> is an <strong>inline</strong> container: it stays inside a line of text.</li></ul>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">div</span>&gt;First block&lt;/<span class="tk">div</span>&gt;
+&lt;<span class="tk">div</span>&gt;Second block&lt;/<span class="tk">div</span>&gt;
+&lt;<span class="tk">p</span>&gt;A sentence with a &lt;<span class="tk">span</span>&gt;word&lt;/<span class="tk">span</span>&gt; in a span.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><div>First block</div>
+<div>Second block</div>
+<p>A sentence with a <span>word</span> in a span.</p></body></html>" title="Result of the example" loading="lazy" style="height:130px"></iframe></div></div>
+<p>On their own, <code>div</code> and <code>span</code> change nothing visually. They become useful with an <code>id</code> or a <code>class</code> and with CSS.</p>
+<h2 id="id-and-class">id and class</h2>
+<p>Two attributes can be added to <strong>any</strong> element. You will use them a lot in the CSS part.</p>
+<div class="tablewrap"><table><thead><tr><th>Attribute</th><th>Rule</th><th>Example</th></tr></thead><tbody><tr><td><code>id</code></td><td>Must be <strong>unique</strong> in the page</td><td><code>&lt;header id="top"&gt;</code></td></tr><tr><td><code>class</code></td><td>Can be used on <strong>many</strong> elements; an element can have several classes separated by spaces</td><td><code>&lt;p class="warning big"&gt;</code></td></tr></tbody></table></div>
+<h2 id="a-first-look-at-forms">A first look at forms</h2>
+<p>A form lets visitors send information. This is the basic vocabulary:</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">label</span> <span class="tb">for</span>=<span class="ts">"name"</span>&gt;Your name:&lt;/<span class="tk">label</span>&gt;
+  &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"text"</span> <span class="tb">id</span>=<span class="ts">"name"</span> <span class="tb">name</span>=<span class="ts">"name"</span>&gt;
+  &lt;<span class="tk">br</span>&gt;
+  &lt;<span class="tk">label</span>&gt;&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"checkbox"</span>&gt; I accept&lt;/<span class="tk">label</span>&gt;
+  &lt;<span class="tk">br</span>&gt;
+  &lt;<span class="tk">button</span> <span class="tb">type</span>=<span class="ts">"submit"</span>&gt;Send&lt;/<span class="tk">button</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <label for=&quot;name&quot;>Your name:</label>
+  <input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot;>
+  <br>
+  <label><input type=&quot;checkbox&quot;> I accept</label>
+  <br>
+  <button type=&quot;submit&quot;>Send</button>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:130px"></iframe></div></div>
+<div class="callout note"><strong>Note:</strong> To really <strong>process</strong> a form (store the answers, send an e-mail) a program on a server is needed. Here, you only learn to build the form.</div>
+<div class="pager"><a class="prev" href="08-html-exercises-3-3.html" rel="prev"><small>← Previous</small>Exercises (3/3)</a><a class="next" href="10-html-project-1-a-personal-website.html" rel="next"><small>Next →</small>Project 1: A Personal Website</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

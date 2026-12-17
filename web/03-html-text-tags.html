@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text Tags — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Text Tags">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html" class="active" aria-current="page"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 1 · HTML</p><h1>Text Tags</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#headings">Headings</a></li><li><a href="#paragraphs-line-breaks-and-lines">Paragraphs, line breaks and lines</a></li><li><a href="#emphasis">Emphasis</a></li><li><a href="#quotations">Quotations</a></li></ul></nav><p>Most pages are made of text. HTML has tags to say what each piece of text <strong>is</strong>: a title, a paragraph, an important word…</p>
+<h2 id="headings">Headings</h2>
+<p>There are six levels of headings, from <code>&lt;h1&gt;</code> (the most important) to <code>&lt;h6&gt;</code>.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">h1</span>&gt;Heading 1&lt;/<span class="tk">h1</span>&gt;
+&lt;<span class="tk">h2</span>&gt;Heading 2&lt;/<span class="tk">h2</span>&gt;
+&lt;<span class="tk">h3</span>&gt;Heading 3&lt;/<span class="tk">h3</span>&gt;
+&lt;<span class="tk">h4</span>&gt;Heading 4&lt;/<span class="tk">h4</span>&gt;
+&lt;<span class="tk">h5</span>&gt;Heading 5&lt;/<span class="tk">h5</span>&gt;
+&lt;<span class="tk">h6</span>&gt;Heading 6&lt;/<span class="tk">h6</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6></body></html>" title="Result of the example" loading="lazy" style="height:260px"></iframe></div></div>
+<div class="callout important"><strong>Important:</strong> Use headings for the <strong>structure</strong> of the page, not to make text bigger. A page normally has <strong>one</strong> <code>&lt;h1&gt;</code> (its main title), and sub-sections use <code>&lt;h2&gt;</code>, then <code>&lt;h3&gt;</code>… without skipping levels. You will change sizes with CSS.</div>
+<h2 id="paragraphs-line-breaks-and-lines">Paragraphs, line breaks and lines</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">p</span>&gt;This is the first paragraph.&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span>&gt;This is the second paragraph. It
+is written on two lines in the code,
+but the browser shows it as one.&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span>&gt;Roses are red,&lt;<span class="tk">br</span>&gt;violets are blue.&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">hr</span>&gt;
+&lt;<span class="tk">p</span>&gt;Below the line.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><p>This is the first paragraph.</p>
+<p>This is the second paragraph. It
+is written on two lines in the code,
+but the browser shows it as one.</p>
+<p>Roses are red,<br>violets are blue.</p>
+<hr>
+<p>Below the line.</p></body></html>" title="Result of the example" loading="lazy" style="height:200px"></iframe></div></div>
+<ul><li><code>&lt;p&gt;</code> creates a <strong>paragraph</strong>. The browser adds space before and after it.</li><li>The browser <strong>ignores</strong> extra spaces and line breaks in the code: many spaces count as one.</li><li><code>&lt;br&gt;</code> forces a <strong>line break</strong> inside a paragraph (a poem, an address…).</li><li><code>&lt;hr&gt;</code> draws a <strong>horizontal line</strong> to separate two parts of a page.</li></ul>
+<h2 id="emphasis">Emphasis</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">p</span>&gt;This is &lt;<span class="tk">strong</span>&gt;very important&lt;/<span class="tk">strong</span>&gt;,
+and this is &lt;<span class="tk">em</span>&gt;emphasized&lt;/<span class="tk">em</span>&gt;.&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span>&gt;Water is H&lt;<span class="tk">sub</span>&gt;2&lt;/<span class="tk">sub</span>&gt;O and 3&lt;<span class="tk">sup</span>&gt;2&lt;/<span class="tk">sup</span>&gt; = 9.&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span>&gt;Press &lt;<span class="tk">code</span>&gt;Ctrl+S&lt;/<span class="tk">code</span>&gt; to save.&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span>&gt;Some text is &lt;<span class="tk">mark</span>&gt;highlighted&lt;/<span class="tk">mark</span>&gt;.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><p>This is <strong>very important</strong>,
+and this is <em>emphasized</em>.</p>
+<p>Water is H<sub>2</sub>O and 3<sup>2</sup> = 9.</p>
+<p>Press <code>Ctrl+S</code> to save.</p>
+<p>Some text is <mark>highlighted</mark>.</p></body></html>" title="Result of the example" loading="lazy" style="height:190px"></iframe></div></div>
+<div class="tablewrap"><table><thead><tr><th>Tag</th><th>Meaning</th><th>Usually shown as</th></tr></thead><tbody><tr><td><code>&lt;strong&gt;</code></td><td>Important text</td><td><strong>bold</strong></td></tr><tr><td><code>&lt;em&gt;</code></td><td>Emphasized text</td><td><em>italic</em></td></tr><tr><td><code>&lt;mark&gt;</code></td><td>Highlighted text</td><td>yellow background</td></tr><tr><td><code>&lt;sub&gt;</code> / <code>&lt;sup&gt;</code></td><td>Subscript / superscript</td><td>smaller, lowered / raised</td></tr><tr><td><code>&lt;code&gt;</code></td><td>A piece of code</td><td>monospace font</td></tr></tbody></table></div>
+<div class="callout note"><strong>Note:</strong> You may also see <code>&lt;b&gt;</code> and <code>&lt;i&gt;</code>. They only make text bold or italic and say nothing about its meaning. Prefer <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code>.</div>
+<h2 id="quotations">Quotations</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">p</span>&gt;As my teacher says: &lt;<span class="tk">q</span>&gt;practice makes perfect&lt;/<span class="tk">q</span>&gt;.&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">blockquote</span>&gt;A longer quotation is placed in its own block, indented by the browser.&lt;/<span class="tk">blockquote</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><p>As my teacher says: <q>practice makes perfect</q>.</p>
+<blockquote>A longer quotation is placed in its own block, indented by the browser.</blockquote></body></html>" title="Result of the example" loading="lazy" style="height:140px"></iframe></div></div>
+<div class="pager"><a class="prev" href="02-html-html-structure.html" rel="prev"><small>← Previous</small>HTML Structure</a><a class="next" href="04-html-exercises-1-3.html" rel="next"><small>Next →</small>Exercises (1/3)</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

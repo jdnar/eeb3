@@ -129,3 +129,14 @@ footer.site { margin-top: 2.5rem; font-size: .82rem; color: var(--muted); }
 
 /* landing page: one course per row; listed from the bottom up: S4 at the bottom, then S5, SQL on top */
 .cards.stack-up { grid-template-columns: 1fr; gap: 22px; }
+
+/* HTML & CSS section: live examples, tasks, checklists */
+.demo { margin: .4rem 0 1.3rem; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.demo .codeblock { margin: 0; border: 0; border-radius: 0; border-bottom: 1px solid var(--border); }
+.demo .result { background: #fff; position: relative; }
+.demo .result .lbl { position: absolute; top: 4px; right: 8px; z-index: 1; font-size: .62rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #6b7280; background: rgba(255,255,255,.85); padding: 1px 6px; border-radius: 4px; }
+.demo iframe { width: 100%; border: 0; display: block; background: #fff; }
+.tasks { border: 2px dashed var(--accent); border-radius: 10px; padding: 12px 18px 4px; margin: 1.1rem 0 1.4rem; background: var(--bg-soft); }
+.tasks > strong { display: block; color: var(--accent); text-transform: uppercase; font-size: .75rem; letter-spacing: .07em; margin-bottom: 4px; }
+ul.checklist { list-style: none; padding-left: .2rem; }
+ul.checklist li::before { content: "\2610"; margin-right: .55rem; color: var(--muted); }

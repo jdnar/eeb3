@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 2: Style the Personal Website — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Project 2: Style the Personal Website">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details open><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 2 · CSS</p><h1>Project 2: Style the Personal Website</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#requirements">Requirements</a></li><li><a href="#plan-your-work">Plan your work</a></li><li><a href="#checklist">Checklist</a></li></ul></nav><p>Take the website you built in <strong>Project 1</strong> (three pages) and give it a real design with a <strong>single external style sheet</strong> shared by the three pages.</p>
+<h2 id="requirements">Requirements</h2>
+<ul><li>A file <code>style.css</code> is linked in the <code>&lt;head&gt;</code> of the three pages.</li><li>A <strong>color palette</strong> of three colors (main, secondary, background) used consistently. The text must be easy to read.</li><li>One font for the text and one for the titles, with sizes for <code>h1</code>, <code>h2</code> and <code>p</code>.</li><li>The page content is <strong>centered</strong> in a container of 900px maximum, with a background that differs from the page background.</li><li>A <strong>horizontal menu</strong> (flexbox), with a hover effect and the <strong>current page</strong> highlighted with a class <code>active</code>.</li><li>A styled <code>header</code> and <code>footer</code>. The images are flexible (<code>max-width: 100%</code>) and have a border radius.</li><li>The table of <code>hobby.html</code> has borders, spacing and a different background for the header row (hint: <code>border-collapse: collapse</code>).</li><li>The form of <code>contact.html</code> has a readable layout and a button with a hover effect.</li><li>A <strong>media query</strong> makes the page comfortable to read on a phone (at most 600px).</li></ul>
+<h2 id="plan-your-work">Plan your work</h2>
+<ol><li>Create <code>style.css</code>, link it in the three pages and start with the general rules (<code>box-sizing</code>, <code>body</code>, titles).</li><li>Style the header, the menu and the footer, then check the three pages.</li><li>Style the content: images, table, form.</li><li>Add the media query and test with the window made narrower.</li><li>Re-read your code: remove the repeated rules and add comments to separate the parts.</li></ol>
+<h2 id="checklist">Checklist</h2>
+<ul class="checklist"><li>The three pages look like parts of the same website.</li><li>No style is written in the HTML files (no <code>style</code> attribute).</li><li>The current page is highlighted in the menu of each page.</li><li>The text has a good contrast with its background.</li><li>The page is readable when the window is narrow.</li><li>The CSS file is organized and commented.</li></ul>
+<div class="callout tip"><strong>Tip:</strong> Use the developer tools (F12): you can try a value in the browser and copy it to your file when you like it.</div>
+<div class="pager"><a class="prev" href="19-css-exercises-4-4.html" rel="prev"><small>← Previous</small>Exercises (4/4)</a><a class="next" href="21-summary.html" rel="next"><small>Next →</small>Summary</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

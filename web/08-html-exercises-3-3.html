@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exercises (3/3) — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Exercises (3/3)">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html" class="active" aria-current="page"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 1 · HTML</p><h1>Exercises (3/3)</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#exercise-1-an-image">Exercise 1: an image</a></li><li><a href="#exercise-2-a-school-timetable">Exercise 2: a school timetable</a></li><li><a href="#exercise-3-a-scoreboard">Exercise 3: a scoreboard</a></li><li><a href="#exercise-4-an-image-that-is-a-link">Exercise 4: an image that is a link</a></li><li><a href="#exercise-5-find-the-mistakes">Exercise 5: find the mistakes</a></li></ul></nav><p>Practise images and tables. Use the images of the starter files (or your own) and keep them in a folder named <code>images</code>.</p>
+<h2 id="exercise-1-an-image">Exercise 1: an image</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Create <code>gallery.html</code> with the heading <em>My gallery</em>.</li><li>Add the image <code>landscape.svg</code> from the folder <code>images</code>, with a meaningful <code>alt</code> text, a width of 300 pixels and a caption written with <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code>.</li></ol></div>
+<h2 id="exercise-2-a-school-timetable">Exercise 2: a school timetable</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Create <code>timetable.html</code> with a table that has a header row (<em>Time</em>, <em>Monday</em>…<em>Friday</em>) and at least three rows of lessons.</li><li>One lesson lasts two hours: use <code>rowspan</code>. Add a <code>&lt;caption&gt;</code>.</li></ol></div>
+<h2 id="exercise-3-a-scoreboard">Exercise 3: a scoreboard</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Create <code>scores.html</code> with a table of four players: name, points and level. Use <code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code>.</li><li>Add a last row (in a <code>&lt;tfoot&gt;</code>) with the word <em>Total</em> and the sum of the points.</li></ol></div>
+<h2 id="exercise-4-an-image-that-is-a-link">Exercise 4: an image that is a link</h2>
+<div class="tasks"><strong>Your turn</strong><ol><li>Create two pages, <code>a.html</code> and <code>b.html</code>. In each one, place the image <code>logo.svg</code> as a <strong>link</strong> to the other page.</li><li>The <code>alt</code> text of the image must say where the link goes.</li></ol></div>
+<h2 id="exercise-5-find-the-mistakes">Exercise 5: find the mistakes</h2>
+<p>The table below does not work as expected. Find <strong>three</strong> mistakes and correct them.</p>
+<div class="codeblock"><pre><code>&lt;<span class="tk">table</span>&gt;
+  &lt;<span class="tk">tr</span>&gt;
+    &lt;<span class="tk">th</span>&gt;Item&lt;/<span class="tk">th</span>&gt;&lt;<span class="tk">th</span>&gt;Price&lt;/<span class="tk">th</span>&gt;
+  &lt;<span class="tk">tr</span>&gt;
+    &lt;<span class="tk">td</span>&gt;Pen&lt;/<span class="tk">td</span>&gt;&lt;<span class="tk">td</span>&gt;1.50&lt;/<span class="tk">td</span>&gt;
+  &lt;/<span class="tk">tr</span>&gt;
+  &lt;<span class="tk">tr</span>&gt;
+    &lt;<span class="tk">td</span>&gt;Notebook&lt;<span class="tk">td</span>&gt;3.00&lt;/<span class="tk">td</span>&gt;
+  &lt;/<span class="tk">tr</span>&gt;
+&lt;/<span class="tk">table</span>&gt;
+&lt;<span class="tk">img</span> <span class="tb">src</span>=<span class="ts">"logo.svg"</span>&gt;</code></pre></div>
+<div class="pager"><a class="prev" href="07-html-images-and-tables.html" rel="prev"><small>← Previous</small>Images and Tables</a><a class="next" href="09-html-page-layout-with-semantic-tags.html" rel="next"><small>Next →</small>Page Layout with Semantic Tags</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

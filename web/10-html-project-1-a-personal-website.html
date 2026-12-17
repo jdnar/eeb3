@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 1: A Personal Website — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Project 1: A Personal Website">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 1 · HTML</p><h1>Project 1: A Personal Website</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#what-to-build">What to build</a></li><li><a href="#plan-your-work">Plan your work</a></li><li><a href="#checklist">Checklist</a></li></ul></nav><p>Build a small website about a subject that you like (yourself, a hobby, a sport, a band, your city…). It will have <strong>three pages</strong> and, at this stage, no style: in Project 2 you will make it look good with CSS.</p>
+<h2 id="what-to-build">What to build</h2>
+<ul><li>A folder named <code>website</code> that contains <code>index.html</code>, <code>hobby.html</code> and <code>contact.html</code>, and a folder <code>images</code>.</li><li>Every page uses the complete skeleton and the semantic tags <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code> and <code>&lt;footer&gt;</code>.</li><li>The <strong>same menu</strong> (a list of links) is in the <code>&lt;nav&gt;</code> of the three pages.</li><li>The home page presents the subject with a heading, paragraphs and at least one image with a meaningful <code>alt</code> text.</li><li>The page <code>hobby.html</code> has an <strong>ordered or unordered list</strong> and a <strong>table</strong> with data about the subject.</li><li>The page <code>contact.html</code> has a small <strong>form</strong> (name, e-mail, message and a button) and an e-mail link.</li></ul>
+<h2 id="plan-your-work">Plan your work</h2>
+<ol><li><strong>Sketch</strong> the website on paper: pages, menu and content of each page.</li><li>Create the folder and the three files, each one with the skeleton.</li><li>Write the header, the menu and the footer in <code>index.html</code>, then copy them to the other pages.</li><li>Add the content of every page, <strong>testing in the browser</strong> after each step.</li><li>Check your code with the <a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C validator</a> and correct the mistakes.</li></ol>
+<h2 id="checklist">Checklist</h2>
+<ul class="checklist"><li>The three pages open and the links between them work in both directions.</li><li>Each page has a different <code>&lt;title&gt;</code> and a single <code>&lt;h1&gt;</code>.</li><li>All the images are in the folder <code>images</code> and have an <code>alt</code> text.</li><li>There is at least one list, one table and one form.</li><li>The indentation is correct and every tag is closed.</li><li>The W3C validator shows no error.</li></ul>
+<div class="callout tip"><strong>Tip:</strong> Keep your project: in Project 2 you will add the CSS to the same pages.</div>
+<div class="pager"><a class="prev" href="09-html-page-layout-with-semantic-tags.html" rel="prev"><small>← Previous</small>Page Layout with Semantic Tags</a><a class="next" href="11-css-introduction-to-css.html" rel="next"><small>Next →</small>Introduction to CSS</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

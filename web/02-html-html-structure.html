@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML Structure — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — HTML Structure">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html" class="active" aria-current="page"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 1 · HTML</p><h1>HTML Structure</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#the-skeleton-of-a-page">The skeleton of a page</a></li><li><a href="#head-and-body">Head and body</a></li><li><a href="#void-elements">Void elements</a></li><li><a href="#nesting-and-indentation">Nesting and indentation</a></li><li><a href="#comments">Comments</a></li><li><a href="#special-characters">Special characters</a></li></ul></nav><p>All HTML pages have the same skeleton. Learn it by heart: you will type it in every page you create.</p>
+<h2 id="the-skeleton-of-a-page">The skeleton of a page</h2>
+<div class="codeblock"><pre><code><span class="tc">&lt;!DOCTYPE html&gt;</span>
+&lt;<span class="tk">html</span> <span class="tb">lang</span>=<span class="ts">"en"</span>&gt;
+&lt;<span class="tk">head</span>&gt;
+  &lt;<span class="tk">meta</span> <span class="tb">charset</span>=<span class="ts">"utf-8"</span>&gt;
+  &lt;<span class="tk">meta</span> <span class="tb">name</span>=<span class="ts">"viewport"</span> <span class="tb">content</span>=<span class="ts">"width=device-width, initial-scale=1"</span>&gt;
+  &lt;<span class="tk">title</span>&gt;Title of the page&lt;/<span class="tk">title</span>&gt;
+&lt;/<span class="tk">head</span>&gt;
+&lt;<span class="tk">body</span>&gt;
+  <span class="tc">&lt;!-- Everything visible goes here --&gt;</span>
+&lt;/<span class="tk">body</span>&gt;
+&lt;/<span class="tk">html</span>&gt;</code></pre></div>
+<div class="tablewrap"><table><thead><tr><th>Line</th><th>Purpose</th></tr></thead><tbody><tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Tells the browser that this is a modern HTML5 page. It always comes first.</td></tr><tr><td><code>&lt;html lang="en"&gt;</code></td><td>The root element: it contains the whole page. <code>lang</code> gives the language of the text (<code>en</code>, <code>fr</code>, <code>nl</code>…).</td></tr><tr><td><code>&lt;head&gt;</code></td><td>Information <strong>about</strong> the page. Nothing in the head is displayed in the page itself.</td></tr><tr><td><code>&lt;meta charset="utf-8"&gt;</code></td><td>Says how the characters are encoded, so that accents and symbols are displayed correctly.</td></tr><tr><td><code>&lt;meta name="viewport" …&gt;</code></td><td>Makes the page display correctly on phones.</td></tr><tr><td><code>&lt;title&gt;</code></td><td>The title shown in the browser tab and in search results.</td></tr><tr><td><code>&lt;body&gt;</code></td><td>The <strong>visible</strong> content: titles, text, images, links…</td></tr></tbody></table></div>
+<h2 id="head-and-body">Head and body</h2>
+<p>The <strong>head</strong> is for the browser, the <strong>body</strong> is for the visitor. Later you will also link your CSS file from the head:</p>
+<div class="codeblock"><pre><code>&lt;<span class="tk">link</span> <span class="tb">rel</span>=<span class="ts">"stylesheet"</span> <span class="tb">href</span>=<span class="ts">"style.css"</span>&gt;</code></pre></div>
+<h2 id="void-elements">Void elements</h2>
+<p>Some elements have no content, so they have no closing tag. They are called <strong>void elements</strong>. The most common ones are:</p>
+<div class="tablewrap"><table><thead><tr><th>Tag</th><th>What it does</th></tr></thead><tbody><tr><td><code>&lt;br&gt;</code></td><td>A line break</td></tr><tr><td><code>&lt;hr&gt;</code></td><td>A horizontal line</td></tr><tr><td><code>&lt;img&gt;</code></td><td>An image</td></tr><tr><td><code>&lt;meta&gt;</code></td><td>Information in the head</td></tr><tr><td><code>&lt;link&gt;</code></td><td>A link to another file (such as a style sheet)</td></tr><tr><td><code>&lt;input&gt;</code></td><td>A form field</td></tr></tbody></table></div>
+<h2 id="nesting-and-indentation">Nesting and indentation</h2>
+<p>Elements can be placed <strong>inside</strong> other elements. They must be closed in the reverse order in which they were opened, like parentheses.</p>
+<div class="codeblock"><pre><code><span class="tc">&lt;!-- Correct --&gt;</span>
+&lt;<span class="tk">p</span>&gt;This is &lt;<span class="tk">strong</span>&gt;very important&lt;/<span class="tk">strong</span>&gt; text.&lt;/<span class="tk">p</span>&gt;
+
+<span class="tc">&lt;!-- Wrong: the tags cross each other --&gt;</span>
+&lt;<span class="tk">p</span>&gt;This is &lt;<span class="tk">strong</span>&gt;very important&lt;/<span class="tk">p</span>&gt;&lt;/<span class="tk">strong</span>&gt;</code></pre></div>
+<p>Add two spaces of indentation for every level of nesting. The browser ignores the spaces, but you will see the structure at a glance.</p>
+<h2 id="comments">Comments</h2>
+<p>A comment is a note for the people who read the code. The browser does not display it.</p>
+<div class="demo"><div class="codeblock"><pre><code><span class="tc">&lt;!-- This comment is invisible --&gt;</span>
+&lt;<span class="tk">p</span>&gt;You can read this paragraph.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><!-- This comment is invisible -->
+<p>You can read this paragraph.</p></body></html>" title="Result of the example" loading="lazy" style="height:70px"></iframe></div></div>
+<h2 id="special-characters">Special characters</h2>
+<p>The characters <code>&lt;</code> and <code>&gt;</code> belong to the language of tags, so to display them you must write a special code, called an <strong>entity</strong>.</p>
+<div class="tablewrap"><table><thead><tr><th>You want</th><th>You write</th><th>Result</th></tr></thead><tbody><tr><td>&lt;</td><td><code>&amp;lt;</code></td><td>&amp;lt;</td></tr><tr><td>&gt;</td><td><code>&amp;gt;</code></td><td>&amp;gt;</td></tr><tr><td>&amp;</td><td><code>&amp;amp;</code></td><td>&amp;amp;</td></tr><tr><td>©</td><td><code>&amp;copy;</code></td><td>&amp;copy;</td></tr><tr><td>A non-breaking space</td><td><code>&amp;nbsp;</code></td><td>(a space)</td></tr></tbody></table></div>
+<div class="callout tip"><strong>Tip:</strong> You can check your pages with the <a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C validator</a>: it lists every mistake in your code.</div>
+<div class="pager"><a class="prev" href="01-html-introduction-to-html.html" rel="prev"><small>← Previous</small>Introduction to HTML</a><a class="next" href="03-html-text-tags.html" rel="next"><small>Next →</small>Text Tags</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

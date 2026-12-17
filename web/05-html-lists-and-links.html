@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lists and Links — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Lists and Links">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html" class="active" aria-current="page"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 1 · HTML</p><h1>Lists and Links</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#unordered-lists">Unordered lists</a></li><li><a href="#ordered-lists">Ordered lists</a></li><li><a href="#nested-lists">Nested lists</a></li><li><a href="#links">Links</a></li><li><a href="#a-navigation-menu">A navigation menu</a></li></ul></nav><p>Lists organize information, and links are what make the Web a <strong>web</strong>: they connect pages together.</p>
+<h2 id="unordered-lists">Unordered lists</h2>
+<p>A bulleted list uses <code>&lt;ul&gt;</code> (<em>unordered list</em>). Each item is an <code>&lt;li&gt;</code> (<em>list item</em>).</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">ul</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Apples&lt;/<span class="tk">li</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Bread&lt;/<span class="tk">li</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Milk&lt;/<span class="tk">li</span>&gt;
+&lt;/<span class="tk">ul</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><ul>
+  <li>Apples</li>
+  <li>Bread</li>
+  <li>Milk</li>
+</ul></body></html>" title="Result of the example" loading="lazy" style="height:120px"></iframe></div></div>
+<h2 id="ordered-lists">Ordered lists</h2>
+<p>A numbered list uses <code>&lt;ol&gt;</code> (<em>ordered list</em>). Use it when the order matters, for example the steps of a recipe.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">ol</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Boil the water&lt;/<span class="tk">li</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Add the pasta&lt;/<span class="tk">li</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Wait ten minutes&lt;/<span class="tk">li</span>&gt;
+&lt;/<span class="tk">ol</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><ol>
+  <li>Boil the water</li>
+  <li>Add the pasta</li>
+  <li>Wait ten minutes</li>
+</ol></body></html>" title="Result of the example" loading="lazy" style="height:120px"></iframe></div></div>
+<h2 id="nested-lists">Nested lists</h2>
+<p>A list can contain another list. The inner list goes <strong>inside</strong> an <code>&lt;li&gt;</code>.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">ul</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Fruit
+    &lt;<span class="tk">ul</span>&gt;
+      &lt;<span class="tk">li</span>&gt;Apple&lt;/<span class="tk">li</span>&gt;
+      &lt;<span class="tk">li</span>&gt;Banana&lt;/<span class="tk">li</span>&gt;
+    &lt;/<span class="tk">ul</span>&gt;
+  &lt;/<span class="tk">li</span>&gt;
+  &lt;<span class="tk">li</span>&gt;Vegetables&lt;/<span class="tk">li</span>&gt;
+&lt;/<span class="tk">ul</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><ul>
+  <li>Fruit
+    <ul>
+      <li>Apple</li>
+      <li>Banana</li>
+    </ul>
+  </li>
+  <li>Vegetables</li>
+</ul></body></html>" title="Result of the example" loading="lazy" style="height:150px"></iframe></div></div>
+<h2 id="links">Links</h2>
+<p>A link is created with the <code>&lt;a&gt;</code> tag (<em>anchor</em>). The attribute <code>href</code> (<em>hypertext reference</em>) contains the address of the destination. The content of the tag is the text the visitor clicks.</p>
+<div class="codeblock"><pre><code>&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"address"</span>&gt;Text of the link&lt;/<span class="tk">a</span>&gt;</code></pre></div>
+<h3 id="absolute-and-relative-addresses">Absolute and relative addresses</h3>
+<div class="tablewrap"><table><thead><tr><th>Type</th><th>Example</th><th>When to use it</th></tr></thead><tbody><tr><td><strong>Absolute</strong></td><td><code>https://www.wikipedia.org</code></td><td>To go to <strong>another website</strong></td></tr><tr><td><strong>Relative</strong></td><td><code>about.html</code></td><td>To go to a file in the <strong>same folder</strong></td></tr><tr><td><strong>Relative</strong></td><td><code>pages/contact.html</code></td><td>To go to a file inside a <strong>sub-folder</strong></td></tr><tr><td><strong>Relative</strong></td><td><code>../index.html</code></td><td>To go to a file in the <strong>parent folder</strong> (<code>..</code> means one folder up)</td></tr></tbody></table></div>
+<div class="codeblock"><pre><code>web-course/
+├── index.html
+├── about.html
+└── pages/
+    └── contact.html</code></pre></div>
+<p>From <code>index.html</code>, the link to the contact page is <code>pages/contact.html</code>. From <code>contact.html</code>, the link back to the home page is <code>../index.html</code>.</p>
+<h3 id="other-kinds-of-links">Other kinds of links</h3>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">p</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"https://www.wikipedia.org"</span> <span class="tb">target</span>=<span class="ts">"_blank"</span> <span class="tb">rel</span>=<span class="ts">"noopener"</span>&gt;Open in a new tab&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"mailto:name@example.com"</span>&gt;Send an e-mail&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"#bottom"</span>&gt;Jump to the end of this page&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">id</span>=<span class="ts">"bottom"</span>&gt;This is the end of the page.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><p><a href=&quot;https://www.wikipedia.org&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Open in a new tab</a></p>
+<p><a href=&quot;mailto:name@example.com&quot;>Send an e-mail</a></p>
+<p><a href=&quot;#bottom&quot;>Jump to the end of this page</a></p>
+<p id=&quot;bottom&quot;>This is the end of the page.</p></body></html>" title="Result of the example" loading="lazy" style="height:190px"></iframe></div></div>
+<ul><li><code>target="_blank"</code> opens the link in a <strong>new tab</strong>. Add <code>rel="noopener"</code> for safety.</li><li><code>mailto:</code> opens the e-mail program.</li><li><code>#name</code> jumps to the element whose <code>id</code> is <code>name</code> (an <strong>anchor</strong> inside the same page).</li></ul>
+<div class="callout tip"><strong>Tip:</strong> Write a <strong>meaningful</strong> text for a link: <em>Read the rules</em> is better than <em>click here</em>. It is clearer for everybody, and especially for people who use a screen reader.</div>
+<h2 id="a-navigation-menu">A navigation menu</h2>
+<p>A menu is simply a list of links.</p>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">ul</span>&gt;
+  &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"index.html"</span>&gt;Home&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+  &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"about.html"</span>&gt;About&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+  &lt;<span class="tk">li</span>&gt;&lt;<span class="tk">a</span> <span class="tb">href</span>=<span class="ts">"contact.html"</span>&gt;Contact&lt;/<span class="tk">a</span>&gt;&lt;/<span class="tk">li</span>&gt;
+&lt;/<span class="tk">ul</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><ul>
+  <li><a href=&quot;index.html&quot;>Home</a></li>
+  <li><a href=&quot;about.html&quot;>About</a></li>
+  <li><a href=&quot;contact.html&quot;>Contact</a></li>
+</ul></body></html>" title="Result of the example" loading="lazy" style="height:120px"></iframe></div></div>
+<p>With CSS you will later turn this list into a real horizontal menu.</p>
+<div class="pager"><a class="prev" href="04-html-exercises-1-3.html" rel="prev"><small>← Previous</small>Exercises (1/3)</a><a class="next" href="06-html-exercises-2-3.html" rel="next"><small>Next →</small>Exercises (2/3)</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

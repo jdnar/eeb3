@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colors and Text — HTML & CSS</title>
+<meta name="description" content="HTML &amp; CSS — Build and Style Web Pages — Colors and Text">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← All courses</a>
+  <p class="course-name">HTML &amp; CSS — Build and Style Web Pages</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details><summary>Part 1 · HTML</summary><ol><li class="k-theory"><a href="01-html-introduction-to-html.html"><span>Introduction to HTML</span></a></li>
+<li class="k-theory"><a href="02-html-html-structure.html"><span>HTML Structure</span></a></li>
+<li class="k-theory"><a href="03-html-text-tags.html"><span>Text Tags</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="05-html-lists-and-links.html"><span>Lists and Links</span></a></li>
+<li class="k-exercises"><a href="06-html-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="07-html-images-and-tables.html"><span>Images and Tables</span></a></li>
+<li class="k-exercises"><a href="08-html-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-theory"><a href="09-html-page-layout-with-semantic-tags.html"><span>Page Layout with Semantic Tags</span></a></li>
+<li class="k-project"><a href="10-html-project-1-a-personal-website.html"><span class="badge">Project</span><span>Project 1: A Personal Website</span></a></li></ol></details></li>
+<li class="group"><details open><summary>Part 2 · CSS</summary><ol><li class="k-theory"><a href="11-css-introduction-to-css.html"><span>Introduction to CSS</span></a></li>
+<li class="k-theory"><a href="12-css-selectors.html"><span>Selectors</span></a></li>
+<li class="k-exercises"><a href="13-css-exercises-1-4.html"><span>Exercises (1/4)</span></a></li>
+<li class="k-theory"><a href="14-css-colors-and-text.html" class="active" aria-current="page"><span>Colors and Text</span></a></li>
+<li class="k-exercises"><a href="15-css-exercises-2-4.html"><span>Exercises (2/4)</span></a></li>
+<li class="k-theory"><a href="16-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="17-css-exercises-3-4.html"><span>Exercises (3/4)</span></a></li>
+<li class="k-theory"><a href="18-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="19-css-exercises-4-4.html"><span>Exercises (4/4)</span></a></li>
+<li class="k-project"><a href="20-css-project-2-style-the-personal-website.html"><span class="badge">Project</span><span>Project 2: Style the Personal Website</span></a></li></ol></details></li>
+<li class="k-summary"><a href="21-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS › Part 2 · CSS</p><h1>Colors and Text</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#colors">Colors</a></li><li><a href="#fonts">Fonts</a></li><li><a href="#size-weight-and-style">Size, weight and style</a></li><li><a href="#text-layout">Text layout</a></li></ul></nav><h2 id="colors">Colors</h2>
+<p>Two properties are used all the time: <code>color</code> is the color of the <strong>text</strong> and <code>background-color</code> is the color of the <strong>background</strong>.</p>
+<div class="tablewrap"><table><thead><tr><th>Format</th><th>Example</th><th>Remark</th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><code>red</code>, <code>darkblue</code>, <code>tomato</code></td><td>About 140 names exist</td></tr><tr><td><strong>Hexadecimal</strong></td><td><code>#ff0000</code>, <code>#2e75b6</code>, <code>#fff</code></td><td>Red, green and blue from <code>00</code> to <code>ff</code></td></tr><tr><td><strong>RGB</strong></td><td><code>rgb(46, 117, 182)</code></td><td>Red, green, blue from 0 to 255</td></tr><tr><td><strong>RGBA</strong></td><td><code>rgba(0, 0, 0, 0.5)</code></td><td>The last number is the <strong>opacity</strong> (0 to 1)</td></tr></tbody></table></div>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.a</span> { <span class="tb">color</span>: white; <span class="tb">background-color</span>: <span class="tn">#2e75b6</span>; <span class="tb">padding</span>: <span class="tn">6px</span>; }
+  <span class="tb">.b</span> { <span class="tb">color</span>: rgb(<span class="tn">180</span>, <span class="tn">30</span>, <span class="tn">30</span>); <span class="tb">background-color</span>: rgba(<span class="tn">255</span>, <span class="tn">200</span>, <span class="tn">0</span>, <span class="tn">0.4</span>); <span class="tb">padding</span>: <span class="tn">6px</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"a"</span>&gt;White text on a blue background&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"b"</span>&gt;Dark red text on a transparent yellow&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .a { color: white; background-color: #2e75b6; padding: 6px; }
+  .b { color: rgb(180, 30, 30); background-color: rgba(255, 200, 0, 0.4); padding: 6px; }
+</style>
+<p class=&quot;a&quot;>White text on a blue background</p>
+<p class=&quot;b&quot;>Dark red text on a transparent yellow</p></body></html>" title="Result of the example" loading="lazy" style="height:110px"></iframe></div></div>
+<div class="callout tip"><strong>Tip:</strong> Choose few colors (two or three) and use them everywhere. Keep a <strong>good contrast</strong> between the text and its background so that the text is easy to read.</div>
+<h2 id="fonts">Fonts</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.t1</span> { <span class="tb">font-family</span>: Arial, Helvetica, sans-serif; }
+  <span class="tb">.t2</span> { <span class="tb">font-family</span>: Georgia, <span class="ts">"Times New Roman"</span>, serif; }
+  <span class="tb">.t3</span> { <span class="tb">font-family</span>: <span class="ts">"Courier New"</span>, monospace; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"t1"</span>&gt;A sans-serif font&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"t2"</span>&gt;A serif font&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"t3"</span>&gt;A monospace font&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .t1 { font-family: Arial, Helvetica, sans-serif; }
+  .t2 { font-family: Georgia, &quot;Times New Roman&quot;, serif; }
+  .t3 { font-family: &quot;Courier New&quot;, monospace; }
+</style>
+<p class=&quot;t1&quot;>A sans-serif font</p>
+<p class=&quot;t2&quot;>A serif font</p>
+<p class=&quot;t3&quot;>A monospace font</p></body></html>" title="Result of the example" loading="lazy" style="height:140px"></iframe></div></div>
+<p><code>font-family</code> accepts a <strong>list</strong>: if the first font is not installed, the browser tries the next one. Always end the list with a <strong>generic family</strong> (<code>serif</code>, <code>sans-serif</code> or <code>monospace</code>). Names with spaces go between quotes.</p>
+<h2 id="size-weight-and-style">Size, weight and style</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.big</span> { <span class="tb">font-size</span>: <span class="tn">28px</span>; }
+  <span class="tb">.bold</span> { <span class="tb">font-weight</span>: bold; }
+  <span class="tb">.light</span> { <span class="tb">font-weight</span>: <span class="tn">300</span>; }
+  <span class="tb">.slanted</span> { <span class="tb">font-style</span>: italic; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"big"</span>&gt;Big text (28px)&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"bold"</span>&gt;Bold text&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"slanted"</span>&gt;Italic text&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .big { font-size: 28px; }
+  .bold { font-weight: bold; }
+  .light { font-weight: 300; }
+  .slanted { font-style: italic; }
+</style>
+<p class=&quot;big&quot;>Big text (28px)</p>
+<p class=&quot;bold&quot;>Bold text</p>
+<p class=&quot;slanted&quot;>Italic text</p></body></html>" title="Result of the example" loading="lazy" style="height:140px"></iframe></div></div>
+<div class="tablewrap"><table><thead><tr><th>Unit</th><th>Meaning</th></tr></thead><tbody><tr><td><code>px</code></td><td>pixels: a fixed size</td></tr><tr><td><code>em</code></td><td>relative to the font size of the <strong>parent</strong> (<code>2em</code> = twice as big)</td></tr><tr><td><code>rem</code></td><td>relative to the font size of the <strong>page</strong> (usually 16px)</td></tr><tr><td><code>%</code></td><td>percentage of the value of the parent</td></tr></tbody></table></div>
+<h2 id="text-layout">Text layout</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
+  <span class="tb">.c</span> { <span class="tb">text-align</span>: center; }
+  <span class="tb">.r</span> { <span class="tb">text-align</span>: right; }
+  <span class="tb">.u</span> { <span class="tb">text-decoration</span>: underline; <span class="tb">text-transform</span>: uppercase; <span class="tb">letter-spacing</span>: <span class="tn">3px</span>; }
+  <span class="tb">.l</span> { <span class="tb">line-height</span>: <span class="tn">1.8</span>; }
+&lt;/<span class="tk">style</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"c"</span>&gt;Centered&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"r"</span>&gt;Right-aligned&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"u"</span>&gt;underlined uppercase&lt;/<span class="tk">p</span>&gt;
+&lt;<span class="tk">p</span> <span class="tb">class</span>=<span class="ts">"l"</span>&gt;A paragraph with a large line height makes a long text much easier to read, especially on a screen.&lt;/<span class="tk">p</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><style>
+  .c { text-align: center; }
+  .r { text-align: right; }
+  .u { text-decoration: underline; text-transform: uppercase; letter-spacing: 3px; }
+  .l { line-height: 1.8; }
+</style>
+<p class=&quot;c&quot;>Centered</p>
+<p class=&quot;r&quot;>Right-aligned</p>
+<p class=&quot;u&quot;>underlined uppercase</p>
+<p class=&quot;l&quot;>A paragraph with a large line height makes a long text much easier to read, especially on a screen.</p></body></html>" title="Result of the example" loading="lazy" style="height:220px"></iframe></div></div>
+<div class="tablewrap"><table><thead><tr><th>Property</th><th>Values (examples)</th></tr></thead><tbody><tr><td><code>text-align</code></td><td><code>left</code>, <code>center</code>, <code>right</code>, <code>justify</code></td></tr><tr><td><code>text-decoration</code></td><td><code>none</code>, <code>underline</code>, <code>line-through</code></td></tr><tr><td><code>text-transform</code></td><td><code>uppercase</code>, <code>lowercase</code>, <code>capitalize</code></td></tr><tr><td><code>line-height</code></td><td><code>1.5</code> (1.5 times the font size)</td></tr><tr><td><code>letter-spacing</code></td><td><code>2px</code></td></tr></tbody></table></div>
+<div class="callout note"><strong>Note:</strong> To use special fonts from the Internet (for instance Google Fonts), you add a <code>&lt;link&gt;</code> in the head. You will see that later; the standard fonts above work everywhere.</div>
+<div class="pager"><a class="prev" href="13-css-exercises-1-4.html" rel="prev"><small>← Previous</small>Exercises (1/4)</a><a class="next" href="15-css-exercises-2-4.html" rel="next"><small>Next →</small>Exercises (2/4)</a></div>
+
+</article>
+</main>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>
