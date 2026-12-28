@@ -13,6 +13,8 @@
 <ul><li><code>CREATE TABLE</code> tells SQL you want a new table.</li><li><code>celebs</code> is the name of the table.</li><li>The list in parentheses defines each column (attribute) and its data type: <code>id</code> stores an INTEGER, <code>name</code> stores TEXT, and <code>age</code> stores an INTEGER.</li></ul>
 <h2 id="2-2-insert">2.2 INSERT</h2>
 <p><code>INSERT INTO</code> adds a new row to a table. Use it whenever you want to add new records.</p>
+<figure class="diagram"><img src="images/insert-update-delete.svg" alt="INSERT adds a row, UPDATE changes a row and DELETE removes a row"><figcaption>INSERT, UPDATE and DELETE change the rows in a table.</figcaption></figure>
+
 <div class="codeblock"><pre><code><span class="tk">INSERT</span> <span class="tk">INTO</span> celebs (id, name, age)
 <span class="tk">VALUES</span> (<span class="tn">1</span>, <span class="ts">&#x27;Justin Bieber&#x27;</span>, <span class="tn">22</span>);</code></pre></div>
 <ul><li><code>INSERT INTO</code> adds the specified row or rows.</li><li><code>celebs</code> is the table the row is added to.</li><li><code>(id, name, age)</code> lists the columns that will receive data.</li><li><code>VALUES</code> introduces the data being inserted, here <code>(1, &#x27;Justin Bieber&#x27;, 22)</code>: the integer 1 goes in <code>id</code>, the text <code>Justin Bieber</code> in <code>name</code>, and 22 in <code>age</code>.</li></ul>

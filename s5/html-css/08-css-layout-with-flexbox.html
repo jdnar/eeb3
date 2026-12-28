@@ -44,6 +44,8 @@
 <div class="tablewrap"><table><thead><tr><th>Value</th><th>Behavior</th><th>Examples</th></tr></thead><tbody><tr><td><code>block</code></td><td>Starts on a new line and takes <strong>all the width</strong>; width, height and margins work</td><td><code>div</code>, <code>p</code>, <code>h1</code>, <code>ul</code>, <code>section</code></td></tr><tr><td><code>inline</code></td><td>Stays <strong>inside the line of text</strong>; width and height do not work</td><td><code>span</code>, <code>a</code>, <code>strong</code>, <code>img</code></td></tr><tr><td><code>inline-block</code></td><td>Stays in the line <strong>and</strong> accepts width, height and margins</td><td>buttons</td></tr><tr><td><code>none</code></td><td>The element is <strong>not displayed</strong></td><td></td></tr></tbody></table></div>
 <h2 id="flexbox">Flexbox</h2>
 <p><strong>Flexbox</strong> is the modern tool to arrange elements in a row or in a column. You apply <code>display: flex</code> to the <strong>container</strong>, and its direct children become <em>flex items</em>.</p>
+<figure class="diagram"><img src="images/flexbox-row.svg" alt="Flexbox arranging four menu boxes in an even row"><figcaption>Flexbox lines boxes up in a row and shares the space.</figcaption></figure>
+
 <div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">style</span>&gt;
   <span class="tb">.row</span> { <span class="tb">display</span>: flex; <span class="tb">gap</span>: <span class="tn">10px</span>; }
   <span class="tb">.row</span> <span class="tk">div</span> { <span class="tb">background</span>: <span class="tn">#2e75b6</span>; <span class="tb">color</span>: white; <span class="tb">padding</span>: <span class="tn">14px</span>; }

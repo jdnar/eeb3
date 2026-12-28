@@ -14,6 +14,8 @@
 <li>That server asks around the DNS hierarchy — root servers, then the <code>.org</code> servers, then example.org’s own server — until it gets the address.</li>
 <li>The answer is cached for a while, so the next visit is instant.</li></ol>
 <p>The whole dance usually takes a few hundredths of a second. When DNS breaks, the symptom is famous: “the internet works, but no website loads” — because apps that already know addresses keep working.</p>
+<figure class="diagram"><img src="images/dns-phonebook.svg" alt="DNS turning the name example.com into an IP address, like a phone book"><figcaption>DNS turns names people remember into IP addresses.</figcaption></figure>
+
 <h2 id="4-3-http-and-https">4.3 HTTP and HTTPS</h2>
 <p>Once the browser has an address, it speaks <strong>HTTP</strong>: it requests a page, the server responds with the page and a status code (<code>200</code> OK, <code>404</code> not found). <strong>HTTPS</strong> is HTTP inside an encrypted tunnel (port 443, the padlock): nobody between you and the server can read or alter the traffic. Modern browsers warn loudly about plain HTTP for a reason — never enter passwords on a page without the padlock.</p>
 <h2 id="4-4-anatomy-of-a-url">4.4 Anatomy of a URL</h2>

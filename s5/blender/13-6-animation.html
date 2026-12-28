@@ -9,6 +9,8 @@
 <li>Move the playhead to frame 30, move the object, press <strong>I</strong> again.</li>
 <li>Press <strong>Space</strong> to play. The object glides between the two poses.</li></ol>
 <p>At the default 24 frames per second, frame 24 is one second in. Set the start and end frames in the Timeline or Output properties.</p>
+<figure class="diagram"><img src="images/keyframes.svg" alt="A bouncing ball with keyframes at the start and end and Blender filling the middle"><figcaption>Set keyframes at the start and end; Blender fills the middle.</figcaption></figure>
+
 <h2 id="6-2-timing-and-easing">6.2 Timing and easing</h2>
 <p>Real movement speeds up and slows down. Blender’s default interpolation already eases in and out. For a bounce, keyframe the ball at the top (slow), at the floor (fast, with a squash: scale Z down, X/Y up for 2 frames), and back at the top.</p>
 <div class="tablewrap"><table><thead><tr><th scope="col"><strong>Idea</strong></th><th scope="col"><strong>How</strong></th></tr></thead><tbody><tr><td>Faster movement</td><td>Keyframes closer together in time</td></tr><tr><td>Pause</td><td>Same pose keyframed at two different frames</td></tr><tr><td>Loop</td><td>End pose = start pose; set the end frame one before the repeat</td></tr><tr><td>Rotate continuously</td><td>Keyframe rotation 0° at frame 1 and 360° at the last frame</td></tr></tbody></table></div>

@@ -11,6 +11,8 @@ console.log(area(3, 4));   // 12
 console.log(area(10, 2));  // 20</code></pre></div>
 <h2 id="4-1-return-vs-log">4.1 return is not console.log</h2>
 <p><code>console.log</code> only shows a value. <code>return</code> hands it back so the rest of the program can use it: <code>const total = area(3, 4) + area(2, 2);</code> A function without <code>return</code> gives back <code>undefined</code>.</p>
+<figure class="diagram"><img src="images/function-machine.svg" alt="A JavaScript function turning the input Ana into the output Hi Ana"><figcaption>A function takes an input and returns an output.</figcaption></figure>
+
 <h2 id="4-2-default-parameters">4.2 Default parameters</h2>
 <div class="codeblock"><pre><code>function greet(name = &quot;friend&quot;) {
   return `Hello, ${name}!`;

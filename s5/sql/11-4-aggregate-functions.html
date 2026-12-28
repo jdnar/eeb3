@@ -29,6 +29,8 @@
 <h2 id="4-6-group-by">4.6 GROUP BY</h2>
 <h3 id="grouping-based-on-a-column">Grouping based on a column</h3>
 <p>Often we want an aggregate for data with certain characteristics. For example, in the <code>movie</code> database we might want the mean IMDb rating for each year. We could write one query per year…</p>
+<figure class="diagram"><img src="images/group-by-count.svg" alt="Grouping pets by type and counting three dogs and two cats"><figcaption>GROUP BY makes one row per group, with a count for each.</figcaption></figure>
+
 <div class="codeblock"><pre><code><span class="tk">SELECT</span> <span class="tk">AVG</span>(imdb_rating) <span class="tk">FROM</span> movie <span class="tk">WHERE</span> year = <span class="tn">1999</span>;
 <span class="tk">SELECT</span> <span class="tk">AVG</span>(imdb_rating) <span class="tk">FROM</span> movie <span class="tk">WHERE</span> year = <span class="tn">2000</span>;
 <span class="tk">SELECT</span> <span class="tk">AVG</span>(imdb_rating) <span class="tk">FROM</span> movie <span class="tk">WHERE</span> year = <span class="tn">2001</span>;

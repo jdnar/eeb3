@@ -8,6 +8,8 @@
 <p>Ranges use a colon: <code>B2:B10</code> means every cell from B2 to B10. You can also combine separate cells: <code>=SUM(B2, B5, B9)</code>.</p>
 <h2 id="3-2-if">3.2 Making decisions with IF</h2>
 <p><code>IF</code> tests a condition and returns one value if it is true and another if it is false:</p>
+<figure class="diagram"><img src="images/if-decision.svg" alt="An IF decision: grade 7 is at least 5, so the answer is Pass"><figcaption>IF checks a condition and chooses one of two answers.</figcaption></figure>
+
 <div class="codeblock"><pre><code>=IF(B2&gt;=5, &quot;Pass&quot;, &quot;Fail&quot;)</code></pre></div>
 <p>Comparisons use <code>=</code>, <code>&lt;&gt;</code> (not equal), <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code> and <code>&gt;=</code>. Text results go in double quotes. Combine conditions with <code>AND</code> and <code>OR</code>:</p>
 <div class="codeblock"><pre><code>=IF(AND(B2&gt;=5, C2&gt;=5), &quot;Pass both&quot;, &quot;Keep practising&quot;)</code></pre></div>
