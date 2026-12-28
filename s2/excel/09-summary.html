@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Summary — Excel</title><meta name="description" content="Excel — Spreadsheets Level 2 — Summary"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S2 subjects</a><p class="course-name">Excel — Spreadsheets Level 2</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-functions-average-min-max-count.html"><span>1. Functions: AVERAGE, MIN, MAX, COUNT</span></a></li><li class="k-warmup"><a href="02-warm-up-1-class-scores.html"><span>Warm-up 1: Class Scores</span></a></li><li class="k-theory"><a href="03-2-if-and-copying-formulas.html"><span>2. Decisions with IF, and Copying Formulas</span></a></li><li class="k-exercises"><a href="04-exercises-functions-if-1-6.html"><span>Exercises: Functions and IF (1–6)</span></a></li><li class="k-theory"><a href="05-3-sorting-and-filtering.html"><span>3. Sorting and Filtering</span></a></li><li class="k-project"><a href="06-project-1-analyse-the-data.html"><span class="badge">Project</span><span>Project 1: Analyse the Data</span></a></li><li class="k-theory"><a href="07-4-line-and-pie-charts.html"><span>4. Line Charts and Pie Charts</span></a></li><li class="k-project"><a href="08-project-2-budget-planner.html"><span class="badge">Project</span><span>Project 2: Budget Planner</span></a></li><li class="k-summary"><a href="09-summary.html" class="active" aria-current="page"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Summary</h1>
+<p class="crumb">Excel · Quick reference</p>
+<h2 id="functions">Functions</h2>
+<div class="codeblock"><pre><code>=SUM(B2:B9)        total
+=AVERAGE(B2:B9)    mean (ignores empty cells)
+=MIN(B2:B9)        smallest
+=MAX(B2:B9)        largest
+=COUNT(B2:B9)      how many numbers
+=COUNTA(A2:A9)     how many non-empty cells
+=IF(B2&gt;=5, &quot;Pass&quot;, &quot;Try again&quot;)   decide
+=IF(B2&gt;=$E$1, &quot;Pass&quot;, &quot;Try again&quot;)  $E$1 never moves when copied</code></pre></div>
+<h2 id="key-ideas">Key ideas</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Idea</strong></th><th scope="col"><strong>Remember</strong></th></tr></thead><tbody><tr><td>Range</td><td><code>B2:B9</code> = from B2 to B9</td></tr><tr><td>Relative reference</td><td><code>B2</code> adjusts when copied down — right for per-row formulas</td></tr><tr><td>Absolute reference</td><td><code>$E$1</code> (press F4) stays fixed — right for one shared value</td></tr><tr><td>Sort</td><td>Data → Sort, whole table, headers ticked. Never sort one column alone</td></tr><tr><td>Filter</td><td>Data → Filter hides rows; blue row numbers mean a filter is on</td></tr><tr><td>Line chart</td><td>Change over time</td></tr><tr><td>Pie chart</td><td>Share of one whole, about six slices maximum, percentages on</td></tr></tbody></table></div>
+<h2 id="golden-rules">Golden rules</h2>
+<ul><li>Formulas calculate; humans type only data and labels.</li>
+<li>Test every formula by changing an input.</li>
+<li>Read the last copied formula in the formula bar.</li>
+<li>Title every chart with its message.</li></ul>
+<div class="pager"><a class="prev" href="08-project-2-budget-planner.html" rel="prev"><small>← Previous</small>Project 2: Budget Planner</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>

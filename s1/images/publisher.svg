@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Publisher poster"><title>Publisher poster</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#ccfbf1"/>
+<rect x="58" y="34" width="124" height="172" rx="10" fill="#ffffff" stroke="#077568" stroke-width="8"/>
+<rect x="58" y="34" width="124" height="42" rx="10" fill="#077568"/>
+<text x="120" y="64" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">POSTER</text>
+<circle cx="94" cy="112" r="15" fill="#f59e0b"/>
+<path d="M72 156 L104 122 L128 146 L146 128 L168 156 Z" fill="#5eead4" stroke="#077568" stroke-width="4" stroke-linejoin="round"/>
+<path d="M80 182 h80" stroke="#99f6e4" stroke-width="9" stroke-linecap="round"/></svg>

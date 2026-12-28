@@ -13,7 +13,17 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S5 | Blender | [`s5/blender/`](s5/blender/index.html) | 16 |
 | S5 | JavaScript | [`s5/javascript/`](s5/javascript/index.html) | 16 |
 | S5 | Networking | [`s5/networking/`](s5/networking/index.html) | 16 |
-| S1, S2, S3 | *(no courses yet)* | [`s1/`](s1/index.html), [`s2/`](s2/index.html), [`s3/`](s3/index.html) | placeholder |
+| S1 | Word | [`s1/word/`](s1/word/index.html) | 10 |
+| S1 | Excel | [`s1/excel/`](s1/excel/index.html) | 10 |
+| S1 | PowerPoint | [`s1/powerpoint/`](s1/powerpoint/index.html) | 10 |
+| S1 | Outlook | [`s1/outlook/`](s1/outlook/index.html) | 10 |
+| S1 | Publisher | [`s1/publisher/`](s1/publisher/index.html) | 10 |
+| S2 | Word | [`s2/word/`](s2/word/index.html) | 10 |
+| S2 | Excel | [`s2/excel/`](s2/excel/index.html) | 10 |
+| S2 | PowerPoint | [`s2/powerpoint/`](s2/powerpoint/index.html) | 10 |
+| S2 | Outlook | [`s2/outlook/`](s2/outlook/index.html) | 10 |
+| S2 | Publisher | [`s2/publisher/`](s2/publisher/index.html) | 10 |
+| S3 | *(no courses yet)* | [`s3/`](s3/index.html) | placeholder |
 
 ## Structure
 
@@ -22,7 +32,13 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 ├── index.html            # home page: choose a year (S1 … S5)
 ├── .nojekyll             # tells GitHub Pages to serve the files as they are
 ├── assets/               # style.css and app.js shared by all the pages
-├── s1/ s2/ s3/           # index.html only (coming soon)
+├── s1/
+│   ├── index.html        # the subjects of S1
+│   ├── word/ excel/ powerpoint/ outlook/ publisher/
+├── s2/
+│   ├── index.html        # the subjects of S2
+│   ├── word/ excel/ powerpoint/ outlook/ publisher/
+├── s3/                   # index.html only (coming soon)
 ├── s4/
 │   ├── index.html        # the subjects of S4
 │   ├── python/           # Python S4

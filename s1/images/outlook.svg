@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Outlook email"><title>Outlook email</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#dbeafe"/>
+<rect x="36" y="62" width="168" height="116" rx="14" fill="#ffffff" stroke="#0f6cbd" stroke-width="8"/>
+<path d="M44 74 L120 140 L196 74" fill="none" stroke="#0f6cbd" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="188" cy="56" r="24" fill="#f59e0b" stroke="#ffffff" stroke-width="6"/>
+<text x="188" y="66" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">1</text></svg>
