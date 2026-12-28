@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Game Design controller"><title>Game Design controller</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#ede9fe"/>
+<rect x="26" y="66" width="188" height="108" rx="54" fill="#7c3aed" stroke="#2e1065" stroke-width="8"/>
+<rect x="58" y="94" width="22" height="52" rx="6" fill="#ffffff"/>
+<rect x="43" y="109" width="52" height="22" rx="6" fill="#ffffff"/>
+<circle cx="168" cy="96" r="13" fill="#f87171"/>
+<circle cx="194" cy="120" r="13" fill="#facc15"/>
+<circle cx="168" cy="144" r="13" fill="#4ade80"/>
+<circle cx="142" cy="120" r="13" fill="#38bdf8"/>
+<circle cx="102" cy="142" r="14" fill="#2e1065" stroke="#ffffff" stroke-width="4"/>
+<path d="M120 30 l6 13 14 2 -10 10 2 14 -12 -7 -12 7 2 -14 -10 -10 14 -2 Z" fill="#facc15" stroke="#b45309" stroke-width="4" stroke-linejoin="round"/></svg>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Summary — APIs &amp; Web Data</title><meta name="description" content="APIs &amp; Web Data — Use Other People’s Data — Summary"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">APIs &amp; Web Data — Use Other People’s Data</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-an-api-requests-and-responses.html"><span>1. What Is an API? Requests and Responses</span></a></li><li class="k-warmup"><a href="02-warm-up-1-read-a-json-response.html"><span>Warm-up 1: Read a JSON Response</span></a></li><li class="k-theory"><a href="03-2-fetch-a-public-api-with-javascript.html"><span>2. Fetch a Public API with JavaScript</span></a></li><li class="k-exercises"><a href="04-exercises-working-with-json-1-6.html"><span>Exercises: Working with JSON (1–6)</span></a></li><li class="k-theory"><a href="05-3-keys-limits-and-errors.html"><span>3. Keys, Limits and Errors</span></a></li><li class="k-project"><a href="06-project-1-page-that-shows-api-data.html"><span class="badge">Project</span><span>Project 1: A Page That Shows API Data</span></a></li><li class="k-theory"><a href="07-4-open-data-licences-and-python.html"><span>4. Open Data, Licences and Python</span></a></li><li class="k-project"><a href="08-project-2-mini-data-dashboard.html"><span class="badge">Project</span><span>Project 2: Mini Data Dashboard</span></a></li><li class="k-summary"><a href="09-summary.html" class="active" aria-current="page"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Summary</h1>
+<p class="crumb">APIs &amp; Web Data · Quick reference</p>
+<h2 id="key-ideas">Key ideas</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Idea</strong></th><th scope="col"><strong>In one line</strong></th></tr></thead><tbody><tr><td><strong>API</strong></td><td>An agreed way for programs to ask each other for data/actions — the waiter, not the kitchen</td></tr><tr><td><strong>Request</strong></td><td>Method (GET) + URL: base + endpoint + query parameters</td></tr><tr><td><strong>Status codes</strong></td><td>2xx success · 4xx your request was wrong · 5xx their server broke · 429 slow down</td></tr><tr><td><strong>JSON</strong></td><td>Text data: objects of key: value pairs, lists, strings, numbers, booleans, null</td></tr><tr><td><strong>fetch pattern</strong></td><td>await fetch → check response.ok → await response.json() → display, inside try/catch</td></tr><tr><td><strong>API key</strong></td><td>Your secret name tag: never publish it; secret keys belong on a server</td></tr><tr><td><strong>Rate limit</strong></td><td>Maximum requests allowed: cache, reuse, never loop-fetch</td></tr><tr><td><strong>Open data licence</strong></td><td>CC0/CC BY/CC BY-SA/ODbL: reuse is allowed, attribution usually required</td></tr></tbody></table></div>
+<h2 id="the-pattern-to-remember">The pattern to remember</h2>
+<div class="codeblock"><pre><code>async function loadData(url) {
+  try {
+    const response = await fetch(url);
+    if (!response.ok) {
+      throw new Error(&quot;HTTP &quot; + response.status);
+    }
+    const data = await response.json();
+    document.querySelector(&quot;#out&quot;).textContent = data.setup;
+  } catch (error) {
+    document.querySelector(&quot;#out&quot;).textContent =
+      &quot;Could not load data. Try again later.&quot;;
+  }
+}</code></pre></div>
+<h2 id="golden-rules">Golden rules</h2>
+<ul><li>Read the documentation first — it is the menu.</li>
+<li>Check response.ok; design loading, success and error states.</li>
+<li>textContent for internet data, encodeURIComponent for user input.</li>
+<li>Never publish keys; respect rate limits; cache instead of refetching.</li>
+<li>Credit your sources and respect their licences.</li></ul>
+<div class="pager"><a class="prev" href="08-project-2-mini-data-dashboard.html" rel="prev"><small>← Previous</small>Project 2: Mini Data Dashboard</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>

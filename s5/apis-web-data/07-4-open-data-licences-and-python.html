@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Open Data, Licences and Python — APIs &amp; Web Data</title><meta name="description" content="APIs &amp; Web Data — Use Other People’s Data — 4. Open Data, Licences and Python"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">APIs &amp; Web Data — Use Other People’s Data</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-an-api-requests-and-responses.html"><span>1. What Is an API? Requests and Responses</span></a></li><li class="k-warmup"><a href="02-warm-up-1-read-a-json-response.html"><span>Warm-up 1: Read a JSON Response</span></a></li><li class="k-theory"><a href="03-2-fetch-a-public-api-with-javascript.html"><span>2. Fetch a Public API with JavaScript</span></a></li><li class="k-exercises"><a href="04-exercises-working-with-json-1-6.html"><span>Exercises: Working with JSON (1–6)</span></a></li><li class="k-theory"><a href="05-3-keys-limits-and-errors.html"><span>3. Keys, Limits and Errors</span></a></li><li class="k-project"><a href="06-project-1-page-that-shows-api-data.html"><span class="badge">Project</span><span>Project 1: A Page That Shows API Data</span></a></li><li class="k-theory"><a href="07-4-open-data-licences-and-python.html" class="active" aria-current="page"><span>4. Open Data, Licences and Python</span></a></li><li class="k-project"><a href="08-project-2-mini-data-dashboard.html"><span class="badge">Project</span><span>Project 2: Mini Data Dashboard</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Open Data, Licences and Python</h1>
+<p>Behind many APIs sits <strong>open data</strong>: datasets published for anyone to reuse — weather observations, transport timetables, maps, statistics, museum collections. Open does not mean “no rules”: it means the rules are stated in a <strong>licence</strong> instead of negotiated.</p>
+<h2 id="4-1-licences-in-plain-words">4.1 Licences in plain words</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Licence you will meet</strong></th><th scope="col"><strong>You may…</strong></th><th scope="col"><strong>You must…</strong></th></tr></thead><tbody><tr><td><strong>CC0 / public domain</strong></td><td>Use for anything</td><td>Nothing (crediting is still polite)</td></tr><tr><td><strong>CC BY</strong></td><td>Use, modify, even commercially</td><td>Credit the source</td></tr><tr><td><strong>CC BY-SA</strong></td><td>Use and modify</td><td>Credit, and share your version under the same licence</td></tr><tr><td><strong>ODbL</strong> (e.g. OpenStreetMap)</td><td>Use and modify the database</td><td>Credit, and share derived databases alike</td></tr><tr><td><strong>API terms of use</strong></td><td>Whatever the provider states</td><td>Respect limits, attribution, and “no resale” clauses if present</td></tr></tbody></table></div>
+<p>Before building on data, answer three questions: Who published it? Under what licence or terms? What attribution do they require? Put the credit on your page — it is usually one line, and it is how open data stays open.</p>
+<h2 id="4-2-judging-data-quality">4.2 Judging data quality</h2>
+<ul><li><strong>Freshness:</strong> when was it last updated? A timetable from last year is a trap.</li>
+<li><strong>Coverage:</strong> which places/people/periods are missing? Absence is information too.</li>
+<li><strong>Authority:</strong> an official statistics office and a random spreadsheet are not equals.</li>
+<li><strong>Stability:</strong> will this API still exist next term? Prefer documented, versioned, widely used services for projects you keep.</li></ul>
+<h2 id="4-3-the-same-ideas-in-python">4.3 The same ideas in Python</h2>
+<p>Everything transfers. With the <code>requests</code> library, a GET, a status check and JSON parsing look like this:</p>
+<div class="codeblock"><pre><code>import requests
+
+url = &quot;https://official-joke-api.appspot.com/random_joke&quot;
+try:
+    response = requests.get(url, timeout=10)  # never wait forever
+    response.raise_for_status()               # error if not 2xx
+    data = response.json()
+    print(data[&quot;setup&quot;])
+    print(data[&quot;punchline&quot;])
+except requests.RequestException as error:
+    print(&quot;Request failed:&quot;, error)</code></pre></div>
+<ul><li><code>timeout=10</code> — never wait forever for a server that may never answer.</li>
+<li><code>raise_for_status()</code> — the Python twin of checking <code>response.ok</code>.</li>
+<li><code>response.json()</code> — JSON becomes dictionaries and lists, exactly as in the AI &amp; Data Science course.</li>
+<li>Secret keys, if ever needed, come from environment variables — never typed into code you share.</li></ul>
+<div class="callout note"><strong>Note: </strong>Server-side code (Python) is also where secret-key APIs belong: the key stays on your machine/server instead of being shipped to every visitor’s browser.</div>
+<div class="pager"><a class="prev" href="06-project-1-page-that-shows-api-data.html" rel="prev"><small>← Previous</small>Project 1: A Page That Shows API Data</a><a class="next" href="08-project-2-mini-data-dashboard.html" rel="next"><small>Next →</small>Project 2: Mini Data Dashboard</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

@@ -8,6 +8,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S4 | HTML & CSS S4 | [`s4/html-css/`](s4/html-css/index.html) | 18 |
 | S4 | Arduino | [`s4/arduino/`](s4/arduino/index.html) | 10 |
 | S4 | Cybersecurity & Encryption | [`s4/cybersecurity/`](s4/cybersecurity/index.html) | 10 |
+| S4 | Vector Graphics | [`s4/vector-graphics/`](s4/vector-graphics/index.html) | 10 |
+| S4 | Word Advanced | [`s4/word-advanced/`](s4/word-advanced/index.html) | 10 |
 | S5 | Python S5 | [`s5/python/`](s5/python/index.html) | 29 |
 | S5 | SQL | [`s5/sql/`](s5/sql/index.html) | 20 |
 | S5 | HTML & CSS S5 | [`s5/html-css/`](s5/html-css/index.html) | 14 |
@@ -17,6 +19,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S5 | Networking | [`s5/networking/`](s5/networking/index.html) | 16 |
 | S5 | AI & Data Science | [`s5/ai-data-science/`](s5/ai-data-science/index.html) | 10 |
 | S5 | Git & GitHub | [`s5/git-github/`](s5/git-github/index.html) | 10 |
+| S5 | UX/UI Design | [`s5/ux-ui-design/`](s5/ux-ui-design/index.html) | 10 |
+| S5 | APIs & Web Data | [`s5/apis-web-data/`](s5/apis-web-data/index.html) | 10 |
 | S1 | Word | [`s1/word/`](s1/word/index.html) | 10 |
 | S1 | Excel | [`s1/excel/`](s1/excel/index.html) | 10 |
 | S1 | PowerPoint | [`s1/powerpoint/`](s1/powerpoint/index.html) | 10 |
@@ -24,6 +28,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S1 | Publisher | [`s1/publisher/`](s1/publisher/index.html) | 10 |
 | S1 | Digital Citizenship & Online Safety | [`s1/digital-citizenship/`](s1/digital-citizenship/index.html) | 10 |
 | S1 | Files, Folders & Cloud | [`s1/files-cloud/`](s1/files-cloud/index.html) | 10 |
+| S1 | Computer Basics | [`s1/computer-basics/`](s1/computer-basics/index.html) | 10 |
+| S1 | Internet Research | [`s1/internet-research/`](s1/internet-research/index.html) | 10 |
 | S2 | Word | [`s2/word/`](s2/word/index.html) | 10 |
 | S2 | Excel | [`s2/excel/`](s2/excel/index.html) | 10 |
 | S2 | PowerPoint | [`s2/powerpoint/`](s2/powerpoint/index.html) | 10 |
@@ -31,6 +37,7 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S2 | Publisher | [`s2/publisher/`](s2/publisher/index.html) | 10 |
 | S2 | Video Editing | [`s2/video-editing/`](s2/video-editing/index.html) | 10 |
 | S2 | Cybersecurity Basics | [`s2/cybersecurity/`](s2/cybersecurity/index.html) | 10 |
+| S2 | Audio & Podcast | [`s2/audio-podcast/`](s2/audio-podcast/index.html) | 10 |
 | S3 | Scratch | [`s3/scratch/`](s3/scratch/index.html) | 10 |
 | S3 | Tinkercad | [`s3/tinkercad/`](s3/tinkercad/index.html) | 10 |
 | S3 | LEGO Education SPIKE | [`s3/lego-spike/`](s3/lego-spike/index.html) | 10 |
@@ -40,6 +47,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S3 | Photoshop | [`s3/photoshop/`](s3/photoshop/index.html) | 10 |
 | S3 | Web Design | [`s3/web-design/`](s3/web-design/index.html) | 10 |
 | S3 | micro:bit | [`s3/microbit/`](s3/microbit/index.html) | 10 |
+| S3 | App Inventor | [`s3/app-inventor/`](s3/app-inventor/index.html) | 10 |
+| S3 | Game Design | [`s3/game-design/`](s3/game-design/index.html) | 10 |
 
 ## Structure
 
@@ -51,22 +60,27 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 ├── s1/
 │   ├── index.html        # the subjects of S1
 │   ├── word/ excel/ powerpoint/ outlook/ publisher/
-│   └── digital-citizenship/ files-cloud/
+│   ├── digital-citizenship/ files-cloud/
+│   └── computer-basics/ internet-research/
 ├── s2/
 │   ├── index.html        # the subjects of S2
 │   ├── word/ excel/ powerpoint/ outlook/ publisher/
-│   └── video-editing/ cybersecurity/
+│   ├── video-editing/ cybersecurity/
+│   └── audio-podcast/
 ├── s3/
 │   ├── index.html        # the subjects of S3
 │   ├── scratch/ tinkercad/ lego-spike/ turtle/
 │   ├── excel/ access/ photoshop/
-│   └── web-design/ microbit/
+│   ├── web-design/ microbit/
+│   └── app-inventor/ game-design/
 ├── s4/
 │   ├── index.html        # the subjects of S4
 │   ├── python/           # Python S4
 │   ├── html-css/         # HTML & CSS S4 (with starter files)
 │   ├── arduino/          # Arduino
-│   └── cybersecurity/    # Cybersecurity & Encryption
+│   ├── cybersecurity/    # Cybersecurity & Encryption
+│   ├── vector-graphics/  # Vector Graphics
+│   └── word-advanced/    # Word Advanced
 └── s5/
     ├── index.html        # the subjects of S5
     ├── python/           # Python S5
@@ -77,7 +91,9 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
     ├── javascript/       # JavaScript
     ├── networking/       # Networking
     ├── ai-data-science/  # AI & Data Science
-    └── git-github/       # Git & GitHub
+    ├── git-github/       # Git & GitHub
+    ├── ux-ui-design/     # UX/UI Design
+    └── apis-web-data/    # APIs & Web Data
 ```
 
 All links are **relative**, so the site works from any folder, from a GitHub Pages project URL, or just by double-clicking `index.html` on your computer. Model solutions are **not** in this site: they are in the separate private package.

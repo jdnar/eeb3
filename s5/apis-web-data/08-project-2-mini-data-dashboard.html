@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project 2: Mini Data Dashboard — APIs &amp; Web Data</title><meta name="description" content="APIs &amp; Web Data — Use Other People’s Data — Project 2: Mini Data Dashboard"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">APIs &amp; Web Data — Use Other People’s Data</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-an-api-requests-and-responses.html"><span>1. What Is an API? Requests and Responses</span></a></li><li class="k-warmup"><a href="02-warm-up-1-read-a-json-response.html"><span>Warm-up 1: Read a JSON Response</span></a></li><li class="k-theory"><a href="03-2-fetch-a-public-api-with-javascript.html"><span>2. Fetch a Public API with JavaScript</span></a></li><li class="k-exercises"><a href="04-exercises-working-with-json-1-6.html"><span>Exercises: Working with JSON (1–6)</span></a></li><li class="k-theory"><a href="05-3-keys-limits-and-errors.html"><span>3. Keys, Limits and Errors</span></a></li><li class="k-project"><a href="06-project-1-page-that-shows-api-data.html"><span class="badge">Project</span><span>Project 1: A Page That Shows API Data</span></a></li><li class="k-theory"><a href="07-4-open-data-licences-and-python.html"><span>4. Open Data, Licences and Python</span></a></li><li class="k-project"><a href="08-project-2-mini-data-dashboard.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 2: Mini Data Dashboard</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Project 2: Mini Data Dashboard</h1>
+<p>Combine two live data sources into one dashboard page — for example current weather (Open-Meteo, no key) and an exchange rate (Frankfurter, no key), or weather plus a daily joke. The real challenge is not fetching: it is failing gracefully, one panel at a time.</p>
+<h2 id="plan">Plan</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Choose two no-key APIs and read both documentations. Note endpoints, fields, limits and attribution.</li><li>Sketch the dashboard: a card per data source, each with its own loading/error area, plus a header with place/date and source credits.</li><li>Decide refresh behaviour: load once on open, plus a Refresh button. No automatic hammering.</li></ul></div>
+<h2 id="make-it">Make it</h2>
+<p>Starter pattern — adapt the fields to your APIs. Notice that each panel loads and fails <strong>independently</strong>:</p>
+<div class="codeblock"><pre><code>async function loadWeather() {
+  const url = &quot;https://api.open-meteo.com/v1/forecast&quot;
+    + &quot;?latitude=50.85&amp;longitude=4.35&quot;
+    + &quot;&amp;current=temperature_2m,wind_speed_10m&quot;;
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(&quot;HTTP &quot; + response.status);
+  }
+  const data = await response.json();
+  return data.current;   // { temperature_2m: ..., wind_speed_10m: ... }
+}
+
+async function loadRate() {
+  const url = &quot;https://api.frankfurter.app/latest?from=EUR&amp;to=USD&quot;;
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(&quot;HTTP &quot; + response.status);
+  }
+  const data = await response.json();
+  return data.rates.USD;
+}
+
+// Load both panels independently: one failure must not
+// blank the whole dashboard.
+loadWeather()
+  .then(w =&gt; {
+    document.querySelector(&quot;#weather&quot;).textContent =
+      w.temperature_2m + &quot; °C, wind &quot; + w.wind_speed_10m + &quot; km/h&quot;;
+  })
+  .catch(() =&gt; {
+    document.querySelector(&quot;#weather&quot;).textContent =
+      &quot;Weather unavailable right now.&quot;;
+  });
+
+loadRate()
+  .then(rate =&gt; {
+    document.querySelector(&quot;#rate&quot;).textContent =
+      &quot;1 EUR = &quot; + rate + &quot; USD&quot;;
+  })
+  .catch(() =&gt; {
+    document.querySelector(&quot;#rate&quot;).textContent =
+      &quot;Exchange rate unavailable right now.&quot;;
+  });</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Build both cards with real data, styled consistently, units shown (°C, km/h, currency codes).</li><li>Show when the data was fetched (“Updated 14:32”) and credit both sources.</li><li>Refresh button refetches both panels and shows loading states again.</li></ul></div>
+<div class="callout tip"><strong>Tip: </strong>Coordinates for Open-Meteo: latitude/longitude of your town from any map. Exchange rates: Frankfurter’s <code>from</code>/<code>to</code> parameters take currency codes like EUR, USD, GBP.</div>
+<h2 id="test-like-an-enemy">Test like an enemy</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Go offline and reload: both cards show friendly errors, layout intact.</li><li>Break one URL only: the other card still works. That independence is the point of the design.</li><li>Click Refresh ten times quickly: your code should not fire twenty requests (disable the button while loading).</li></ul></div>
+<h2 id="check">Check</h2>
+<div class="tasks"><strong>Checklist</strong><ul class="checklist"><li>Two real APIs, correct fields and units, sources credited.</li><li>Each panel has loading, success and error states; failures are independent.</li><li>response.ok checked, textContent used, no keys anywhere in the code.</li><li>Refresh is polite: no loops, no duplicate in-flight requests.</li></ul></div>
+<div class="pager"><a class="prev" href="07-4-open-data-licences-and-python.html" rel="prev"><small>← Previous</small>4. Open Data, Licences and Python</a><a class="next" href="09-summary.html" rel="next"><small>Next →</small>Summary</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

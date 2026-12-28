@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Warm-up 1: Read a JSON Response — APIs &amp; Web Data</title><meta name="description" content="APIs &amp; Web Data — Use Other People’s Data — Warm-up 1: Read a JSON Response"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">APIs &amp; Web Data — Use Other People’s Data</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-an-api-requests-and-responses.html"><span>1. What Is an API? Requests and Responses</span></a></li><li class="k-warmup"><a href="02-warm-up-1-read-a-json-response.html" class="active" aria-current="page"><span>Warm-up 1: Read a JSON Response</span></a></li><li class="k-theory"><a href="03-2-fetch-a-public-api-with-javascript.html"><span>2. Fetch a Public API with JavaScript</span></a></li><li class="k-exercises"><a href="04-exercises-working-with-json-1-6.html"><span>Exercises: Working with JSON (1–6)</span></a></li><li class="k-theory"><a href="05-3-keys-limits-and-errors.html"><span>3. Keys, Limits and Errors</span></a></li><li class="k-project"><a href="06-project-1-page-that-shows-api-data.html"><span class="badge">Project</span><span>Project 1: A Page That Shows API Data</span></a></li><li class="k-theory"><a href="07-4-open-data-licences-and-python.html"><span>4. Open Data, Licences and Python</span></a></li><li class="k-project"><a href="08-project-2-mini-data-dashboard.html"><span class="badge">Project</span><span>Project 2: Mini Data Dashboard</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Warm-up 1: Read a JSON Response</h1>
+<p>Before fetching anything, learn to read what comes back. Work on paper or in a text file; no internet needed.</p>
+<h2 id="step-1-1">Step 1.1 — Dissect the joke</h2>
+<div class="codeblock"><pre><code>{
+  &quot;type&quot;: &quot;general&quot;,
+  &quot;setup&quot;: &quot;Why did the robot go on holiday?&quot;,
+  &quot;punchline&quot;: &quot;It needed to recharge.&quot;,
+  &quot;id&quot;: 42
+}</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>List every key and the type of its value (string, number, boolean, list, object).</li><li>In JavaScript, after <code>const data = await response.json()</code>, write the expressions that give the setup and the id.</li><li>In Python, write the equivalent expressions for a dictionary called <code>data</code>.</li></ul></div>
+<h2 id="step-1-2">Step 1.2 — Nested data</h2>
+<p>Country APIs return a list containing an object with nested objects and lists. Sketch the structure (boxes inside boxes) of this simplified response, then write the JavaScript to reach the capital and the first language:</p>
+<div class="codeblock"><pre><code>[
+  {
+    &quot;name&quot;: { &quot;common&quot;: &quot;Belgium&quot;, &quot;official&quot;: &quot;Kingdom of Belgium&quot; },
+    &quot;capital&quot;: [&quot;Brussels&quot;],
+    &quot;population&quot;: 11589623,
+    &quot;languages&quot;: { &quot;nld&quot;: &quot;Dutch&quot;, &quot;fra&quot;: &quot;French&quot;, &quot;deu&quot;: &quot;German&quot; }
+  }
+]</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Why is the outer structure a list, even when you asked for one country?</li><li>Which expression gives “Brussels”? Which gives “Dutch”? What could go wrong if a country had no capital listed?</li></ul></div>
+<h2 id="step-1-3">Step 1.3 — Read the menu</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Choose one public API from your teacher’s list (jokes, countries, weather, exchange rates…). Find its documentation.</li><li>Write down: the base URL, one endpoint, its parameters, whether it needs a key, and an example response.</li><li>Predict the exact URL you would request for a specific case (e.g. weather for your town). You will test predictions like this in Chapter 2.</li></ul></div>
+<div class="callout tip"><strong>Tip: </strong>Browser developer tools (F12 → Network tab) show every request a page makes. Reload a weather site and watch the API calls appear — you are seeing this course happen live.</div>
+<div class="pager"><a class="prev" href="01-1-what-is-an-api-requests-and-responses.html" rel="prev"><small>← Previous</small>1. What Is an API? Requests and Responses</a><a class="next" href="03-2-fetch-a-public-api-with-javascript.html" rel="next"><small>Next →</small>2. Fetch a Public API with JavaScript</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
