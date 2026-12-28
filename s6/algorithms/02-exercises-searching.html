@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Searching — Algorithms &amp; Data Structures</title><meta name="description" content="Algorithms &amp; Data Structures — Searching, Sorting and Recursion — Exercises: Searching"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Algorithms &amp; Data Structures — Searching, Sorting and Recursion</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-searching-linear-and-binary.html"><span>1. Searching: Linear and Binary</span></a></li><li class="k-exercises"><a href="02-exercises-searching.html" class="active" aria-current="page"><span>Exercises: Searching</span></a></li><li class="k-theory"><a href="03-sorting-bubble-and-insertion.html"><span>2. Sorting: Bubble Sort and Insertion Sort</span></a></li><li class="k-exercises"><a href="04-more-exercises-sorting-and-complexity.html"><span>More exercises: Sorting and Complexity</span></a></li><li class="k-theory"><a href="05-recursion.html"><span>3. Recursion: Functions That Call Themselves</span></a></li><li class="k-project"><a href="06-project-1-search-and-sort-toolkit.html"><span class="badge">Project</span><span>Project 1: Search and Sort Toolkit</span></a></li><li class="k-theory"><a href="07-trees-stacks-and-queues.html"><span>4. Trees, Stacks and Queues</span></a></li><li class="k-project"><a href="08-project-2-choose-the-right-structure.html"><span class="badge">Project</span><span>Project 2: Choose the Right Structure</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Searching</h1>
+<p>Six questions on searching. Trace the algorithms by hand on paper — that is where the learning happens.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Binary search requires the list to be…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Reversed</button>
+    <button type="button" class="quiz-opt" data-correct="true">Sorted</button>
+    <button type="button" class="quiz-opt">Full of unique values only</button>
+    <button type="button" class="quiz-opt">Stored as strings</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Halving only works if order tells you which half can contain the target. Duplicates are fine; unsorted data is not.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Roughly how many checks does binary search need, worst case, for 1,000,000 sorted values?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">About 1,000</button>
+    <button type="button" class="quiz-opt">About 500,000</button>
+    <button type="button" class="quiz-opt">About 1,000,000</button>
+    <button type="button" class="quiz-opt" data-correct="true">About 20</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Each check halves the range: 2^20 is about a million, so 20 halvings shrink a million values to one.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Linear search on a list of n items is described as…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">O(n)</button>
+    <button type="button" class="quiz-opt">O(log n)</button>
+    <button type="button" class="quiz-opt">O(1)</button>
+    <button type="button" class="quiz-opt">O(n squared)</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Worst case it checks every item, so work grows in direct proportion to n.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> In binary search, <code>values[mid] &lt; target</code>. What happens next?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Search the left half: <code>high = mid - 1</code></button>
+    <button type="button" class="quiz-opt">Return mid</button>
+    <button type="button" class="quiz-opt" data-correct="true">Search the right half: <code>low = mid + 1</code></button>
+    <button type="button" class="quiz-opt">Restart from the beginning</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The middle value is too small, so the target — if present — must lie to the right of mid.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> You search the same huge catalogue thousands of times a day. Best strategy?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Linear search each time to avoid sorting</button>
+    <button type="button" class="quiz-opt" data-correct="true">Sort once, then binary search each time</button>
+    <button type="button" class="quiz-opt">Shuffle the catalogue daily</button>
+    <button type="button" class="quiz-opt">Print it and use a ruler</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Sorting is a one-off cost; O(log n) searches repay it almost immediately at that scale.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> What should a search return when the target is absent, in our convention?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">-1, since no valid index is negative</button>
+    <button type="button" class="quiz-opt">0, the first position</button>
+    <button type="button" class="quiz-opt">The last index</button>
+    <button type="button" class="quiz-opt">It should crash</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Returning -1 (or None) lets the caller distinguish “not found” from “found at position 0”.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Add a counter to both searches and print how many comparisons each makes for lists of 10, 100 and 1,000 sorted numbers searching for the last value. Compare with the table in Chapter 1.</li><li>Trace binary search for 38 in <code>[2, 5, 8, 12, 16, 23, 38, 56]</code> on paper: write low, high and mid for each step, then run the code to check.</li><li>Write <code>count_occurrences(values, target)</code> using linear search. Why can binary search alone not answer this directly?</li></ul></div>
+<div class="pager"><a class="prev" href="01-searching-linear-and-binary.html" rel="prev"><small>← Previous</small>1. Searching: Linear and Binary</a><a class="next" href="03-sorting-bubble-and-insertion.html" rel="next"><small>Next →</small>2. Sorting: Bubble Sort and Insertion Sort</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

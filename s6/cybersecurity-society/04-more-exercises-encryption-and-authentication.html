@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More exercises: Encryption and Authentication — Cybersecurity &amp; Society</title><meta name="description" content="Cybersecurity &amp; Society — Threats, Privacy, Ethics and AI — More exercises: Encryption and Authentication"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Cybersecurity &amp; Society — Threats, Privacy, Ethics and AI</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-threats-and-how-to-defend.html"><span>1. Current Threats and How to Defend</span></a></li><li class="k-exercises"><a href="02-exercises-threats-and-defence.html"><span>Exercises: Threats and Defence</span></a></li><li class="k-theory"><a href="03-encryption-and-authentication.html"><span>2. Encryption and Authentication</span></a></li><li class="k-exercises"><a href="04-more-exercises-encryption-and-authentication.html" class="active" aria-current="page"><span>More exercises: Encryption and Authentication</span></a></li><li class="k-theory"><a href="05-privacy-gdpr-and-your-data.html"><span>3. Privacy, GDPR and Your Data</span></a></li><li class="k-project"><a href="06-project-1-personal-security-audit.html"><span class="badge">Project</span><span>Project 1: Personal Security and Privacy Audit</span></a></li><li class="k-theory"><a href="07-ethics-ai-and-disinformation.html"><span>4. Ethics, AI and Disinformation</span></a></li><li class="k-project"><a href="08-project-2-digital-citizenship-campaign.html"><span class="badge">Project</span><span>Project 2: Digital Citizenship Campaign</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More exercises: Encryption and Authentication</h1>
+<p>Six questions on encryption, hashing and proving who you are.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does the HTTPS padlock actually guarantee?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The site is honest and safe to buy from</button>
+    <button type="button" class="quiz-opt" data-correct="true">Traffic is encrypted and the site's identity was certified</button>
+    <button type="button" class="quiz-opt">The site has no malware</button>
+    <button type="button" class="quiz-opt">Your password is stored safely</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> TLS encrypts the connection and authenticates the domain. A phishing site can have a padlock too — check the address itself.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Why do servers store password hashes instead of passwords?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Hashes are shorter</button>
+    <button type="button" class="quiz-opt">Passwords cannot be stored in databases</button>
+    <button type="button" class="quiz-opt">It makes login faster</button>
+    <button type="button" class="quiz-opt" data-correct="true">A stolen database then does not directly reveal usable passwords</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Hashing is one-way: the server compares hashes at login without ever keeping the readable password.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Which combination counts as two-factor authentication?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Password plus authenticator-app code</button>
+    <button type="button" class="quiz-opt">Password plus a longer password</button>
+    <button type="button" class="quiz-opt">Fingerprint plus face scan on the same phone only</button>
+    <button type="button" class="quiz-opt">Username plus password</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Two factors must come from different categories: know + have (or are). Two passwords are still one factor type.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> In public-key encryption, what must stay secret?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The public key</button>
+    <button type="button" class="quiz-opt">The algorithm</button>
+    <button type="button" class="quiz-opt" data-correct="true">The private key</button>
+    <button type="button" class="quiz-opt">The cipher text</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The public key is meant to be shared; security rests entirely on keeping the private key private.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A classmate's password is their dog's name plus birth year, used everywhere. Biggest problems?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It contains no symbols</button>
+    <button type="button" class="quiz-opt" data-correct="true">Guessable from social media and reused, so one leak compromises everything</button>
+    <button type="button" class="quiz-opt">It is too memorable</button>
+    <button type="button" class="quiz-opt">Dogs' names are banned</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Personal, predictable and reused is the worst combination. A manager-generated unique passphrase fixes all three.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Encryption at rest mainly protects against…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Someone reading data from a stolen device or copied files</button>
+    <button type="button" class="quiz-opt">Phishing emails</button>
+    <button type="button" class="quiz-opt">Weak passwords being guessed online</button>
+    <button type="button" class="quiz-opt">The user forgetting their password</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> At-rest encryption makes stored data unreadable without the key. It does not stop phishing or guessing — other layers handle those.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Enable two-factor authentication on one important account of yours (with a parent/teacher if needed) and store recovery codes safely offline.</li><li>Inspect a website's HTTPS certificate in your browser: who issued it, for which domain, and when does it expire?</li><li>Write a passphrase recipe (not your real password!) and estimate why length beats complexity. Then let a password manager generate one and compare.</li></ul></div>
+<div class="pager"><a class="prev" href="03-encryption-and-authentication.html" rel="prev"><small>← Previous</small>2. Encryption and Authentication</a><a class="next" href="05-privacy-gdpr-and-your-data.html" rel="next"><small>Next →</small>3. Privacy, GDPR and Your Data</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

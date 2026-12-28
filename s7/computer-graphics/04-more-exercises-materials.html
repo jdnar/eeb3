@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More Exercises: UVs and Materials — Computer Graphics 3D</title><meta name="description" content="Computer Graphics 3D — Modelling, Materials, Lighting, Rendering and Animation — More Exercises: UVs and Materials"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S7 subjects</a><p class="course-name">Computer Graphics 3D — Modelling, Materials, Lighting, Rendering and Animation</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-modelling-and-topology.html"><span>1. Modelling and Clean Topology</span></a></li><li class="k-exercises"><a href="02-exercises-modelling.html"><span>Exercises: Modelling and Topology</span></a></li><li class="k-theory"><a href="03-uv-materials-and-textures.html"><span>2. UV Unwrapping and PBR Materials</span></a></li><li class="k-exercises"><a href="04-more-exercises-materials.html" class="active" aria-current="page"><span>More exercises: UVs and Materials</span></a></li><li class="k-theory"><a href="05-lighting-cameras-and-rendering.html"><span>3. Lighting, Cameras and Rendering</span></a></li><li class="k-project"><a href="06-project-1-portfolio-still.html"><span class="badge">Project</span><span>Project 1: A Portfolio Still Image</span></a></li><li class="k-theory"><a href="07-animation-and-timing.html"><span>4. Animation: Keyframes, Timing and Cameras</span></a></li><li class="k-project"><a href="08-project-2-short-animation.html"><span class="badge">Project</span><span>Project 2: A Short Animation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More Exercises: UVs and Materials</h1>
+<p>Six questions on UV unwrapping and PBR materials — where grey models become believable objects.</p>
+<div class="callout tip"><strong>How to use these exercises: </strong>Choose an answer, read the explanation even when you are right, and retry any question you missed after re-reading the theory chapter.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> A UV map is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">A flattening of the 3D surface into 2D so textures can wrap it</button>
+<button type="button" class="quiz-opt">A type of camera</button>
+<button type="button" class="quiz-opt">An animation curve</button>
+<button type="button" class="quiz-opt">A lighting rig</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> UV coordinates tell the renderer which part of a texture image lands on each point of the surface.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Seams for unwrapping should be placed…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Only on Tuesdays</button>
+<button type="button" class="quiz-opt" data-correct="true">In hidden areas and along natural borders</button>
+<button type="button" class="quiz-opt">Across the most visible face</button>
+<button type="button" class="quiz-opt">Randomly</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Seams can show texture discontinuities, so hide them underneath, behind, or where the real object has an edge.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> Roughness 0.05 with metallic 1 gives…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Matte chalk</button>
+<button type="button" class="quiz-opt">Transparent glass</button>
+<button type="button" class="quiz-opt" data-correct="true">A sharp, mirror-like metal</button>
+<button type="button" class="quiz-opt">Emissive glow</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Low roughness = sharp reflections; metallic 1 = metal. Together: polished metal.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> A red plastic toy should have metallic…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0.5 always</button>
+<button type="button" class="quiz-opt">It does not matter</button>
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt" data-correct="true">0 — plastic is a dielectric; its reflections are untinted</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Non-metals (plastic, wood, stone, skin) use metallic 0. Values between 0 and 1 are for rare blends like dusty metal.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> Your roughness map looks wrong and washed out. A likely cause is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">The image texture node is set to sRGB instead of Non-Color</button>
+<button type="button" class="quiz-opt">Roughness maps must be red</button>
+<button type="button" class="quiz-opt">Too many polygons</button>
+<button type="button" class="quiz-opt">The camera is too close</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Data maps (roughness, metallic, normal) must be Non-Color; only base colour is sRGB. Wrong colour space distorts values.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> A checker texture stretched into long rectangles on one part of the model indicates…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Good UVs</button>
+<button type="button" class="quiz-opt" data-correct="true">Uneven texel density / stretched UV islands there</button>
+<button type="button" class="quiz-opt">The material is metallic</button>
+<button type="button" class="quiz-opt">The render is finished</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Checkers should stay square and even-sized. Stretch means that area got too little or distorted UV space.</div>
+</div>
+<h2 id="check-yourself">Check yourself</h2>
+<p>Describe the material settings for polished gold, brushed steel, matte plastic and wet stone, justifying each value.</p>
+<div class="pager"><a class="prev" href="03-uv-materials-and-textures.html" rel="prev"><small>← Previous</small>2. UV and PBR Materials</a><a class="next" href="05-lighting-cameras-and-rendering.html" rel="next"><small>Next →</small>3. Lighting and Rendering</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

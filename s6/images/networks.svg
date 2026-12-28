@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Networks</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#e6f4f1"/>
+
+<rect x="88" y="92" width="64" height="56" rx="10" fill="#ffffff" stroke="#12836f" stroke-width="7"/>
+<path d="M120 92 V52 M120 148 v40 M88 120 H48 M152 120 h40" stroke="#12836f" stroke-width="7"/>
+<circle cx="120" cy="44" r="16" fill="#e4572e" stroke="#ffffff" stroke-width="5"/>
+<circle cx="120" cy="196" r="16" fill="#e4572e" stroke="#ffffff" stroke-width="5"/>
+<circle cx="40" cy="120" r="16" fill="#2563eb" stroke="#ffffff" stroke-width="5"/>
+<circle cx="200" cy="120" r="16" fill="#2563eb" stroke="#ffffff" stroke-width="5"/>
+<circle cx="106" cy="112" r="6" fill="#12836f"/><circle cx="134" cy="112" r="6" fill="#12836f"/>
+<path d="M100 132 h40" stroke="#12836f" stroke-width="6" stroke-linecap="round"/>
+</svg>

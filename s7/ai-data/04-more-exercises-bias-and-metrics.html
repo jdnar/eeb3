@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More Exercises: Bias and Metrics — AI &amp; Data</title><meta name="description" content="AI &amp; Data — Machine Learning Applied, Bias, and Responsible Generative AI — More Exercises: Bias and Metrics"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S7 subjects</a><p class="course-name">AI &amp; Data — Machine Learning Applied, Bias, and Responsible Generative AI</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-machine-learning-applied.html"><span>1. Machine Learning Applied: Train and Evaluate</span></a></li><li class="k-exercises"><a href="02-exercises-training-and-evaluation.html"><span>Exercises: Training and Evaluation</span></a></li><li class="k-theory"><a href="03-data-quality-and-bias.html"><span>2. Data Quality, Bias and Fairness</span></a></li><li class="k-exercises"><a href="04-more-exercises-bias-and-metrics.html" class="active" aria-current="page"><span>More exercises: Bias and Metrics</span></a></li><li class="k-theory"><a href="05-generative-ai-responsibly.html"><span>3. Generative AI: Power, Limits, Responsibility</span></a></li><li class="k-project"><a href="06-project-1-data-project.html"><span class="badge">Project</span><span>Project 1: A Machine-Learning Investigation</span></a></li><li class="k-theory"><a href="07-from-model-to-product.html"><span>4. From Model to Product: Deployment and Monitoring</span></a></li><li class="k-project"><a href="08-project-2-responsible-ai-audit.html"><span class="badge">Project</span><span>Project 2: Audit an AI System</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More Exercises: Bias and Metrics</h1>
+<p>Six questions on error types and fairness. In these scenarios, which error costs more — and who pays?</p>
+<div class="callout tip"><strong>How to use these exercises: </strong>Choose an answer, read the explanation even when you are right, and retry any question you missed after re-reading the theory chapter.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> A medical screening model misses a real illness. That error is a…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">False positive</button>
+<button type="button" class="quiz-opt" data-correct="true">False negative</button>
+<button type="button" class="quiz-opt">True negative</button>
+<button type="button" class="quiz-opt">True positive</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Real positive predicted negative = false negative. In screening, false negatives (missed illness) are usually the costliest error.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> A spam filter sends an important school email to spam. That is a…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Baseline</button>
+<button type="button" class="quiz-opt">False negative</button>
+<button type="button" class="quiz-opt" data-correct="true">False positive</button>
+<button type="button" class="quiz-opt">True positive</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> The filter flagged a legitimate email as spam: a false positive (false alarm).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> Overall accuracy is 92%, but one group's false-negative rate is triple the others'. The model is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Fair because accuracy is high</button>
+<button type="button" class="quiz-opt">Impossible to evaluate</button>
+<button type="button" class="quiz-opt">Overfitted by definition</button>
+<button type="button" class="quiz-opt" data-correct="true">Potentially discriminatory; per-group metrics must be reported and addressed</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Aggregate metrics hide group harm. Fairness evaluation is per-group, and large disparities demand investigation.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> Deleting the 'gender' column from hiring data fails to guarantee fairness because…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">Proxy features can reconstruct gender and its historical bias</button>
+<button type="button" class="quiz-opt">Columns cannot be deleted</button>
+<button type="button" class="quiz-opt">Fairness is impossible</button>
+<button type="button" class="quiz-opt">Models need gender</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Names, activities, employment gaps and other features act as proxies. Bias lives in patterns, not one column.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> Labels from past human decisions (e.g. who was hired) risk…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Nothing; humans are unbiased</button>
+<button type="button" class="quiz-opt" data-correct="true">Encoding past discrimination as ground truth</button>
+<button type="button" class="quiz-opt">Being too accurate</button>
+<button type="button" class="quiz-opt">Making models too fast</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> If past decisions were biased, training on them teaches the model to repeat the bias efficiently.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> The most honest first mitigation for an unrepresentative dataset is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Hide the problem</button>
+<button type="button" class="quiz-opt">Increase model size</button>
+<button type="button" class="quiz-opt" data-correct="true">Collect/fix representative data and document limitations</button>
+<button type="button" class="quiz-opt">Lower the threshold randomly</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Representation problems are data problems. Technical tweaks cannot invent missing people.</div>
+</div>
+<h2 id="check-yourself">Check yourself</h2>
+<p>For a medical screening model and a spam filter, state which error (false positive or false negative) you would minimise and defend the choice.</p>
+<div class="pager"><a class="prev" href="03-data-quality-and-bias.html" rel="prev"><small>← Previous</small>2. Data Quality and Bias</a><a class="next" href="05-generative-ai-responsibly.html" rel="next"><small>Next →</small>3. Generative AI Responsibly</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

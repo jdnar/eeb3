@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>1. Programming Paradigms, Classes and Objects — Object-Oriented Programming</title><meta name="description" content="Object-Oriented Programming — Classes, Objects and Design in Python — 1. Programming Paradigms, Classes and Objects"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Object-Oriented Programming — Classes, Objects and Design in Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-programming-paradigms-classes-and-objects.html" class="active" aria-current="page"><span>1. Paradigms, Classes and Objects</span></a></li><li class="k-exercises"><a href="02-exercises-classes-and-objects.html"><span>Exercises: Classes and Objects</span></a></li><li class="k-theory"><a href="03-encapsulation.html"><span>2. Encapsulation: Protecting Your Data</span></a></li><li class="k-exercises"><a href="04-more-exercises-encapsulation.html"><span>More exercises: Encapsulation</span></a></li><li class="k-theory"><a href="05-inheritance-and-polymorphism.html"><span>3. Inheritance and Polymorphism</span></a></li><li class="k-project"><a href="06-project-1-model-a-library.html"><span class="badge">Project</span><span>Project 1: Model a Library</span></a></li><li class="k-theory"><a href="07-designing-with-uml.html"><span>4. Designing with UML and Good Class Design</span></a></li><li class="k-project"><a href="08-project-2-a-small-game-or-simulation.html"><span class="badge">Project</span><span>Project 2: A Small Game or Simulation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>1. Programming Paradigms, Classes and Objects</h1>
+<p>A <strong>programming paradigm</strong> is a style of organising code. You already know two: <strong>procedural</strong> programming (step-by-step instructions and functions) and a taste of <strong>event-driven</strong> programming (code that reacts to clicks). <strong>Object-oriented</strong> programming organises code around objects that combine data with behaviour.</p>
+<figure class="diagram"><img src="images/hero.svg" alt="A Dog class blueprint creating objects rex, luna and max"><figcaption>Objects share the methods but keep their own data.</figcaption></figure>
+<h2>1.1 Class versus object</h2>
+<p>A <strong>class</strong> is a blueprint: it defines what data each thing holds (<strong>attributes</strong>) and what it can do (<strong>methods</strong>). An <strong>object</strong> (also called an <strong>instance</strong>) is one real thing built from the blueprint, with its own attribute values. One <code>Dog</code> class; many dog objects, each with its own name and age.</p>
+<div class="codeblock"><pre><code>class Dog:
+    def __init__(self, name, age):
+        self.name = name      # attribute
+        self.age = age        # attribute
+
+    def bark(self):           # method
+        return f&quot;{self.name} says woof!&quot;
+
+    def birthday(self):
+        self.age += 1
+        return self.age
+
+rex = Dog(&quot;Rex&quot;, 4)           # create an object (instance)
+luna = Dog(&quot;Luna&quot;, 2)
+print(rex.bark())             # Rex says woof!
+print(luna.birthday())        # 3
+print(rex.age, luna.age)      # 4 3  (separate data per object)</code></pre></div>
+<h2>1.2 Reading the code</h2>
+<ul>
+<li><code>__init__</code> is the <strong>constructor</strong>: Python calls it automatically when you create an object, to set up its attributes.</li>
+<li><code>self</code> means “this particular object”. <code>self.name</code> is Rex's name when called on Rex, Luna's when called on Luna. You never pass <code>self</code> yourself — Python fills it in.</li>
+<li>Methods are functions defined inside the class; you call them with dot notation: <code>rex.bark()</code>.</li>
+<li>Class names use <code>CapitalisedWords</code>; attributes and methods use <code>lower_snake_case</code>.</li>
+</ul>
+<h2>1.3 Why bother?</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Procedural style</strong></th><th scope="col"><strong>Object-oriented style</strong></th></tr></thead><tbody><tr><td>Data in loose variables and lists; functions elsewhere</td><td>Data and its methods travel together in one object</td></tr><tr><td>Adding a second dog means copying variables (<code>name2</code>, <code>age2</code>…)</td><td>Create another object; the class code is reused unchanged</td></tr><tr><td>Any code can change any variable, valid or not</td><td>Methods control how data changes (next chapter)</td></tr><tr><td>Fine for short scripts</td><td>Scales to games, apps and teams of programmers</td></tr></tbody></table></div>
+<div class="callout note"><strong>Note: </strong>You have used objects all along: <code>"hello".upper()</code> calls a method on a string object, and <code>my_list.append(3)</code> calls one on a list. Now you get to define your own.</div>
+<h2>1.4 A slightly bigger example</h2>
+<div class="codeblock"><pre><code>class Book:
+    def __init__(self, title, author, pages):
+        self.title = title
+        self.author = author
+        self.pages = pages
+        self.current_page = 0
+
+    def read(self, amount):
+        self.current_page = min(self.pages, self.current_page + amount)
+        return self.current_page
+
+    def progress(self):
+        return round(100 * self.current_page / self.pages)
+
+novel = Book(&quot;The Hobbit&quot;, &quot;J. R. R. Tolkien&quot;, 310)
+novel.read(62)
+print(novel.progress(), &quot;% read&quot;)   # 20 % read</code></pre></div>
+<p>Notice how <code>read</code> protects the data: you can never read past the last page, because the method enforces the rule in one place.</p>
+
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-classes-and-objects.html" rel="next"><small>Next →</small>Exercises: Classes and Objects</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Project plan checklist and flag"><title>Project plan checklist and flag</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#ffedd5"/>
+<rect x="48" y="34" width="128" height="176" rx="14" fill="#ffffff" stroke="#c2410c" stroke-width="9"/>
+<rect x="86" y="22" width="52" height="28" rx="10" fill="#fb923c" stroke="#c2410c" stroke-width="7"/>
+<path d="M72 82 l10 10 l18 -20" fill="none" stroke="#16a34a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="112" y="74" width="44" height="12" rx="6" fill="#fdba74"/>
+<path d="M72 124 l10 10 l18 -20" fill="none" stroke="#16a34a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="112" y="116" width="44" height="12" rx="6" fill="#fdba74"/>
+<rect x="68" y="152" width="22" height="22" rx="5" fill="#ffffff" stroke="#c2410c" stroke-width="7"/><rect x="104" y="158" width="52" height="12" rx="6" fill="#fdba74"/>
+<path d="M188 210 V96" stroke="#334155" stroke-width="9" stroke-linecap="round"/><path d="M188 96 L224 110 L188 128 Z" fill="#ef4444"/></svg>

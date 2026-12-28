@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More exercises: Forms and Validation — Advanced Web Design</title><meta name="description" content="Advanced Web Design — Interactive Pages, Forms and Publishing — More exercises: Forms and Validation"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Web Design — Interactive Pages, Forms and Publishing</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-interactive-pages-with-javascript.html"><span>1. Interactive Pages with JavaScript</span></a></li><li class="k-exercises"><a href="02-exercises-interactive-javascript.html"><span>Exercises: Interactive JavaScript</span></a></li><li class="k-theory"><a href="03-forms-and-validation.html"><span>2. Forms and Validation</span></a></li><li class="k-exercises"><a href="04-more-exercises-forms-and-validation.html" class="active" aria-current="page"><span>More exercises: Forms and Validation</span></a></li><li class="k-theory"><a href="05-cms-and-publishing.html"><span>3. CMSs and Publishing a Site</span></a></li><li class="k-project"><a href="06-project-1-interactive-web-app.html"><span class="badge">Project</span><span>Project 1: An Interactive Web App</span></a></li><li class="k-theory"><a href="07-web-apps-with-data.html"><span>4. Web Apps with Data: The Big Picture</span></a></li><li class="k-project"><a href="08-project-2-publish-a-site.html"><span class="badge">Project</span><span>Project 2: Publish a Site Properly</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More exercises: Forms and Validation</h1>
+<p>Six questions on building forms people can actually complete.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Why link a <code>&lt;label&gt;</code> to its input with <code>for</code> and <code>id</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Labels make inputs load faster</button>
+    <button type="button" class="quiz-opt" data-correct="true">Clicking the label focuses the field and screen readers announce it</button>
+    <button type="button" class="quiz-opt">It is required for CSS to work</button>
+    <button type="button" class="quiz-opt">It validates the input automatically</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Labels are an accessibility and usability win: bigger click target, clear announcement, clear purpose.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does <code>type="email"</code> give you for free?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Automatic sending of the email</button>
+    <button type="button" class="quiz-opt">Spam filtering on the server</button>
+    <button type="button" class="quiz-opt">Encryption of the address</button>
+    <button type="button" class="quiz-opt" data-correct="true">Basic format checking and the email keyboard on phones</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The browser checks the shape of the address and shows the right keyboard. Sending and security are the server's job.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Why must the server validate data even if the browser already did?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Browser checks can be bypassed by sending raw requests</button>
+    <button type="button" class="quiz-opt">Servers cannot read HTML</button>
+    <button type="button" class="quiz-opt">Browsers always make mistakes</button>
+    <button type="button" class="quiz-opt">It makes the form load faster</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Client-side validation helps honest users; only server-side validation protects the system from crafted input.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Which error message is most helpful?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">“Invalid input.”</button>
+    <button type="button" class="quiz-opt">“Error 42.”</button>
+    <button type="button" class="quiz-opt" data-correct="true">“Please enter a date in the future.”</button>
+    <button type="button" class="quiz-opt">A red border with no text</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Helpful errors name the problem and the fix, in text — colour alone excludes colour-blind users and screen readers.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> In the JavaScript example, what does <code>event.preventDefault()</code> do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Deletes the form</button>
+    <button type="button" class="quiz-opt" data-correct="true">Stops the form from submitting so the user can fix the error</button>
+    <button type="button" class="quiz-opt">Prevents the user typing</button>
+    <button type="button" class="quiz-opt">Sends the form twice</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Without it the browser would submit immediately; preventDefault keeps the user on the page with the error message.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> A school project survey asks for home addresses “just in case”. What is wrong?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Collect only data you need; personal data creates risk and responsibility</button>
+    <button type="button" class="quiz-opt">Addresses are too long for forms</button>
+    <button type="button" class="quiz-opt">Surveys may only have three questions</button>
+    <button type="button" class="quiz-opt">Nothing — more data is always better</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Data minimisation is both an ethical and legal principle: if you do not need it, do not collect it.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Build a club sign-up form (name, school email, year group, activity choice) with labels, correct types and built-in validation. Test submitting it empty, then with a bad email.</li><li>Add JavaScript validation with a specific, kind error message beside the field and focus moved to the problem.</li><li>Navigate your form using only the keyboard (Tab, Shift+Tab, Enter). Fix anything you cannot reach or cannot see focused.</li></ul></div>
+<div class="pager"><a class="prev" href="03-forms-and-validation.html" rel="prev"><small>← Previous</small>2. Forms and Validation</a><a class="next" href="05-cms-and-publishing.html" rel="next"><small>Next →</small>3. Content Management Systems and Publishing</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

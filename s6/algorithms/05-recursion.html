@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Recursion: Functions That Call Themselves — Algorithms &amp; Data Structures</title><meta name="description" content="Algorithms &amp; Data Structures — Searching, Sorting and Recursion — 3. Recursion: Functions That Call Themselves"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Algorithms &amp; Data Structures — Searching, Sorting and Recursion</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-searching-linear-and-binary.html"><span>1. Searching: Linear and Binary</span></a></li><li class="k-exercises"><a href="02-exercises-searching.html"><span>Exercises: Searching</span></a></li><li class="k-theory"><a href="03-sorting-bubble-and-insertion.html"><span>2. Sorting: Bubble Sort and Insertion Sort</span></a></li><li class="k-exercises"><a href="04-more-exercises-sorting-and-complexity.html"><span>More exercises: Sorting and Complexity</span></a></li><li class="k-theory"><a href="05-recursion.html" class="active" aria-current="page"><span>3. Recursion: Functions That Call Themselves</span></a></li><li class="k-project"><a href="06-project-1-search-and-sort-toolkit.html"><span class="badge">Project</span><span>Project 1: Search and Sort Toolkit</span></a></li><li class="k-theory"><a href="07-trees-stacks-and-queues.html"><span>4. Trees, Stacks and Queues</span></a></li><li class="k-project"><a href="08-project-2-choose-the-right-structure.html"><span class="badge">Project</span><span>Project 2: Choose the Right Structure</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Recursion: Functions That Call Themselves</h1>
+<p><strong>Recursion</strong> solves a problem by solving a smaller version of the same problem. It sounds circular, but with one crucial ingredient — a stopping condition — it is one of the most powerful ideas in computing.</p>
+<figure class="diagram"><img src="images/recursion.svg" alt="factorial(4) calling factorial(3), factorial(2) and factorial(1)"><figcaption>Every recursive call must move towards the base case.</figcaption></figure>
+<h2>3.1 The two ingredients</h2>
+<ol>
+<li><strong>Base case:</strong> the smallest problem, answered directly without recursing.</li>
+<li><strong>Recursive case:</strong> reduce the problem and call yourself on the smaller version, then combine.</li>
+</ol>
+<div class="codeblock"><pre><code>def factorial(n):
+    if n &lt;= 1:                 # base case
+        return 1
+    return n * factorial(n - 1)   # recursive case: smaller problem
+
+print(factorial(4))   # 4 * 3 * 2 * 1 = 24</code></pre></div>
+<p>Trace it: <code>factorial(4)</code> waits for <code>factorial(3)</code>, which waits for <code>factorial(2)</code>, which waits for <code>factorial(1)</code> = 1. Then the answers unwind: 2×1=2, 3×2=6, 4×6=24. Each waiting call sits on the <strong>call stack</strong>.</p>
+<h2>3.2 Recursion on lists and strings</h2>
+<div class="codeblock"><pre><code>def total(values):
+    if not values:                    # base case: empty list
+        return 0
+    return values[0] + total(values[1:])
+
+def is_palindrome(text):
+    if len(text) &lt;= 1:                # base case
+        return True
+    if text[0] != text[-1]:
+        return False
+    return is_palindrome(text[1:-1])  # check the inside
+
+print(total([3, 1, 4, 1, 5]))         # 14
+print(is_palindrome(&quot;racecar&quot;))       # True
+print(is_palindrome(&quot;python&quot;))        # False</code></pre></div>
+<h2>3.3 When recursion shines — and when it bites</h2>
+<ul>
+<li><strong>Shines:</strong> tree-shaped problems (folders inside folders, family trees, the tree structure in the next chapter), divide-and-conquer algorithms like binary search and quicksort.</li>
+<li><strong>Bites:</strong> a missing or unreachable base case recurses forever until Python stops it with <code>RecursionError</code>. Very deep recursion (thousands of calls) also overflows the stack; a loop is safer there.</li>
+<li><strong>Repeated work:</strong> naive recursive Fibonacci recomputes the same values exponentially many times. Recognising repeated sub-problems is the first step towards smarter algorithms.</li>
+</ul>
+<div class="codeblock"><pre><code>def countdown(n):
+    if n == 0:
+        print(&quot;Go!&quot;)
+        return
+    print(n)
+    countdown(n - 1)
+
+countdown(3)   # 3, 2, 1, Go!</code></pre></div>
+<div class="callout tip"><strong>Tip: </strong>To design a recursive function, ask two questions: “What is the smallest case I can answer immediately?” and “How do I make the problem one step smaller?” If both answers are clear, the code almost writes itself.</div>
+
+<div class="pager"><a class="prev" href="04-more-exercises-sorting-and-complexity.html" rel="prev"><small>← Previous</small>More exercises: Sorting and Complexity</a><a class="next" href="06-project-1-search-and-sort-toolkit.html" rel="next"><small>Next →</small>Project 1: Build a Search and Sort Toolkit</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

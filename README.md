@@ -1,6 +1,6 @@
 # EEB3 ICT — Courses by year
 
-Beginner-friendly courses as a static website (plain HTML, CSS and a little JavaScript — no build step, no dependencies). The site is organized by **year** (S1 to S5) and, inside each year, by **subject**. **S1 and S2 are trilingual**: opening `s1/` or `s2/` shows a language selector (English · Français · Español) and every S1/S2 subject is available in all three languages. English subjects keep their original folders (`s1/word/`, …) with the English subject index at `s1/en/`; French and Spanish live in `s1/fr/<subject>/` and `s1/es/<subject>/` (same for `s2/`). S3, S4 and S5 are in English.
+Beginner-friendly courses as a static website (plain HTML, CSS and a little JavaScript — no build step, no dependencies). The site is organized by **year** (S1 to S7) and, inside each year, by **subject**. **S1 and S2 are trilingual**: opening `s1/` or `s2/` shows a language selector (English · Français · Español) and every S1/S2 subject is available in all three languages. English subjects keep their original folders (`s1/word/`, …) with the English subject index at `s1/en/`; French and Spanish live in `s1/fr/<subject>/` and `s1/es/<subject>/` (same for `s2/`). S3, S4, S5, S6 and S7 are in English. **S6 and S7** follow the European Schools ICT Complementary syllabus for S6–S7 (ref. 2019-05-D-24-en-2, 60 periods per year; the teacher chooses at least four topics from the cycle): networks, object-oriented programming, algorithms, advanced web design, advanced databases, cybersecurity, multimedia, advanced word processing and spreadsheets, 3D computer graphics, AI & data and a final project. Their exercise pages are **interactive**: each question has 4 options, a wrong choice can be retried, and the correct choice shows an explanation (`assets/quiz.js`).
 
 | Year | Subject | Folder | Pages |
 |---|---|---|---|
@@ -49,14 +49,26 @@ Beginner-friendly courses as a static website (plain HTML, CSS and a little Java
 | S3 | micro:bit | [`s3/microbit/`](s3/microbit/index.html) | 10 |
 | S3 | App Inventor | [`s3/app-inventor/`](s3/app-inventor/index.html) | 10 |
 | S3 | Game Design | [`s3/game-design/`](s3/game-design/index.html) | 10 |
+| S6 | Networks | [`s6/networks/`](s6/networks/index.html) | 10 |
+| S6 | Object-Oriented Programming | [`s6/oop/`](s6/oop/index.html) | 10 |
+| S6 | Algorithms & Data Structures | [`s6/algorithms/`](s6/algorithms/index.html) | 10 |
+| S6 | Advanced Web Design | [`s6/advanced-web/`](s6/advanced-web/index.html) | 10 |
+| S6 | Advanced Databases | [`s6/advanced-databases/`](s6/advanced-databases/index.html) | 10 |
+| S6 | Cybersecurity & Society | [`s6/cybersecurity-society/`](s6/cybersecurity-society/index.html) | 10 |
+| S7 | Multimedia Projects | [`s7/multimedia/`](s7/multimedia/index.html) | 10 |
+| S7 | Advanced Word Processing | [`s7/advanced-word/`](s7/advanced-word/index.html) | 10 |
+| S7 | Advanced Spreadsheets | [`s7/advanced-spreadsheets/`](s7/advanced-spreadsheets/index.html) | 10 |
+| S7 | Computer Graphics 3D | [`s7/computer-graphics/`](s7/computer-graphics/index.html) | 10 |
+| S7 | AI & Data | [`s7/ai-data/`](s7/ai-data/index.html) | 10 |
+| S7 | Final Project | [`s7/final-project/`](s7/final-project/index.html) | 10 |
 
 ## Structure
 
 ```
 .
-├── index.html            # home page: choose a year (S1 … S5)
+├── index.html            # home page: choose a year (S1 … S7)
 ├── .nojekyll             # tells GitHub Pages to serve the files as they are
-├── assets/               # style.css and app.js shared by all the pages
+├── assets/               # style.css, app.js and quiz.js (interactive exercises) shared by the pages
 ├── s1/
 │   ├── index.html        # language selector: English · Français · Español
 │   ├── en/               # English subject index (subjects in s1/<subject>/)
@@ -85,19 +97,35 @@ Beginner-friendly courses as a static website (plain HTML, CSS and a little Java
 │   ├── cybersecurity/    # Cybersecurity & Encryption
 │   ├── vector-graphics/  # Vector Graphics
 │   └── word-advanced/    # Word Advanced
-└── s5/
-    ├── index.html        # the subjects of S5
-    ├── python/           # Python S5
-    ├── sql/              # SQL (with the practice databases)
-    ├── html-css/         # HTML & CSS S5
-    ├── excel/            # Excel
-    ├── blender/          # Blender
-    ├── javascript/       # JavaScript
-    ├── networking/       # Networking
-    ├── ai-data-science/  # AI & Data Science
-    ├── git-github/       # Git & GitHub
-    ├── ux-ui-design/     # UX/UI Design
-    └── apis-web-data/    # APIs & Web Data
+├── s5/
+│   ├── index.html        # the subjects of S5
+│   ├── python/           # Python S5
+│   ├── sql/              # SQL (with the practice databases)
+│   ├── html-css/         # HTML & CSS S5
+│   ├── excel/            # Excel
+│   ├── blender/          # Blender
+│   ├── javascript/       # JavaScript
+│   ├── networking/       # Networking
+│   ├── ai-data-science/  # AI & Data Science
+│   ├── git-github/       # Git & GitHub
+│   ├── ux-ui-design/     # UX/UI Design
+│   ├── apis-web-data/    # APIs & Web Data
+├── s6/
+│   ├── index.html        # the subjects of S6
+│   ├── networks/         # Networks
+│   ├── oop/              # Object-Oriented Programming
+│   ├── algorithms/       # Algorithms & Data Structures
+│   ├── advanced-web/     # Advanced Web Design
+│   ├── advanced-databases/  # Advanced Databases
+│   └── cybersecurity-society/  # Cybersecurity & Society
+└── s7/
+    ├── index.html        # the subjects of S7
+    ├── multimedia/       # Multimedia Projects
+    ├── advanced-word/    # Advanced Word Processing
+    ├── advanced-spreadsheets/  # Advanced Spreadsheets
+    ├── computer-graphics/  # Computer Graphics 3D
+    ├── ai-data/          # AI & Data
+    └── final-project/    # Final Project
 ```
 
 All links are **relative**, so the site works from any folder, from a GitHub Pages project URL, or just by double-clicking `index.html` on your computer. Model solutions are **not** in this site: they are in the separate private package.
@@ -105,7 +133,7 @@ All links are **relative**, so the site works from any folder, from a GitHub Pag
 ## Publish on GitHub Pages
 
 1. Create a new repository on GitHub (for example `eeb3-ict`).
-2. Upload the **contents** of this folder (`index.html`, `assets/`, `s1/` … `s5/`, `.nojekyll`, `README.md`) to the root of the repository. If you already published an older version, **delete the old folders** (`s4/`, `s5/`, `sql/`, `web-s4/`, `web-s5/`) before uploading, so no old files remain.
+2. Upload the **contents** of this folder (`index.html`, `assets/`, `s1/` … `s7/`, `.nojekyll`, `README.md`) to the root of the repository. If you already published an older version, **delete the old folders** (`s4/`, `s5/`, `sql/`, `web-s4/`, `web-s5/`) before uploading, so no old files remain.
 3. Go to **Settings → Pages**, choose **Deploy from a branch**, select the `main` branch and the `/ (root)` folder, and save.
 4. After a minute the site is live at `https://<your-username>.github.io/eeb3-ict/`.
 

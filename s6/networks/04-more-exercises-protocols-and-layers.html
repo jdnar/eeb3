@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More exercises: Protocols and Layers — Networks</title><meta name="description" content="Networks — Hardware, Protocols and Security — More exercises: Protocols and Layers"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Networks — Hardware, Protocols and Security</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-network-hardware-and-topologies.html"><span>1. Network Hardware and Topologies</span></a></li><li class="k-exercises"><a href="02-exercises-hardware-and-topologies.html"><span>Exercises: Hardware and Topologies</span></a></li><li class="k-theory"><a href="03-protocols-and-layers.html"><span>2. Protocols and Layers: OSI and TCP/IP</span></a></li><li class="k-exercises"><a href="04-more-exercises-protocols-and-layers.html" class="active" aria-current="page"><span>More exercises: Protocols and Layers</span></a></li><li class="k-theory"><a href="05-client-server-peer-to-peer-and-security.html"><span>3. Client–Server, Peer-to-Peer and Network Security</span></a></li><li class="k-project"><a href="06-project-1-design-a-school-network.html"><span class="badge">Project</span><span>Project 1: Design a School Network</span></a></li><li class="k-theory"><a href="07-troubleshooting-and-managing-a-network.html"><span>4. Troubleshooting and Managing a Network</span></a></li><li class="k-project"><a href="08-project-2-network-audit-and-improvement-plan.html"><span class="badge">Project</span><span>Project 2: Network Audit and Improvement Plan</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More exercises: Protocols and Layers</h1>
+<p>Six more questions, this time on protocols, layers and addressing. Picture a web request travelling from your laptop to a server.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Which protocol gives reliable, ordered delivery and resends lost data?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">UDP</button>
+    <button type="button" class="quiz-opt" data-correct="true">TCP</button>
+    <button type="button" class="quiz-opt">IP</button>
+    <button type="button" class="quiz-opt">Ethernet</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> TCP acknowledges received data and resends what is missing. UDP deliberately skips those guarantees for speed; IP itself promises nothing.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A live video call can tolerate a dropped frame but not a two-second delay. Which transport fits best?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">TCP</button>
+    <button type="button" class="quiz-opt">SMTP</button>
+    <button type="button" class="quiz-opt">DHCP</button>
+    <button type="button" class="quiz-opt" data-correct="true">UDP</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> UDP sends without waiting for acknowledgements, so it stays fast; a late retransmitted frame would be useless in a live call anyway.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does DNS do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Translates domain names into IP addresses</button>
+    <button type="button" class="quiz-opt">Assigns IP addresses automatically</button>
+    <button type="button" class="quiz-opt">Encrypts web traffic</button>
+    <button type="button" class="quiz-opt">Connects devices inside a LAN</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> DNS is the phone book of the internet. Assigning addresses automatically is DHCP's job; encryption is TLS/HTTPS.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> In the layered model, what does each layer add to the data as it travels down the stack?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A copy of the whole file</button>
+    <button type="button" class="quiz-opt">The user's password</button>
+    <button type="button" class="quiz-opt" data-correct="true">Its own header with the information that layer needs</button>
+    <button type="button" class="quiz-opt">A new IP address for every layer</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> This wrapping is encapsulation: TCP adds ports, IP adds addresses, Ethernet adds MAC addresses. The receiver unwraps in reverse.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A server runs a website and email at the same time. How does it tell the traffic apart?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">By MAC address of the sender</button>
+    <button type="button" class="quiz-opt" data-correct="true">By port number — 443 for HTTPS, different ports for email</button>
+    <button type="button" class="quiz-opt">By the colour of the cable</button>
+    <button type="button" class="quiz-opt">It cannot; one service per server</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Ports identify programs on a device, so many services share one IP address without mixing up their data.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Which identifier does a switch use to forward frames inside a LAN?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">MAC address</button>
+    <button type="button" class="quiz-opt">IP address</button>
+    <button type="button" class="quiz-opt">Domain name</button>
+    <button type="button" class="quiz-opt">Port number</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Switches work at the link layer and learn which MAC address lives on which port. Routers are the ones that use IP addresses.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Run <code>ping</code> to your default gateway, then to a public website. Which replies prove the LAN works? Which prove the WAN works?</li><li>Look up the IP address of a website with <code>nslookup</code> (or <code>dig</code>). You just used DNS — which layer is that?</li><li>Explain to a partner, without notes, the journey of an HTTPS request naming one protocol per layer.</li></ul></div>
+<div class="pager"><a class="prev" href="03-protocols-and-layers.html" rel="prev"><small>← Previous</small>2. Protocols and Layers: OSI and TCP/IP</a><a class="next" href="05-client-server-peer-to-peer-and-security.html" rel="next"><small>Next →</small>3. Client–Server, Peer-to-Peer and Network Security</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

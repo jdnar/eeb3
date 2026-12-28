@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. Encapsulation: Protecting Your Data — Object-Oriented Programming</title><meta name="description" content="Object-Oriented Programming — Classes, Objects and Design in Python — 2. Encapsulation: Protecting Your Data"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Object-Oriented Programming — Classes, Objects and Design in Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-programming-paradigms-classes-and-objects.html"><span>1. Paradigms, Classes and Objects</span></a></li><li class="k-exercises"><a href="02-exercises-classes-and-objects.html"><span>Exercises: Classes and Objects</span></a></li><li class="k-theory"><a href="03-encapsulation.html" class="active" aria-current="page"><span>2. Encapsulation: Protecting Your Data</span></a></li><li class="k-exercises"><a href="04-more-exercises-encapsulation.html"><span>More exercises: Encapsulation</span></a></li><li class="k-theory"><a href="05-inheritance-and-polymorphism.html"><span>3. Inheritance and Polymorphism</span></a></li><li class="k-project"><a href="06-project-1-model-a-library.html"><span class="badge">Project</span><span>Project 1: Model a Library</span></a></li><li class="k-theory"><a href="07-designing-with-uml.html"><span>4. Designing with UML and Good Class Design</span></a></li><li class="k-project"><a href="08-project-2-a-small-game-or-simulation.html"><span class="badge">Project</span><span>Project 2: A Small Game or Simulation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. Encapsulation: Protecting Your Data</h1>
+<p><strong>Encapsulation</strong> means bundling data with the methods that control it, and hiding the internal details from outside code. The object becomes a guarded door: you may ask it to do things, but you cannot reach in and corrupt its state.</p>
+<figure class="diagram"><img src="images/encapsulation.svg" alt="Outside code calling public methods that guard private data"><figcaption>Data changes only through controlled methods.</figcaption></figure>
+<h2>2.1 The problem: anyone can break the rules</h2>
+<div class="codeblock"><pre><code>class Account:
+    def __init__(self, owner, balance):
+        self.owner = owner
+        self.balance = balance
+
+acc = Account(&quot;Mia&quot;, 100)
+acc.balance = -5000        # nonsense, but Python allows it!</code></pre></div>
+<p>A bank account should never go below zero by accident. If every part of the program can set <code>balance</code> directly, the rule must be checked everywhere — and somewhere, someone will forget.</p>
+<h2>2.2 Private by convention, controlled by methods</h2>
+<p>In Python, an attribute starting with an underscore (<code>_balance</code>) signals “private: do not touch from outside”. All changes go through methods that enforce the rules:</p>
+<div class="codeblock"><pre><code>class Account:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self._balance = balance
+
+    def deposit(self, amount):
+        if amount &lt;= 0:
+            raise ValueError(&quot;Deposit must be positive&quot;)
+        self._balance += amount
+        return self._balance
+
+    def withdraw(self, amount):
+        if amount &lt;= 0:
+            raise ValueError(&quot;Withdrawal must be positive&quot;)
+        if amount &gt; self._balance:
+            raise ValueError(&quot;Insufficient funds&quot;)
+        self._balance -= amount
+        return self._balance
+
+    @property
+    def balance(self):
+        return self._balance     # read-only view from outside
+
+acc = Account(&quot;Mia&quot;, 100)
+acc.deposit(50)
+print(acc.balance)               # 150
+# acc.balance = 999999           # error: property has no setter</code></pre></div>
+<h2>2.3 Getters, setters and properties</h2>
+<p>A <strong>getter</strong> reads a private attribute; a <strong>setter</strong> writes it after validation. Python's <code>@property</code> lets you offer <code>acc.balance</code> syntax while keeping control — add a setter only if outside changes should be allowed, and validate inside it.</p>
+<div class="codeblock"><pre><code>class Temperature:
+    def __init__(self, celsius):
+        self.celsius = celsius      # goes through the setter below
+
+    @property
+    def celsius(self):
+        return self._celsius
+
+    @celsius.setter
+    def celsius(self, value):
+        if value &lt; -273.15:
+            raise ValueError(&quot;Below absolute zero!&quot;)
+        self._celsius = value
+
+t = Temperature(20)
+t.celsius = 25        # fine
+# t.celsius = -300    # ValueError: impossible temperature rejected</code></pre></div>
+<div class="callout tip"><strong>Tip: </strong>Encapsulation is not secrecy for its own sake. It means the rules live in exactly one place, so the object can never be put into an invalid state — and you can change the internals later without breaking code that uses the public methods.</div>
+<h2>2.4 Class attributes versus instance attributes</h2>
+<p>An attribute defined in the class body is <strong>shared</strong> by all objects — useful for constants and counters. Attributes set via <code>self</code> belong to one object.</p>
+<div class="codeblock"><pre><code>class Player:
+    total_players = 0          # class attribute: shared
+
+    def __init__(self, name):
+        self.name = name       # instance attribute: own copy
+        Player.total_players += 1
+
+a = Player(&quot;Ana&quot;)
+b = Player(&quot;Ben&quot;)
+print(Player.total_players)    # 2</code></pre></div>
+<div class="callout warn"><strong>Careful: </strong>Never use a mutable default like <code>def __init__(self, items=[])</code> or a shared list class attribute for per-object data — every object would share the same list and mysteriously see each other's items. Create the list inside <code>__init__</code> instead.</div>
+
+<div class="pager"><a class="prev" href="02-exercises-classes-and-objects.html" rel="prev"><small>← Previous</small>Exercises: Classes and Objects</a><a class="next" href="04-more-exercises-encapsulation.html" rel="next"><small>Next →</small>More exercises: Encapsulation</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

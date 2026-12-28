@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Pivot table with chart"><title>Pivot table with chart</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#dcfce7"/>
+<rect x="36" y="40" width="168" height="160" rx="14" fill="#ffffff" stroke="#15803d" stroke-width="9"/>
+<rect x="36" y="40" width="168" height="38" rx="14" fill="#22c55e"/>
+<path d="M92 78 V200 M148 78 V200 M36 119 H204 M36 160 H204" stroke="#86efac" stroke-width="7"/>
+<rect x="52" y="132" width="24" height="52" fill="#15803d"/><rect x="108" y="104" width="24" height="80" fill="#f59e0b"/><rect x="164" y="86" width="24" height="98" fill="#2563eb"/>
+<text x="120" y="68" font-family="system-ui, Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff" text-anchor="middle">Σ pivot</text></svg>

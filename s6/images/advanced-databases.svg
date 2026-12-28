@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Advanced Databases</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#ecfdf5"/>
+
+<ellipse cx="120" cy="58" rx="74" ry="26" fill="#a7f3d0" stroke="#059669" stroke-width="7"/>
+<path d="M46 58 v104 c0 14 33 26 74 26 s74 -12 74 -26 V58" fill="#ffffff" stroke="#059669" stroke-width="7"/>
+<path d="M46 110 c0 14 33 26 74 26 s74 -12 74 -26" fill="none" stroke="#059669" stroke-width="6"/>
+<ellipse cx="120" cy="58" rx="74" ry="26" fill="none" stroke="#059669" stroke-width="7"/>
+<text x="120" y="168" font-family="system-ui, Arial, sans-serif" font-size="30" font-weight="800" fill="#059669" text-anchor="middle">JOIN</text>
+</svg>

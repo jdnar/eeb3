@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Object-Oriented Programming</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#eef2ff"/>
+
+<rect x="38" y="34" width="118" height="86" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="7"/>
+<path d="M38 66 h118" stroke="#4f46e5" stroke-width="6"/>
+<text x="97" y="59" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="800" fill="#4f46e5" text-anchor="middle">Dog</text>
+<path d="M56 86 h70 M56 104 h48" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+<path d="M118 120 L150 152" stroke="#e4572e" stroke-width="7" marker-end="none"/>
+<circle cx="168" cy="176" r="42" fill="#fde68a" stroke="#e4572e" stroke-width="7"/>
+<circle cx="154" cy="166" r="6" fill="#1c2430"/><circle cx="182" cy="166" r="6" fill="#1c2430"/>
+<path d="M152 192 q16 12 32 0" fill="none" stroke="#1c2430" stroke-width="6" stroke-linecap="round"/>
+<path d="M132 150 q-14 -22 6 -30 M204 150 q14 -22 -6 -30" fill="none" stroke="#e4572e" stroke-width="8" stroke-linecap="round"/>
+</svg>

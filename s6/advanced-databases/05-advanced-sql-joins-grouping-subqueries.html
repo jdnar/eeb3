@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Advanced SQL: JOIN, GROUP BY and Subqueries — Advanced Databases</title><meta name="description" content="Advanced Databases — Modelling, Normalisation and SQL — 3. Advanced SQL: JOIN, GROUP BY and Subqueries"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Databases — Modelling, Normalisation and SQL</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-modelling-with-er-diagrams.html"><span>1. Modelling Data: Entities and Relationships</span></a></li><li class="k-exercises"><a href="02-exercises-modelling.html"><span>Exercises: Data Modelling</span></a></li><li class="k-theory"><a href="03-normalisation.html"><span>2. Normalisation: One Fact, One Place</span></a></li><li class="k-exercises"><a href="04-more-exercises-normalisation-and-joins.html"><span>More exercises: Normalisation and Joins</span></a></li><li class="k-theory"><a href="05-advanced-sql-joins-grouping-subqueries.html" class="active" aria-current="page"><span>3. Advanced SQL: JOIN, GROUP BY and Subqueries</span></a></li><li class="k-project"><a href="06-project-1-design-and-query-a-database.html"><span class="badge">Project</span><span>Project 1: Design and Query a Database</span></a></li><li class="k-theory"><a href="07-integrity-and-security.html"><span>4. Integrity and Security</span></a></li><li class="k-project"><a href="08-project-2-database-report.html"><span class="badge">Project</span><span>Project 2: A Database Report for a Real Audience</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Advanced SQL: JOIN, GROUP BY and Subqueries</h1>
+<p>With clean tables, SQL becomes a powerful question-answering language. Three tools do most of the work: <strong>JOIN</strong> to combine, <strong>GROUP BY</strong> to summarise, and <strong>subqueries</strong> to ask questions inside questions.</p>
+<figure class="diagram"><img src="images/join.svg" alt="Orders matched to customers on customer_id"><figcaption>Only matching combinations appear in an inner join.</figcaption></figure>
+<h2>3.1 Joins in practice</h2>
+<div class="codeblock"><pre><code>-- Who bought what?
+SELECT Customer.name, Product.name AS product, Orders.quantity
+FROM Orders
+JOIN Customer ON Orders.customer_id = Customer.customer_id
+JOIN Product  ON Orders.product_id  = Product.product_id
+ORDER BY Customer.name;
+
+-- Customers who have never ordered (LEFT JOIN + NULL check)
+SELECT Customer.name
+FROM Customer
+LEFT JOIN Orders ON Orders.customer_id = Customer.customer_id
+WHERE Orders.order_id IS NULL;</code></pre></div>
+<h2>3.2 GROUP BY: summarising</h2>
+<p><code>GROUP BY</code> collapses rows into groups and computes an <strong>aggregate</strong> per group: <code>COUNT</code>, <code>SUM</code>, <code>AVG</code>, <code>MIN</code>, <code>MAX</code>. <code>HAVING</code> filters groups after aggregation, where <code>WHERE</code> filters rows before it.</p>
+<div class="codeblock"><pre><code>-- Total spent per customer, biggest first
+SELECT Customer.name,
+       COUNT(*) AS order_count,
+       SUM(Product.price * Orders.quantity) AS total_spent
+FROM Orders
+JOIN Customer ON Orders.customer_id = Customer.customer_id
+JOIN Product  ON Orders.product_id  = Product.product_id
+GROUP BY Customer.customer_id, Customer.name
+HAVING SUM(Product.price * Orders.quantity) &gt; 20
+ORDER BY total_spent DESC;</code></pre></div>
+<h2>3.3 Subqueries: questions inside questions</h2>
+<div class="codeblock"><pre><code>-- Products priced above the average price
+SELECT name, price
+FROM Product
+WHERE price &gt; (SELECT AVG(price) FROM Product);
+
+-- Customers who ordered a Notebook (IN with a subquery)
+SELECT name
+FROM Customer
+WHERE customer_id IN (
+    SELECT customer_id
+    FROM Orders
+    JOIN Product ON Orders.product_id = Product.product_id
+    WHERE Product.name = &#x27;Notebook&#x27;
+);</code></pre></div>
+<h2>3.4 Putting the clauses in order</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Clause</strong></th><th scope="col"><strong>Job</strong></th><th scope="col"><strong>Runs</strong></th></tr></thead><tbody><tr><td><code>SELECT</code></td><td>Which columns / aggregates to show</td><td>Nearly last</td></tr><tr><td><code>FROM</code> + <code>JOIN ... ON</code></td><td>Which tables, and how rows match</td><td>First</td></tr><tr><td><code>WHERE</code></td><td>Filter individual rows</td><td>Before grouping</td></tr><tr><td><code>GROUP BY</code></td><td>Collapse rows into groups</td><td>After WHERE</td></tr><tr><td><code>HAVING</code></td><td>Filter groups by their aggregates</td><td>After grouping</td></tr><tr><td><code>ORDER BY</code> / <code>LIMIT</code></td><td>Sort, then cap the number of rows</td><td>Last</td></tr></tbody></table></div>
+<div class="callout note"><strong>Note: </strong>Most SQL confusion is clause order: you cannot filter on an aggregate in <code>WHERE</code> (groups do not exist yet), and you cannot reference a <code>SELECT</code> alias in <code>WHERE</code>. When a query misbehaves, walk the table above.</div>
+
+<div class="pager"><a class="prev" href="04-more-exercises-normalisation-and-joins.html" rel="prev"><small>← Previous</small>More exercises: Normalisation and Joins</a><a class="next" href="06-project-1-design-and-query-a-database.html" rel="next"><small>Next →</small>Project 1: Design, Build and Query a Database</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

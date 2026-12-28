@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Entity relationship diagram with one-to-many relationships">
+<title>Entity relationship diagram with one-to-many relationships</title>
+<rect x="0" y="0" width="720" height="420" fill="#fbfcfe"/>
+<text x="360" y="46" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#c2410c" text-anchor="middle"><tspan x="360" dy="0">Model first: entities and relationships</tspan></text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c2430"/></marker></defs>
+<line x1="236" y1="205" x2="262" y2="205" stroke="#1c2430" stroke-width="4" marker-end="url(#arr)"/>
+<line x1="468" y1="205" x2="494" y2="205" stroke="#1c2430" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="36" y="150" width="200" height="110" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text x="136" y="198" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#2563eb" text-anchor="middle"><tspan x="136" dy="0">Author</tspan><tspan x="136" dy="28">1</tspan></text>
+<rect x="268" y="150" width="200" height="110" rx="16" fill="#ffffff" stroke="#12836f" stroke-width="4"/>
+<text x="368" y="198" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#12836f" text-anchor="middle"><tspan x="368" dy="0">writes</tspan><tspan x="368" dy="28">1 — many</tspan></text>
+<rect x="500" y="150" width="200" height="110" rx="16" fill="#ffffff" stroke="#e4572e" stroke-width="4"/>
+<text x="600" y="198" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#e4572e" text-anchor="middle"><tspan x="600" dy="0">Book</tspan><tspan x="600" dy="28">many</tspan></text>
+<text x="360" y="392" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#5b6676" text-anchor="middle"><tspan x="360" dy="0">One author writes many books; each book has one author here.</tspan></text>
+</svg>

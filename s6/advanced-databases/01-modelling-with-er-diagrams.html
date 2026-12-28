@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>1. Modelling Data: Entities and Relationships — Advanced Databases</title><meta name="description" content="Advanced Databases — Modelling, Normalisation and SQL — 1. Modelling Data: Entities and Relationships"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Databases — Modelling, Normalisation and SQL</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-modelling-with-er-diagrams.html" class="active" aria-current="page"><span>1. Modelling Data: Entities and Relationships</span></a></li><li class="k-exercises"><a href="02-exercises-modelling.html"><span>Exercises: Data Modelling</span></a></li><li class="k-theory"><a href="03-normalisation.html"><span>2. Normalisation: One Fact, One Place</span></a></li><li class="k-exercises"><a href="04-more-exercises-normalisation-and-joins.html"><span>More exercises: Normalisation and Joins</span></a></li><li class="k-theory"><a href="05-advanced-sql-joins-grouping-subqueries.html"><span>3. Advanced SQL: JOIN, GROUP BY and Subqueries</span></a></li><li class="k-project"><a href="06-project-1-design-and-query-a-database.html"><span class="badge">Project</span><span>Project 1: Design and Query a Database</span></a></li><li class="k-theory"><a href="07-integrity-and-security.html"><span>4. Integrity and Security</span></a></li><li class="k-project"><a href="08-project-2-database-report.html"><span class="badge">Project</span><span>Project 2: A Database Report for a Real Audience</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>1. Modelling Data: Entities and Relationships</h1>
+<p>Before tables, think about the <strong>things</strong> in the system and how they relate. An <strong>entity–relationship (ER) diagram</strong> captures that thinking so the database design is right before any SQL is written.</p>
+<figure class="diagram"><img src="images/er-diagram.svg" alt="Author writes many books, one-to-many relationship"><figcaption>One author writes many books; each book has one author here.</figcaption></figure>
+<h2>1.1 Entities, attributes, keys</h2>
+<ul>
+<li>An <strong>entity</strong> is a thing we store data about: Student, Course, Book, Order. It usually becomes a table.</li>
+<li><strong>Attributes</strong> are its properties: a Student has a name, date of birth, year group. They become columns.</li>
+<li>A <strong>primary key</strong> uniquely identifies each row — often an ID number, because names repeat and change.</li>
+<li>A <strong>foreign key</strong> is a column in one table holding the primary key of a row in another, creating the link between them.</li>
+</ul>
+<h2>1.2 Relationships and cardinality</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Relationship</strong></th><th scope="col"><strong>Meaning</strong></th><th scope="col"><strong>Example</strong></th><th scope="col"><strong>Implementation</strong></th></tr></thead><tbody><tr><td>One-to-one (1:1)</td><td>Each side matches at most one of the other</td><td>Student — Locker</td><td>Foreign key with a unique constraint</td></tr><tr><td>One-to-many (1:N)</td><td>One row relates to many; each of the many relates to one</td><td>Author — Books</td><td>Foreign key on the “many” side (Book.author_id)</td></tr><tr><td>Many-to-many (M:N)</td><td>Many on both sides</td><td>Students — Courses</td><td>A junction table (Enrolment) with two foreign keys</td></tr></tbody></table></div>
+<p>The many-to-many case is the one beginners miss: you cannot put a list of course IDs inside the Student row (that breaks the rules of the next chapter). Instead, an <strong>Enrolment</strong> table holds one row per student–course pair, and can carry extra facts like the enrolment date or grade.</p>
+<div class="codeblock"><pre><code>CREATE TABLE Student (
+    student_id INTEGER PRIMARY KEY,
+    name       TEXT NOT NULL,
+    year_group INTEGER
+);
+
+CREATE TABLE Course (
+    course_id INTEGER PRIMARY KEY,
+    title     TEXT NOT NULL
+);
+
+CREATE TABLE Enrolment (
+    student_id INTEGER NOT NULL REFERENCES Student(student_id),
+    course_id  INTEGER NOT NULL REFERENCES Course(course_id),
+    enrolled_on TEXT,
+    PRIMARY KEY (student_id, course_id)
+);</code></pre></div>
+<h2>1.3 A modelling checklist</h2>
+<ol>
+<li>List the entities (nouns) in the problem statement.</li>
+<li>For each, list attributes; choose a primary key (invent an ID if nothing is naturally unique and stable).</li>
+<li>Draw relationships and label cardinality (1:1, 1:N, M:N) — ask “can one X have many Y? and the reverse?”</li>
+<li>Turn M:N relationships into junction tables; put foreign keys on the many side of 1:N.</li>
+<li>Check every fact has exactly one home. If a fact appears twice, the model needs work.</li>
+</ol>
+<div class="callout note"><strong>Note: </strong>Names are terrible keys: two students can share a name, and people change names. IDs are boring, unique and permanent — exactly what a key should be.</div>
+
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-modelling.html" rel="next"><small>Next →</small>Exercises: Data Modelling</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

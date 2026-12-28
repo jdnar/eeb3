@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Classes and Objects — Object-Oriented Programming</title><meta name="description" content="Object-Oriented Programming — Classes, Objects and Design in Python — Exercises: Classes and Objects"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Object-Oriented Programming — Classes, Objects and Design in Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-programming-paradigms-classes-and-objects.html"><span>1. Paradigms, Classes and Objects</span></a></li><li class="k-exercises"><a href="02-exercises-classes-and-objects.html" class="active" aria-current="page"><span>Exercises: Classes and Objects</span></a></li><li class="k-theory"><a href="03-encapsulation.html"><span>2. Encapsulation: Protecting Your Data</span></a></li><li class="k-exercises"><a href="04-more-exercises-encapsulation.html"><span>More exercises: Encapsulation</span></a></li><li class="k-theory"><a href="05-inheritance-and-polymorphism.html"><span>3. Inheritance and Polymorphism</span></a></li><li class="k-project"><a href="06-project-1-model-a-library.html"><span class="badge">Project</span><span>Project 1: Model a Library</span></a></li><li class="k-theory"><a href="07-designing-with-uml.html"><span>4. Designing with UML and Good Class Design</span></a></li><li class="k-project"><a href="08-project-2-a-small-game-or-simulation.html"><span class="badge">Project</span><span>Project 2: A Small Game or Simulation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Classes and Objects</h1>
+<p>Six questions on classes, objects and <code>self</code>. If you can, type the code snippets into Python and check your predictions.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is the difference between a class and an object?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A class is one dog; an object is all dogs</button>
+    <button type="button" class="quiz-opt" data-correct="true">A class is the blueprint; an object is one instance built from it</button>
+    <button type="button" class="quiz-opt">They are two names for the same thing</button>
+    <button type="button" class="quiz-opt">Objects define methods; classes store data</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The class defines attributes and methods once; each object created from it holds its own attribute values.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> In <code>rex = Dog("Rex", 4)</code>, which method runs automatically?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>bark</code></button>
+    <button type="button" class="quiz-opt"><code>self</code></button>
+    <button type="button" class="quiz-opt"><code>print</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>__init__</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Python calls the constructor __init__ when an object is created, passing the arguments you gave.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does <code>self</code> refer to inside a method?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The particular object the method was called on</button>
+    <button type="button" class="quiz-opt">The class itself, shared by all objects</button>
+    <button type="button" class="quiz-opt">The first argument the user typed</button>
+    <button type="button" class="quiz-opt">A global variable</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> self is how a method knows whose data to use: rex.bark() uses Rex's name, luna.bark() uses Luna's.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> After <code>a = Dog("A", 1)</code> and <code>b = Dog("B", 5)</code>, then <code>a.birthday()</code>, what is <code>b.age</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">6 — age is shared by the class</button>
+    <button type="button" class="quiz-opt">2 — both ages increased</button>
+    <button type="button" class="quiz-opt" data-correct="true">5 — each object keeps its own age</button>
+    <button type="button" class="quiz-opt">An error: birthday needs an argument</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Attributes set with self. belong to the individual object. Changing a.age never touches b.age.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Which is a method rather than an attribute?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>name</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>bark()</code></button>
+    <button type="button" class="quiz-opt"><code>age</code></button>
+    <button type="button" class="quiz-opt"><code>rex</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Methods are actions (verbs, called with brackets); attributes are stored data (nouns).</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Why bundle data and methods into objects instead of loose variables and functions?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Related code stays together and can be reused for many instances safely</button>
+    <button type="button" class="quiz-opt">Python runs object code twice as fast</button>
+    <button type="button" class="quiz-opt">Functions cannot use variables</button>
+    <button type="button" class="quiz-opt">Objects remove the need for testing</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> OOP is about organisation and reuse at scale, not raw speed. One class serves unlimited objects with controlled access to their data.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Write a <code>Student</code> class with <code>name</code> and <code>scores</code> (a list), a method <code>add_score(score)</code> and a method <code>average()</code> that returns the mean (handle the empty list!). Create two students and test.</li><li>Add a <code>describe()</code> method to <code>Dog</code> returning a sentence like “Rex is 4 years old.”</li><li>Predict, then run: create three <code>Book</code> objects, read different amounts, and print each progress.</li></ul></div>
+<div class="pager"><a class="prev" href="01-programming-paradigms-classes-and-objects.html" rel="prev"><small>← Previous</small>1. Programming Paradigms, Classes and Objects</a><a class="next" href="03-encapsulation.html" rel="next"><small>Next →</small>2. Encapsulation: Protecting Your Data</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

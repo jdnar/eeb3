@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Integrity and Security — Advanced Databases</title><meta name="description" content="Advanced Databases — Modelling, Normalisation and SQL — 4. Integrity and Security"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Databases — Modelling, Normalisation and SQL</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-modelling-with-er-diagrams.html"><span>1. Modelling Data: Entities and Relationships</span></a></li><li class="k-exercises"><a href="02-exercises-modelling.html"><span>Exercises: Data Modelling</span></a></li><li class="k-theory"><a href="03-normalisation.html"><span>2. Normalisation: One Fact, One Place</span></a></li><li class="k-exercises"><a href="04-more-exercises-normalisation-and-joins.html"><span>More exercises: Normalisation and Joins</span></a></li><li class="k-theory"><a href="05-advanced-sql-joins-grouping-subqueries.html"><span>3. Advanced SQL: JOIN, GROUP BY and Subqueries</span></a></li><li class="k-project"><a href="06-project-1-design-and-query-a-database.html"><span class="badge">Project</span><span>Project 1: Design and Query a Database</span></a></li><li class="k-theory"><a href="07-integrity-and-security.html" class="active" aria-current="page"><span>4. Integrity and Security</span></a></li><li class="k-project"><a href="08-project-2-database-report.html"><span class="badge">Project</span><span>Project 2: A Database Report for a Real Audience</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Integrity and Security</h1>
+<p>A database is only useful if its data can be trusted and only the right people can reach it. <strong>Integrity</strong> keeps data correct; <strong>security</strong> keeps it protected. Both are designed in, not bolted on.</p>
+<h2>4.1 Integrity: rules the database enforces</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Rule</strong></th><th scope="col"><strong>Mechanism</strong></th><th scope="col"><strong>Example</strong></th></tr></thead><tbody><tr><td>Entity integrity</td><td>Primary key unique and not NULL</td><td>No two students share an ID</td></tr><tr><td>Referential integrity</td><td>Foreign keys must match existing rows</td><td>No enrolment for a non-existent course</td></tr><tr><td>Domain integrity</td><td>Types, <code>CHECK</code>, <code>NOT NULL</code>, <code>UNIQUE</code></td><td><code>CHECK (price &gt;= 0)</code>; email unique</td></tr><tr><td>Transactions</td><td>All-or-nothing groups of changes</td><td>Transfer money: debit and credit both happen, or neither</td></tr></tbody></table></div>
+<p>A <strong>transaction</strong> bundles changes so they succeed or fail together. If the power dies mid-transfer, the database rolls back to the last consistent state instead of leaving money created or destroyed. The full promise is called <strong>ACID</strong>: atomicity, consistency, isolation, durability — know the idea, not just the letters.</p>
+<div class="codeblock"><pre><code>BEGIN TRANSACTION;
+UPDATE Account SET balance = balance - 50 WHERE account_id = 1;
+UPDATE Account SET balance = balance + 50 WHERE account_id = 2;
+COMMIT;   -- both updates become permanent together</code></pre></div>
+<h2>4.2 Security: who may do what</h2>
+<ul>
+<li><strong>Accounts and least privilege:</strong> each user/application gets only the permissions it needs — a reporting tool might read but never write; nobody uses the all-powerful admin account for daily work.</li>
+<li><strong>Views</strong> can expose a safe slice of data (names and courses, but not home addresses) without granting access to the underlying tables.</li>
+<li><strong>Backups and recovery:</strong> regular, tested backups, with copies kept separately; a backup you have never restored is a hope, not a plan.</li>
+<li><strong>Encryption</strong> protects data in transit (TLS connections) and at rest (encrypted storage), so stolen files or intercepted traffic reveal nothing.</li>
+<li><strong>Auditing:</strong> logs of who accessed or changed what, so problems can be traced.</li>
+</ul>
+<h2>4.3 SQL injection: the classic attack, and the defence</h2>
+<p>If an application builds queries by gluing user input into SQL text, an attacker can type input that changes the query's meaning — the infamous <strong>SQL injection</strong>. The defence is absolute and simple: <strong>parameterised queries</strong> (prepared statements), where input is sent separately as data and can never become SQL code.</p>
+<div class="codeblock"><pre><code># UNSAFE: input glued into SQL text -- never do this
+# query = &quot;SELECT * FROM Customer WHERE name = &#x27;&quot; + user_input + &quot;&#x27;&quot;
+
+# SAFE: parameterised query; the value is data, not code
+cursor.execute(
+    &quot;SELECT * FROM Customer WHERE name = ?&quot;,
+    (user_input,)
+)</code></pre></div>
+<div class="callout important"><strong>Important: </strong>Every real application must use parameterised queries for every value that comes from a user. There are no exceptions for “trusted” input — trust is exactly what injection exploits.</div>
+
+<div class="pager"><a class="prev" href="06-project-1-design-and-query-a-database.html" rel="prev"><small>← Previous</small>Project 1: Design, Build and Query a Database</a><a class="next" href="08-project-2-database-report.html" rel="next"><small>Next →</small>Project 2: Answer Real Questions with a Database Report</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

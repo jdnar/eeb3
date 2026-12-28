@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Cybersecurity and Society</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#fef2f2"/>
+
+<path d="M120 28 L188 54 V118 c0 48 -30 78 -68 94 c-38 -16 -68 -46 -68 -94 V54 Z" fill="#ffffff" stroke="#dc2626" stroke-width="8"/>
+<rect x="88" y="112" width="64" height="52" rx="10" fill="#f59e0b" stroke="#1c2430" stroke-width="5"/>
+<path d="M100 112 v-14 a20 20 0 0 1 40 0 v14" fill="none" stroke="#1c2430" stroke-width="9"/>
+<circle cx="120" cy="134" r="9" fill="#1c2430"/>
+<path d="M120 140 v12" stroke="#1c2430" stroke-width="8" stroke-linecap="round"/>
+</svg>

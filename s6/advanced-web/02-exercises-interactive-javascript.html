@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Interactive JavaScript — Advanced Web Design</title><meta name="description" content="Advanced Web Design — Interactive Pages, Forms and Publishing — Exercises: Interactive JavaScript"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Web Design — Interactive Pages, Forms and Publishing</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-interactive-pages-with-javascript.html"><span>1. Interactive Pages with JavaScript</span></a></li><li class="k-exercises"><a href="02-exercises-interactive-javascript.html" class="active" aria-current="page"><span>Exercises: Interactive JavaScript</span></a></li><li class="k-theory"><a href="03-forms-and-validation.html"><span>2. Forms and Validation</span></a></li><li class="k-exercises"><a href="04-more-exercises-forms-and-validation.html"><span>More exercises: Forms and Validation</span></a></li><li class="k-theory"><a href="05-cms-and-publishing.html"><span>3. CMSs and Publishing a Site</span></a></li><li class="k-project"><a href="06-project-1-interactive-web-app.html"><span class="badge">Project</span><span>Project 1: An Interactive Web App</span></a></li><li class="k-theory"><a href="07-web-apps-with-data.html"><span>4. Web Apps with Data: The Big Picture</span></a></li><li class="k-project"><a href="08-project-2-publish-a-site.html"><span class="badge">Project</span><span>Project 2: Publish a Site Properly</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Interactive JavaScript</h1>
+<p>Six questions on the DOM and events. Try the snippets in your browser console as you go.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is the DOM?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A CSS framework</button>
+    <button type="button" class="quiz-opt" data-correct="true">The browser's live tree model of the page that JavaScript can change</button>
+    <button type="button" class="quiz-opt">The server that hosts the page</button>
+    <button type="button" class="quiz-opt">A type of database</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The Document Object Model represents elements as a tree of objects; changing it updates what the user sees, without reloading.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which line finds the element with <code>id="result"</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>document.querySelector("result")</code></button>
+    <button type="button" class="quiz-opt"><code>document.getElement("result")</code></button>
+    <button type="button" class="quiz-opt"><code>window.result</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>document.querySelector("#result")</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> querySelector takes a CSS selector, and # means id. Without #, "result" would look for a <result> tag.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Why prefer <code>textContent</code> over <code>innerHTML</code> for user-typed text?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Typed markup is shown as text instead of being executed as HTML</button>
+    <button type="button" class="quiz-opt">textContent is always shorter to type</button>
+    <button type="button" class="quiz-opt">innerHTML does not work in modern browsers</button>
+    <button type="button" class="quiz-opt">textContent also changes the CSS</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> innerHTML parses tags, so a user could inject markup or scripts. textContent treats the input as plain text — safe by default.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What does <code>addEventListener("click", fn)</code> do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Clicks the element immediately</button>
+    <button type="button" class="quiz-opt">Waits for the page to load</button>
+    <button type="button" class="quiz-opt" data-correct="true">Registers fn to run whenever the element is clicked</button>
+    <button type="button" class="quiz-opt">Removes all other buttons</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> It subscribes to the event; the browser calls your function each time the click happens.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Your script says an element is <code>null</code>. Most likely cause?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The browser is too old</button>
+    <button type="button" class="quiz-opt" data-correct="true">The script ran before the element existed, or the selector is wrong</button>
+    <button type="button" class="quiz-opt">JavaScript is disabled everywhere</button>
+    <button type="button" class="quiz-opt">The element needs a class, not an id</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Scripts in the head run before the body is parsed. Move the script to the end of body or add defer, and check the selector spelling.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Why toggle a CSS class instead of setting styles directly in JavaScript?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">CSS owns appearance and JavaScript owns behaviour, so both stay maintainable</button>
+    <button type="button" class="quiz-opt">Direct styles are illegal in HTML5</button>
+    <button type="button" class="quiz-opt">Classes load faster than styles</button>
+    <button type="button" class="quiz-opt">JavaScript cannot change colours</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Separating concerns means designers edit CSS and programmers edit behaviour without stepping on each other.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Build a click counter with +1, −1 and reset buttons, keeping the count in a state variable and rendering from it.</li><li>Make a show/hide panel for “Hint” text on a quiz question, using a toggled class and a button whose label updates.</li><li>Render a list of your five favourite films from a JavaScript array; add a button that appends one more from an input box (using <code>textContent</code>).</li></ul></div>
+<div class="pager"><a class="prev" href="01-interactive-pages-with-javascript.html" rel="prev"><small>← Previous</small>1. Interactive Pages with JavaScript</a><a class="next" href="03-forms-and-validation.html" rel="next"><small>Next →</small>2. Forms and Validation</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

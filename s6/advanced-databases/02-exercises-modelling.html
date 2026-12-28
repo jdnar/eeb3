@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Data Modelling — Advanced Databases</title><meta name="description" content="Advanced Databases — Modelling, Normalisation and SQL — Exercises: Data Modelling"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Databases — Modelling, Normalisation and SQL</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-modelling-with-er-diagrams.html"><span>1. Modelling Data: Entities and Relationships</span></a></li><li class="k-exercises"><a href="02-exercises-modelling.html" class="active" aria-current="page"><span>Exercises: Data Modelling</span></a></li><li class="k-theory"><a href="03-normalisation.html"><span>2. Normalisation: One Fact, One Place</span></a></li><li class="k-exercises"><a href="04-more-exercises-normalisation-and-joins.html"><span>More exercises: Normalisation and Joins</span></a></li><li class="k-theory"><a href="05-advanced-sql-joins-grouping-subqueries.html"><span>3. Advanced SQL: JOIN, GROUP BY and Subqueries</span></a></li><li class="k-project"><a href="06-project-1-design-and-query-a-database.html"><span class="badge">Project</span><span>Project 1: Design and Query a Database</span></a></li><li class="k-theory"><a href="07-integrity-and-security.html"><span>4. Integrity and Security</span></a></li><li class="k-project"><a href="08-project-2-database-report.html"><span class="badge">Project</span><span>Project 2: A Database Report for a Real Audience</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Data Modelling</h1>
+<p>Six questions on entities, keys and relationships. Sketch tiny ER diagrams as you answer.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Students take many courses, and each course has many students. This relationship is…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">One-to-many</button>
+    <button type="button" class="quiz-opt" data-correct="true">Many-to-many, needing a junction table</button>
+    <button type="button" class="quiz-opt">One-to-one</button>
+    <button type="button" class="quiz-opt">Not a relationship</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Many on both sides cannot be stored with a single foreign key; an Enrolment junction table holds one row per pair.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> In a one-to-many relationship Author → Books, where does the foreign key go?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">In Author, listing all books</button>
+    <button type="button" class="quiz-opt">In both tables</button>
+    <button type="button" class="quiz-opt">Nowhere; SQL guesses</button>
+    <button type="button" class="quiz-opt" data-correct="true">In Book, pointing to the author</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The foreign key lives on the many side: each book row stores its author's ID. A list inside Author would break normalisation.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Why is a student's name a poor primary key?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Names repeat and can change, so they are neither unique nor stable</button>
+    <button type="button" class="quiz-opt">Names are too short</button>
+    <button type="button" class="quiz-opt">SQL cannot store text keys</button>
+    <button type="button" class="quiz-opt">Keys must be alphabetical</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A primary key must uniquely and permanently identify the row. Invented ID numbers do that reliably.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What does a foreign key guarantee, when enforced?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The data is encrypted</button>
+    <button type="button" class="quiz-opt">Queries run faster</button>
+    <button type="button" class="quiz-opt" data-correct="true">The referenced row actually exists in the other table</button>
+    <button type="button" class="quiz-opt">The table has no duplicates anywhere</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Referential integrity: you cannot enrol a student who does not exist, or delete a course that still has enrolments, without the database objecting.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A library: each loan is for one book by one member; members make many loans; books are loaned many times over the years. Loan is…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">An attribute of Book</button>
+    <button type="button" class="quiz-opt" data-correct="true">A junction entity between Member and Book, with its own attributes like due date</button>
+    <button type="button" class="quiz-opt">A primary key</button>
+    <button type="button" class="quiz-opt">Unnecessary</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Member–Book is many-to-many over time, and the loan itself carries facts (dates, returned?) — the classic junction table with extra columns.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Which is an attribute rather than an entity in a school system?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">A student's date of birth</button>
+    <button type="button" class="quiz-opt">A course</button>
+    <button type="button" class="quiz-opt">A teacher</button>
+    <button type="button" class="quiz-opt">A classroom</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Date of birth is a property of a student, stored as a column. Courses, teachers and classrooms are things with their own identity and attributes.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Model a music app: artists, albums, songs, playlists. Draw the ER diagram, label cardinalities, and decide where junction tables are needed.</li><li>Model a sports club: members, teams, matches, venues. Where do scores live — and why not inside the Team table?</li><li>Take a spreadsheet you know (a class list with club choices in one cell) and redesign it as proper tables.</li></ul></div>
+<div class="pager"><a class="prev" href="01-modelling-with-er-diagrams.html" rel="prev"><small>← Previous</small>1. Modelling Data: Entities and Relationships</a><a class="next" href="03-normalisation.html" rel="next"><small>Next →</small>2. Normalisation: One Fact, One Place</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

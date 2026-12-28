@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More exercises: Sorting and Complexity — Algorithms &amp; Data Structures</title><meta name="description" content="Algorithms &amp; Data Structures — Searching, Sorting and Recursion — More exercises: Sorting and Complexity"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Algorithms &amp; Data Structures — Searching, Sorting and Recursion</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-searching-linear-and-binary.html"><span>1. Searching: Linear and Binary</span></a></li><li class="k-exercises"><a href="02-exercises-searching.html"><span>Exercises: Searching</span></a></li><li class="k-theory"><a href="03-sorting-bubble-and-insertion.html"><span>2. Sorting: Bubble Sort and Insertion Sort</span></a></li><li class="k-exercises"><a href="04-more-exercises-sorting-and-complexity.html" class="active" aria-current="page"><span>More exercises: Sorting and Complexity</span></a></li><li class="k-theory"><a href="05-recursion.html"><span>3. Recursion: Functions That Call Themselves</span></a></li><li class="k-project"><a href="06-project-1-search-and-sort-toolkit.html"><span class="badge">Project</span><span>Project 1: Search and Sort Toolkit</span></a></li><li class="k-theory"><a href="07-trees-stacks-and-queues.html"><span>4. Trees, Stacks and Queues</span></a></li><li class="k-project"><a href="08-project-2-choose-the-right-structure.html"><span class="badge">Project</span><span>Project 2: Choose the Right Structure</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More exercises: Sorting and Complexity</h1>
+<p>Six questions on sorting and growth rates. Keep a pencil handy for traces.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> After one full pass of bubble sort on <code>[4, 1, 3, 2]</code>, what is the list?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">[1, 4, 3, 2]</button>
+    <button type="button" class="quiz-opt" data-correct="true">[1, 3, 2, 4]</button>
+    <button type="button" class="quiz-opt">[1, 2, 3, 4]</button>
+    <button type="button" class="quiz-opt">[4, 3, 2, 1]</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Compare (4,1) swap → [1,4,3,2]; (4,3) swap → [1,3,4,2]; (4,2) swap → [1,3,2,4]. The largest value has bubbled to the end.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Insertion sort is at its best when the list is…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">In exact reverse order</button>
+    <button type="button" class="quiz-opt">Full of duplicates</button>
+    <button type="button" class="quiz-opt">Very long</button>
+    <button type="button" class="quiz-opt" data-correct="true">Nearly sorted already</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Each item only shifts past a few larger neighbours, so nearly sorted data sorts in almost linear time.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> An O(n²) algorithm takes 1 second for n = 1,000. Roughly how long for n = 10,000?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">About 100 seconds</button>
+    <button type="button" class="quiz-opt">About 10 seconds</button>
+    <button type="button" class="quiz-opt">About 20 seconds</button>
+    <button type="button" class="quiz-opt">Still 1 second</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Ten times the input means about 10² = 100 times the work. That quadratic growth is why O(n²) sorts fail at scale.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Why does our bubble sort copy the list with <code>values[:]</code> first?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Copies sort faster</button>
+    <button type="button" class="quiz-opt">Python cannot sort the original</button>
+    <button type="button" class="quiz-opt" data-correct="true">So the caller's original list is not modified as a surprise</button>
+    <button type="button" class="quiz-opt">To convert numbers to strings</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Functions that silently mutate their inputs cause confusing bugs. Returning a new sorted list is polite and predictable.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Which statement about Python's <code>sorted()</code> is true?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It uses bubble sort internally</button>
+    <button type="button" class="quiz-opt" data-correct="true">It is much faster than bubble sort on large lists (O(n log n))</button>
+    <button type="button" class="quiz-opt">It only works on numbers</button>
+    <button type="button" class="quiz-opt">It modifies the list in place</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Timsort is O(n log n) and returns a new list. (list.sort() is the in-place version.)</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> In insertion sort, the inner while loop condition <code>result[j] &gt; key</code> ensures…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Only larger items shift right, so key lands in the correct gap</button>
+    <button type="button" class="quiz-opt">The list is reversed</button>
+    <button type="button" class="quiz-opt">Duplicates are deleted</button>
+    <button type="button" class="quiz-opt">j never changes</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Shifting stops at the first item that is not larger than key; key is inserted just after it, keeping the front section sorted.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Instrument both sorts with a comparison counter. Test on random, sorted and reversed lists of 50 numbers and explain the pattern.</li><li>Modify bubble sort to sort descending. What single character changes?</li><li>Time <code>sorted()</code> against your bubble sort on 2,000 random numbers using the <code>time</code> module. How big is the gap?</li></ul></div>
+<div class="pager"><a class="prev" href="03-sorting-bubble-and-insertion.html" rel="prev"><small>← Previous</small>2. Sorting: Bubble Sort and Insertion Sort</a><a class="next" href="05-recursion.html" rel="next"><small>Next →</small>3. Recursion: Functions That Call Themselves</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Long document with automatic table of contents"><title>Long document with automatic table of contents</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#dbeafe"/>
+<rect x="52" y="30" width="136" height="180" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="9"/>
+<rect x="74" y="54" width="92" height="16" rx="8" fill="#1d4ed8"/>
+<rect x="74" y="92" width="62" height="11" rx="5" fill="#93c5fd"/><text x="172" y="104" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="800" fill="#1e3a8a" text-anchor="end">3</text>
+<rect x="86" y="120" width="50" height="11" rx="5" fill="#93c5fd"/><text x="172" y="132" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="800" fill="#1e3a8a" text-anchor="end">7</text>
+<rect x="74" y="148" width="62" height="11" rx="5" fill="#93c5fd"/><text x="172" y="160" font-family="system-ui, Arial, sans-serif" font-size="24" font-weight="800" fill="#1e3a8a" text-anchor="end">12</text>
+<path d="M74 188 h92" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/></svg>

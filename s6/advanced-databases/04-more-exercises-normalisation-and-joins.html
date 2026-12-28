@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More exercises: Normalisation and Joins — Advanced Databases</title><meta name="description" content="Advanced Databases — Modelling, Normalisation and SQL — More exercises: Normalisation and Joins"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Databases — Modelling, Normalisation and SQL</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-modelling-with-er-diagrams.html"><span>1. Modelling Data: Entities and Relationships</span></a></li><li class="k-exercises"><a href="02-exercises-modelling.html"><span>Exercises: Data Modelling</span></a></li><li class="k-theory"><a href="03-normalisation.html"><span>2. Normalisation: One Fact, One Place</span></a></li><li class="k-exercises"><a href="04-more-exercises-normalisation-and-joins.html" class="active" aria-current="page"><span>More exercises: Normalisation and Joins</span></a></li><li class="k-theory"><a href="05-advanced-sql-joins-grouping-subqueries.html"><span>3. Advanced SQL: JOIN, GROUP BY and Subqueries</span></a></li><li class="k-project"><a href="06-project-1-design-and-query-a-database.html"><span class="badge">Project</span><span>Project 1: Design and Query a Database</span></a></li><li class="k-theory"><a href="07-integrity-and-security.html"><span>4. Integrity and Security</span></a></li><li class="k-project"><a href="08-project-2-database-report.html"><span class="badge">Project</span><span>Project 2: A Database Report for a Real Audience</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More exercises: Normalisation and Joins</h1>
+<p>Six questions: first normalisation, then the joins that recombine clean tables.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A cell contains “Chess, Art, Robotics” as a student's clubs. Which rule does this break?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">3NF only</button>
+    <button type="button" class="quiz-opt" data-correct="true">1NF — each cell should hold one value</button>
+    <button type="button" class="quiz-opt">No rule; lists in cells are fine</button>
+    <button type="button" class="quiz-opt">The primary key rule</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Repeating groups in one cell break first normal form. Each club membership should be its own row in a junction table.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Mia's address appears in 50 order rows and she moves house. The risk is…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The database runs out of space</button>
+    <button type="button" class="quiz-opt">Orders become read-only</button>
+    <button type="button" class="quiz-opt">Her name changes too</button>
+    <button type="button" class="quiz-opt" data-correct="true">An update anomaly: miss one row and the data contradicts itself</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Duplicated facts must be updated everywhere; inevitably one copy is missed. Normalisation stores the address once.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does an INNER JOIN return?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Only rows that match in both tables</button>
+    <button type="button" class="quiz-opt">All rows from the left table</button>
+    <button type="button" class="quiz-opt">All rows from both tables</button>
+    <button type="button" class="quiz-opt">Rows that match in neither table</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Inner join keeps matching combinations only. LEFT JOIN additionally keeps unmatched left rows, with NULLs for the missing side.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Orders has customer_id; Customer has name. To list each order with the customer's name you write…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>SELECT ... FROM Orders + Customer</code></button>
+    <button type="button" class="quiz-opt"><code>SELECT ... FROM Orders WHERE name</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>SELECT ... FROM Orders JOIN Customer ON Orders.customer_id = Customer.customer_id</code></button>
+    <button type="button" class="quiz-opt"><code>MERGE Orders Customer</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> JOIN ... ON states how rows match: the foreign key equals the primary key it references.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A LEFT JOIN from Customer to Orders shows a customer with NULL order columns. That means…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The customer was deleted</button>
+    <button type="button" class="quiz-opt" data-correct="true">The customer exists but has no orders</button>
+    <button type="button" class="quiz-opt">The join failed</button>
+    <button type="button" class="quiz-opt">The customer has infinite orders</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> LEFT JOIN keeps every left row; NULLs mark the absence of a matching order — perfect for finding customers who never ordered.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Why accept joins at all, instead of one giant table?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Normalised tables stay consistent; joins recombine them reliably on demand</button>
+    <button type="button" class="quiz-opt">Joins make queries shorter</button>
+    <button type="button" class="quiz-opt">Giant tables are illegal</button>
+    <button type="button" class="quiz-opt">SQL cannot store wide tables</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> One fact in one place prevents anomalies. Joining is the database's core skill, so recombining is cheap and safe.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Normalise this: a table of library loans with columns LoanID, MemberName, MemberEmail, BookTitle, AuthorName, DueDate. How many tables, and what are their keys?</li><li>In your SQL environment, create Customer/Product/Orders from Chapter 2 with sample data and join all three to list who bought what.</li><li>Write the LEFT JOIN query that finds customers with no orders, and test it with a customer who has none.</li></ul></div>
+<div class="pager"><a class="prev" href="03-normalisation.html" rel="prev"><small>← Previous</small>2. Normalisation: One Fact, One Place</a><a class="next" href="05-advanced-sql-joins-grouping-subqueries.html" rel="next"><small>Next →</small>3. Advanced SQL: JOIN, GROUP BY and Subqueries</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

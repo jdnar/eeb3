@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Training and Evaluation — AI &amp; Data</title><meta name="description" content="AI &amp; Data — Machine Learning Applied, Bias, and Responsible Generative AI — Exercises: Training and Evaluation"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S7 subjects</a><p class="course-name">AI &amp; Data — Machine Learning Applied, Bias, and Responsible Generative AI</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-machine-learning-applied.html"><span>1. Machine Learning Applied: Train and Evaluate</span></a></li><li class="k-exercises"><a href="02-exercises-training-and-evaluation.html" class="active" aria-current="page"><span>Exercises: Training and Evaluation</span></a></li><li class="k-theory"><a href="03-data-quality-and-bias.html"><span>2. Data Quality, Bias and Fairness</span></a></li><li class="k-exercises"><a href="04-more-exercises-bias-and-metrics.html"><span>More exercises: Bias and Metrics</span></a></li><li class="k-theory"><a href="05-generative-ai-responsibly.html"><span>3. Generative AI: Power, Limits, Responsibility</span></a></li><li class="k-project"><a href="06-project-1-data-project.html"><span class="badge">Project</span><span>Project 1: A Machine-Learning Investigation</span></a></li><li class="k-theory"><a href="07-from-model-to-product.html"><span>4. From Model to Product: Deployment and Monitoring</span></a></li><li class="k-project"><a href="08-project-2-responsible-ai-audit.html"><span class="badge">Project</span><span>Project 2: Audit an AI System</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Training and Evaluation</h1>
+<p>Six questions on honest evaluation — the difference between a model that works and a number that flatters.</p>
+<div class="callout tip"><strong>How to use these exercises: </strong>Choose an answer, read the explanation even when you are right, and retry any question you missed after re-reading the theory chapter.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> Why must test data be separate from training data?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">Evaluating on training data measures memorisation, not generalisation</button>
+<button type="button" class="quiz-opt">Models refuse to train otherwise</button>
+<button type="button" class="quiz-opt">It is only a convention</button>
+<button type="button" class="quiz-opt">To make files smaller</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> A model can memorise training examples. Only unseen test data estimates performance on future, real cases.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Fraud is 1% of transactions. A model that flags nothing scores 99% accuracy. The lesson is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Use more training data only</button>
+<button type="button" class="quiz-opt" data-correct="true">Compare with the majority-class baseline and report precision/recall</button>
+<button type="button" class="quiz-opt">Accuracy is always enough</button>
+<button type="button" class="quiz-opt">Fraud does not matter</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> The dumb baseline already scores 99%. Precision and recall reveal the model catches zero fraud — recall 0.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> Scaling all data before the train/test split causes…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Faster training</button>
+<button type="button" class="quiz-opt">Better fairness</button>
+<button type="button" class="quiz-opt" data-correct="true">Data leakage: test information influences training, inflating scores</button>
+<button type="button" class="quiz-opt">Nothing at all</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> The scaler's mean/std would include test data. Fit preprocessing on train only — Pipelines enforce this.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> stratify=y in train_test_split ensures…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Features are scaled</button>
+<button type="button" class="quiz-opt">Labels are sorted</button>
+<button type="button" class="quiz-opt">Faster shuffling</button>
+<button type="button" class="quiz-opt" data-correct="true">Class proportions are similar in train and test sets</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Stratification keeps class balance in both sets, vital when classes are imbalanced.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> Precision answers which question?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">Of the cases we flagged, how many were truly positive?</button>
+<button type="button" class="quiz-opt">How big is the dataset?</button>
+<button type="button" class="quiz-opt">Of all real cases, how many did we catch?</button>
+<button type="button" class="quiz-opt">How fast is the model?</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Precision = TP / (TP + FP). Recall answers the other question: TP / (TP + FN).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> Setting random_state=42 gives you…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Better accuracy</button>
+<button type="button" class="quiz-opt" data-correct="true">Reproducible splits and results across runs</button>
+<button type="button" class="quiz-opt">More data</button>
+<button type="button" class="quiz-opt">Automatic fairness</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> A fixed seed makes shuffling and model randomness repeatable, so experiments can be compared and checked.</div>
+</div>
+<h2 id="check-yourself">Check yourself</h2>
+<p>Explain to a partner why 99% accuracy can be useless, and design the evaluation you would report instead for a fraud detector.</p>
+<div class="pager"><a class="prev" href="01-machine-learning-applied.html" rel="prev"><small>← Previous</small>1. Machine Learning Applied</a><a class="next" href="03-data-quality-and-bias.html" rel="next"><small>Next →</small>2. Data Quality and Bias</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More exercises: Encapsulation — Object-Oriented Programming</title><meta name="description" content="Object-Oriented Programming — Classes, Objects and Design in Python — More exercises: Encapsulation"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Object-Oriented Programming — Classes, Objects and Design in Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-programming-paradigms-classes-and-objects.html"><span>1. Paradigms, Classes and Objects</span></a></li><li class="k-exercises"><a href="02-exercises-classes-and-objects.html"><span>Exercises: Classes and Objects</span></a></li><li class="k-theory"><a href="03-encapsulation.html"><span>2. Encapsulation: Protecting Your Data</span></a></li><li class="k-exercises"><a href="04-more-exercises-encapsulation.html" class="active" aria-current="page"><span>More exercises: Encapsulation</span></a></li><li class="k-theory"><a href="05-inheritance-and-polymorphism.html"><span>3. Inheritance and Polymorphism</span></a></li><li class="k-project"><a href="06-project-1-model-a-library.html"><span class="badge">Project</span><span>Project 1: Model a Library</span></a></li><li class="k-theory"><a href="07-designing-with-uml.html"><span>4. Designing with UML and Good Class Design</span></a></li><li class="k-project"><a href="08-project-2-a-small-game-or-simulation.html"><span class="badge">Project</span><span>Project 2: A Small Game or Simulation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More exercises: Encapsulation</h1>
+<p>Six questions on encapsulation, properties and shared versus own data.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is the main purpose of encapsulation?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Make code shorter</button>
+    <button type="button" class="quiz-opt" data-correct="true">Control how data changes so objects stay valid</button>
+    <button type="button" class="quiz-opt">Hide code from the teacher</button>
+    <button type="button" class="quiz-opt">Speed up method calls</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> By funnelling changes through validating methods, the object can never enter an invalid state like a negative balance.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> In Python, what does a leading underscore in <code>_balance</code> mean?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Python makes it completely inaccessible</button>
+    <button type="button" class="quiz-opt">It is a constant that never changes</button>
+    <button type="button" class="quiz-opt">It belongs to the class, not the object</button>
+    <button type="button" class="quiz-opt" data-correct="true">A convention: treat this as private, use the methods instead</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Python trusts programmers: the underscore is a strong signal, not a lock. Respecting it keeps the design intact.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Why is <code>withdraw</code> better than letting code set <code>_balance</code> directly?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The insufficient-funds rule is checked in one place, every time</button>
+    <button type="button" class="quiz-opt">Methods run faster than assignments</button>
+    <button type="button" class="quiz-opt">Direct assignment deletes the account</button>
+    <button type="button" class="quiz-opt">It uses less memory</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> One checkpoint means the rule cannot be forgotten by some other part of the program.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What does <code>@property</code> give you in the Account example?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A faster balance calculation</button>
+    <button type="button" class="quiz-opt">Automatic bank transfers</button>
+    <button type="button" class="quiz-opt" data-correct="true">Read access with <code>acc.balance</code> syntax, but no direct writing</button>
+    <button type="button" class="quiz-opt">A second copy of the balance</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A property without a setter is read-only from outside, while the class still controls the real _balance.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Two <code>Player</code> objects are created. What is <code>Player.total_players</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">1, because each object has its own copy</button>
+    <button type="button" class="quiz-opt" data-correct="true">2, because it is a shared class attribute</button>
+    <button type="button" class="quiz-opt">0, because it resets per object</button>
+    <button type="button" class="quiz-opt">An error until you print an object</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Class attributes are shared; the constructor increments the one shared counter for every new player.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> What goes wrong with <code>def __init__(self, items=[])</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">All objects share the same default list and see each other's items</button>
+    <button type="button" class="quiz-opt">Python refuses to run the program</button>
+    <button type="button" class="quiz-opt">The list is deleted after each call</button>
+    <button type="button" class="quiz-opt">Items become read-only</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The default list is created once. Create a fresh list inside __init__ so each object gets its own.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Extend <code>Account</code> with a <code>transfer(other, amount)</code> method that withdraws from one account and deposits into another, reusing the existing validation.</li><li>Write a <code>Password</code> class storing a private <code>_value</code>; <code>set_password</code> rejects passwords shorter than 8 characters, and <code>check(guess)</code> returns True/False without revealing the value.</li><li>Break it on purpose: set <code>acc._balance = -10</code> from outside. Why does Python allow it, and why should you still not do it?</li></ul></div>
+<div class="pager"><a class="prev" href="03-encapsulation.html" rel="prev"><small>← Previous</small>2. Encapsulation: Protecting Your Data</a><a class="next" href="05-inheritance-and-polymorphism.html" rel="next"><small>Next →</small>3. Inheritance and Polymorphism</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

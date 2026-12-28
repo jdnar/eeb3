@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Trees, Stacks and Queues — Algorithms &amp; Data Structures</title><meta name="description" content="Algorithms &amp; Data Structures — Searching, Sorting and Recursion — 4. Trees, Stacks and Queues"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Algorithms &amp; Data Structures — Searching, Sorting and Recursion</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-searching-linear-and-binary.html"><span>1. Searching: Linear and Binary</span></a></li><li class="k-exercises"><a href="02-exercises-searching.html"><span>Exercises: Searching</span></a></li><li class="k-theory"><a href="03-sorting-bubble-and-insertion.html"><span>2. Sorting: Bubble Sort and Insertion Sort</span></a></li><li class="k-exercises"><a href="04-more-exercises-sorting-and-complexity.html"><span>More exercises: Sorting and Complexity</span></a></li><li class="k-theory"><a href="05-recursion.html"><span>3. Recursion: Functions That Call Themselves</span></a></li><li class="k-project"><a href="06-project-1-search-and-sort-toolkit.html"><span class="badge">Project</span><span>Project 1: Search and Sort Toolkit</span></a></li><li class="k-theory"><a href="07-trees-stacks-and-queues.html" class="active" aria-current="page"><span>4. Trees, Stacks and Queues</span></a></li><li class="k-project"><a href="08-project-2-choose-the-right-structure.html"><span class="badge">Project</span><span>Project 2: Choose the Right Structure</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Trees, Stacks and Queues</h1>
+<p>Lists are not the only shape data can take. Choosing the right <strong>data structure</strong> makes some operations trivial and others painful — pick the shape that matches the job.</p>
+<figure class="diagram"><img src="images/structures.svg" alt="Stack last-in-first-out, queue first-in-first-out, and a tree"><figcaption>The structure decides which operations are fast and natural.</figcaption></figure>
+<h2>4.1 Stacks: last in, first out (LIFO)</h2>
+<p>A <strong>stack</strong> is like a pile of plates: you add (<strong>push</strong>) and remove (<strong>pop</strong>) only at the top. Undo buttons, the browser back button, and the call stack itself are stacks. A Python list is a perfect stack:</p>
+<div class="codeblock"><pre><code>stack = []
+stack.append(&quot;page A&quot;)     # push
+stack.append(&quot;page B&quot;)
+print(stack.pop())         # page B  (last in, first out)
+print(stack.pop())         # page A</code></pre></div>
+<h2>4.2 Queues: first in, first out (FIFO)</h2>
+<p>A <strong>queue</strong> is a line at a shop: join at the back (<strong>enqueue</strong>), leave from the front (<strong>dequeue</strong>). Print jobs, message handling and fair task scheduling use queues. Use <code>collections.deque</code> for efficient removal from the front:</p>
+<div class="codeblock"><pre><code>from collections import deque
+
+queue = deque()
+queue.append(&quot;job 1&quot;)      # enqueue at the back
+queue.append(&quot;job 2&quot;)
+print(queue.popleft())     # job 1  (first in, first out)</code></pre></div>
+<h2>4.3 Trees: hierarchy</h2>
+<p>A <strong>tree</strong> has a root node, each node may have child nodes, and there are no loops. Folder structures, family trees, HTML documents and organisation charts are trees. A <strong>binary search tree (BST)</strong> adds a rule — left subtree smaller, right subtree larger — so searching a balanced BST is O(log n), like binary search that can also grow:</p>
+<div class="codeblock"><pre><code>class Node:
+    def __init__(self, value):
+        self.value = value
+        self.left = None
+        self.right = None
+
+def contains(node, target):
+    if node is None:
+        return False
+    if target == node.value:
+        return True
+    if target &lt; node.value:
+        return contains(node.left, target)    # recursion fits trees
+    return contains(node.right, target)
+
+root = Node(8)
+root.left = Node(3)
+root.right = Node(10)
+root.left.right = Node(6)
+print(contains(root, 6))    # True
+print(contains(root, 7))    # False</code></pre></div>
+<h2>4.4 Choosing a structure</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Need</strong></th><th scope="col"><strong>Structure</strong></th><th scope="col"><strong>Why</strong></th></tr></thead><tbody><tr><td>Undo / backtracking</td><td>Stack</td><td>Most recent action is undone first (LIFO)</td></tr><tr><td>Fair waiting line</td><td>Queue</td><td>First come, first served (FIFO)</td></tr><tr><td>Hierarchy (folders, menus)</td><td>Tree</td><td>Parent/child relationships are the data</td></tr><tr><td>Fast search in growing data</td><td>Binary search tree</td><td>O(log n) search while still insertable</td></tr><tr><td>Ordered sequence, access by index</td><td>List</td><td>Direct indexing; simple and fast</td></tr><tr><td>Lookup by name/key</td><td>Dictionary (hash table)</td><td>Average O(1) lookup by key</td></tr></tbody></table></div>
+<div class="callout note"><strong>Note: </strong>Notice how naturally recursion fits trees: “search the left subtree” is the same problem, smaller. Data structure and algorithm design go hand in hand.</div>
+
+<div class="pager"><a class="prev" href="06-project-1-search-and-sort-toolkit.html" rel="prev"><small>← Previous</small>Project 1: Build a Search and Sort Toolkit</a><a class="next" href="08-project-2-choose-the-right-structure.html" rel="next"><small>Next →</small>Project 2: Solve a Problem with the Right Structure</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

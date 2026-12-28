@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Hardware and Topologies — Networks</title><meta name="description" content="Networks — Hardware, Protocols and Security — Exercises: Hardware and Topologies"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Networks — Hardware, Protocols and Security</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-network-hardware-and-topologies.html"><span>1. Network Hardware and Topologies</span></a></li><li class="k-exercises"><a href="02-exercises-hardware-and-topologies.html" class="active" aria-current="page"><span>Exercises: Hardware and Topologies</span></a></li><li class="k-theory"><a href="03-protocols-and-layers.html"><span>2. Protocols and Layers: OSI and TCP/IP</span></a></li><li class="k-exercises"><a href="04-more-exercises-protocols-and-layers.html"><span>More exercises: Protocols and Layers</span></a></li><li class="k-theory"><a href="05-client-server-peer-to-peer-and-security.html"><span>3. Client–Server, Peer-to-Peer and Network Security</span></a></li><li class="k-project"><a href="06-project-1-design-a-school-network.html"><span class="badge">Project</span><span>Project 1: Design a School Network</span></a></li><li class="k-theory"><a href="07-troubleshooting-and-managing-a-network.html"><span>4. Troubleshooting and Managing a Network</span></a></li><li class="k-project"><a href="08-project-2-network-audit-and-improvement-plan.html"><span class="badge">Project</span><span>Project 2: Network Audit and Improvement Plan</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Hardware and Topologies</h1>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right. Think about real devices in your school as you go.</p>
+
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A classroom of 30 PCs all cable back to one switch in the cabinet. Which topology is this?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Bus</button>
+    <button type="button" class="quiz-opt" data-correct="true">Star</button>
+    <button type="button" class="quiz-opt">Ring</button>
+    <button type="button" class="quiz-opt">Full mesh</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Every device connects to a central switch, which is the definition of a star. A bus shares one cable; a ring loops device to device.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which device connects your school LAN to the internet and forwards packets between different networks?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Switch</button>
+    <button type="button" class="quiz-opt">NAS</button>
+    <button type="button" class="quiz-opt">Access point</button>
+    <button type="button" class="quiz-opt" data-correct="true">Router</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Routers forward packets between networks using IP addresses. A switch only moves frames inside one LAN, and a NAS just stores files.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A teacher wants shared folders and automatic backups for a small office, without running a full server. Best choice?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">A NAS</button>
+    <button type="button" class="quiz-opt">A modem</button>
+    <button type="button" class="quiz-opt">A second switch</button>
+    <button type="button" class="quiz-opt">A longer Ethernet cable</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Network-attached storage is built exactly for shared files and backups on a LAN, cheaply and simply.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> One student's Ethernet cable is unplugged in a star network. What happens?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The whole classroom goes offline</button>
+    <button type="button" class="quiz-opt">The router restarts</button>
+    <button type="button" class="quiz-opt" data-correct="true">Only that student's PC loses connection</button>
+    <button type="button" class="quiz-opt">All traffic switches to Wi-Fi automatically</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> In a star each device has its own link to the switch, so one broken cable isolates one device. That resilience is why stars won.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Why do network designers prefer cables for servers and fixed desktops?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Wi-Fi cannot carry IP packets</button>
+    <button type="button" class="quiz-opt" data-correct="true">Cables are faster, stable and not shared like Wi-Fi airtime</button>
+    <button type="button" class="quiz-opt">Servers have no network cards</button>
+    <button type="button" class="quiz-opt">Cables encrypt the data automatically</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Wi-Fi capacity is shared by everyone nearby and weakened by walls. A cable gives a dedicated, predictable link. (Encryption is a separate job.)</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> The internet link fails, but students can still open files from the school server. What does this show?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The LAN works independently of the WAN connection</button>
+    <button type="button" class="quiz-opt">The server is connected to the internet by magic</button>
+    <button type="button" class="quiz-opt">The switch has become a router</button>
+    <button type="button" class="quiz-opt">Files were stored on each PC</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Local traffic stays inside the LAN through the switches; only traffic to outside networks needs the router and provider link.</div>
+</div>
+<div class="tasks"><strong>Try it yourself</strong><ul class="checklist"><li>Find your computer's IP address and default gateway (<code>ipconfig</code> on Windows, <code>ip a</code> and <code>ip route</code> on Linux). The gateway is your router — note its address.</li><li>Sketch your classroom network: devices, switch, access point, and the path to the internet. Label each device with its job.</li><li>Count the Ethernet ports you would need for 28 PCs, a teacher PC, a printer and an uplink. Which switch size (24 or 48 ports) fits, and why?</li></ul></div>
+<div class="pager"><a class="prev" href="01-network-hardware-and-topologies.html" rel="prev"><small>← Previous</small>1. Network Hardware and Topologies</a><a class="next" href="03-protocols-and-layers.html" rel="next"><small>Next →</small>2. Protocols and Layers: OSI and TCP/IP</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

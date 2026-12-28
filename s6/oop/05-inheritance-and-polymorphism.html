@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Inheritance and Polymorphism — Object-Oriented Programming</title><meta name="description" content="Object-Oriented Programming — Classes, Objects and Design in Python — 3. Inheritance and Polymorphism"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Object-Oriented Programming — Classes, Objects and Design in Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-programming-paradigms-classes-and-objects.html"><span>1. Paradigms, Classes and Objects</span></a></li><li class="k-exercises"><a href="02-exercises-classes-and-objects.html"><span>Exercises: Classes and Objects</span></a></li><li class="k-theory"><a href="03-encapsulation.html"><span>2. Encapsulation: Protecting Your Data</span></a></li><li class="k-exercises"><a href="04-more-exercises-encapsulation.html"><span>More exercises: Encapsulation</span></a></li><li class="k-theory"><a href="05-inheritance-and-polymorphism.html" class="active" aria-current="page"><span>3. Inheritance and Polymorphism</span></a></li><li class="k-project"><a href="06-project-1-model-a-library.html"><span class="badge">Project</span><span>Project 1: Model a Library</span></a></li><li class="k-theory"><a href="07-designing-with-uml.html"><span>4. Designing with UML and Good Class Design</span></a></li><li class="k-project"><a href="08-project-2-a-small-game-or-simulation.html"><span class="badge">Project</span><span>Project 2: A Small Game or Simulation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Inheritance and Polymorphism</h1>
+<p>Real categories nest inside each other: a dog <em>is an</em> animal; a savings account <em>is an</em> account. <strong>Inheritance</strong> lets a new class reuse and extend an existing one instead of copying it.</p>
+<figure class="diagram"><img src="images/inheritance.svg" alt="Animal parent class with Dog and Cat subclasses"><figcaption>Subclasses inherit shared behaviour and add their own.</figcaption></figure>
+<h2>3.1 Building a subclass</h2>
+<div class="codeblock"><pre><code>class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):
+        return f&quot;{self.name} makes a sound&quot;
+
+    def describe(self):
+        return f&quot;I am {self.name}&quot;
+
+class Dog(Animal):                 # Dog inherits from Animal
+    def speak(self):               # override: replace the method
+        return f&quot;{self.name} says woof!&quot;
+
+    def fetch(self):               # new method only dogs have
+        return f&quot;{self.name} fetches the ball&quot;
+
+class Cat(Animal):
+    def speak(self):
+        return f&quot;{self.name} says miaow!&quot;
+
+rex = Dog(&quot;Rex&quot;)
+print(rex.describe())   # I am Rex      (inherited)
+print(rex.speak())      # Rex says woof! (overridden)
+print(rex.fetch())      # Rex fetches the ball (new)</code></pre></div>
+<p>The <strong>parent</strong> (superclass) is <code>Animal</code>; <code>Dog</code> and <code>Cat</code> are <strong>subclasses</strong>. A subclass inherits attributes and methods, may <strong>override</strong> methods with its own version, and may add new ones. When a subclass constructor needs the parent's setup, call <code>super().__init__(...)</code>:</p>
+<div class="codeblock"><pre><code>class SavingsAccount(Account):
+    def __init__(self, owner, balance=0, rate=0.02):
+        super().__init__(owner, balance)   # reuse parent setup
+        self.rate = rate
+
+    def add_interest(self):
+        interest = round(self.balance * self.rate, 2)
+        return self.deposit(interest) if interest &gt; 0 else self.balance
+
+sav = SavingsAccount(&quot;Mia&quot;, 1000)
+print(sav.add_interest())   # 1020.0</code></pre></div>
+<h2>3.2 Polymorphism: same message, different behaviour</h2>
+<p><strong>Polymorphism</strong> means one piece of code can work with many types, because they share an interface. A loop that calls <code>speak()</code> does not care whether each animal is a dog, cat or parrot:</p>
+<div class="codeblock"><pre><code>animals = [Dog(&quot;Rex&quot;), Cat(&quot;Luna&quot;), Animal(&quot;Blob&quot;)]
+for animal in animals:
+    print(animal.speak())
+# Rex says woof!
+# Luna says miaow!
+# Blob makes a sound</code></pre></div>
+<p>This is the real payoff of inheritance: write the loop once, and new subclasses join in without changing it. The same idea powers drawing programs (every shape has <code>draw()</code>) and games (every enemy has <code>update()</code>).</p>
+<h2>3.3 Inheritance or composition?</h2>
+<p>Use inheritance for a genuine <em>is-a</em> relationship (Dog is an Animal). Use <strong>composition</strong> — an object holding other objects — for <em>has-a</em> (a Car has an Engine; a Library has Books). Forcing inheritance where composition fits creates rigid, confusing hierarchies.</p>
+<div class="callout note"><strong>Note: </strong>Keep hierarchies shallow. Two or three levels is usually plenty; deep chains become hard to reason about, because a method might come from any ancestor.</div>
+<h2>3.4 String representation</h2>
+<p>Define <code>__str__</code> so printing an object shows something human, and <code>__repr__</code> for an unambiguous developer view:</p>
+<div class="codeblock"><pre><code>class Dog(Animal):
+    def __str__(self):
+        return f&quot;Dog named {self.name}&quot;
+
+print(Dog(&quot;Rex&quot;))        # Dog named Rex  (not &lt;__main__.Dog object at 0x...&gt;)</code></pre></div>
+
+<div class="pager"><a class="prev" href="04-more-exercises-encapsulation.html" rel="prev"><small>← Previous</small>More exercises: Encapsulation</a><a class="next" href="06-project-1-model-a-library.html" rel="next"><small>Next →</small>Project 1: Model a School Library in Python</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

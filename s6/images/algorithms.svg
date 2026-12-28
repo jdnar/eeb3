@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Algorithms and Data Structures</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#fff7e6"/>
+
+<rect x="34" y="150" width="34" height="56" rx="6" fill="#f59e0b"/>
+<rect x="78" y="116" width="34" height="90" rx="6" fill="#e4572e"/>
+<rect x="122" y="82" width="34" height="124" rx="6" fill="#2563eb"/>
+<rect x="166" y="48" width="34" height="158" rx="6" fill="#12836f"/>
+<path d="M30 206 h180" stroke="#1c2430" stroke-width="7" stroke-linecap="round"/>
+<circle cx="95" cy="70" r="30" fill="none" stroke="#1c2430" stroke-width="8"/>
+<path d="M117 92 L146 121" stroke="#1c2430" stroke-width="10" stroke-linecap="round"/>
+</svg>

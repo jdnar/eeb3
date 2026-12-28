@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More Exercises: Design Decisions — Final Project</title><meta name="description" content="Final Project — Plan, Build, Test and Present a Complete ICT Project — More Exercises: Design Decisions"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S7 subjects</a><p class="course-name">Final Project — Plan, Build, Test and Present a Complete ICT Project</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-requirements-and-planning.html"><span>1. Requirements and Planning</span></a></li><li class="k-exercises"><a href="02-exercises-requirements-and-planning.html"><span>Exercises: Requirements and Planning</span></a></li><li class="k-theory"><a href="03-design-and-architecture.html"><span>2. Design and Architecture</span></a></li><li class="k-exercises"><a href="04-more-exercises-design.html" class="active" aria-current="page"><span>More exercises: Design Decisions</span></a></li><li class="k-theory"><a href="05-development-and-version-control.html"><span>3. Development: Iterations and Version Control</span></a></li><li class="k-project"><a href="06-project-1-mvp-milestone.html"><span class="badge">Project</span><span>Project 1: The MVP Milestone</span></a></li><li class="k-theory"><a href="07-testing-documentation-evaluation.html"><span>4. Testing, Documentation and Evaluation</span></a></li><li class="k-project"><a href="08-project-2-final-delivery-and-presentation.html"><span class="badge">Project</span><span>Project 2: Final Delivery and Presentation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>More Exercises: Design Decisions</h1>
+<p>Six questions on design — choosing structures that make building, testing and explaining easier.</p>
+<div class="callout tip"><strong>How to use these exercises: </strong>Choose an answer, read the explanation even when you are right, and retry any question you missed after re-reading the theory chapter.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> The main value of wireframing before building screens is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">It replaces testing</button>
+<button type="button" class="quiz-opt">Users prefer drawings</button>
+<button type="button" class="quiz-opt">It looks professional</button>
+<button type="button" class="quiz-opt" data-correct="true">Usability problems are found while changes cost seconds</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Paper/mock-up tests reveal navigation and layout flaws early, when fixing them is nearly free.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Data design should happen before coding because…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">Data structure errors are the most expensive to fix late</button>
+<button type="button" class="quiz-opt">Markers require diagrams</button>
+<button type="button" class="quiz-opt">Databases are fashionable</button>
+<button type="button" class="quiz-opt">Code cannot store data</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Changing tables/classes mid-project ripples through all code. Model entities and relationships first.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> An O(n²) algorithm checking every pair of bookings is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Always wrong</button>
+<button type="button" class="quiz-opt" data-correct="true">Fine for hundreds of bookings, hopeless for millions — judge by scale</button>
+<button type="button" class="quiz-opt">Faster than O(n)</button>
+<button type="button" class="quiz-opt">Only for games</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Complexity matters relative to data size. State your expected scale and choose accordingly.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> Justifying your technology stack means…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Copying a tutorial's stack</button>
+<button type="button" class="quiz-opt">Avoiding databases</button>
+<button type="button" class="quiz-opt" data-correct="true">Linking choices to problem, skills, deadline and constraints</button>
+<button type="button" class="quiz-opt">Naming the newest tools</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Markers reward reasoned trade-offs: fit for the problem, your competence, time and licensing/cost.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> Validation rules belong in the design because…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Only databases need them</button>
+<button type="button" class="quiz-opt">Users never make mistakes</button>
+<button type="button" class="quiz-opt">They slow the system</button>
+<button type="button" class="quiz-opt" data-correct="true">Deciding legal values early prevents corrupt data and confusing errors</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Define what is legal (ranges, formats, uniqueness) and the error behaviour before data arrives.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> A layered architecture (interface → logic → data) helps mainly by…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">Separating concerns so parts can change and be tested independently</button>
+<button type="button" class="quiz-opt">Using more files</button>
+<button type="button" class="quiz-opt">Hiding bugs</button>
+<button type="button" class="quiz-opt">Making diagrams taller</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Separation of concerns localises change: swap the database or redesign screens without rewriting everything.</div>
+</div>
+<h2 id="check-yourself">Check yourself</h2>
+<p>Draw your architecture and data model from memory and explain one trade-off you accepted and why.</p>
+<div class="pager"><a class="prev" href="03-design-and-architecture.html" rel="prev"><small>← Previous</small>2. Design and Architecture</a><a class="next" href="05-development-and-version-control.html" rel="next"><small>Next →</small>3. Development and Version Control</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

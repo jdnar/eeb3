@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Pivot Tables — Advanced Spreadsheets</title><meta name="description" content="Advanced Spreadsheets — Pivot Tables, Advanced Functions, Modelling and Problem Solving — Exercises: Pivot Tables"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S7 subjects</a><p class="course-name">Advanced Spreadsheets — Pivot Tables, Advanced Functions, Modelling and Problem Solving</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-pivot-tables.html"><span>1. Pivot Tables: Summarising Big Data</span></a></li><li class="k-exercises"><a href="02-exercises-pivot-tables.html" class="active" aria-current="page"><span>Exercises: Pivot Tables</span></a></li><li class="k-theory"><a href="03-advanced-functions.html"><span>2. Advanced Functions: Lookups and Conditions</span></a></li><li class="k-exercises"><a href="04-more-exercises-functions.html"><span>More exercises: Advanced Functions</span></a></li><li class="k-theory"><a href="05-modelling-and-what-if.html"><span>3. Modelling, Controls and What-If Analysis</span></a></li><li class="k-project"><a href="06-project-1-sales-analysis.html"><span class="badge">Project</span><span>Project 1: Analyse a Real Dataset</span></a></li><li class="k-theory"><a href="07-macros-idea-and-safety.html"><span>4. Macros: The Idea, and Staying Safe</span></a></li><li class="k-project"><a href="08-project-2-decision-model.html"><span class="badge">Project</span><span>Project 2: A Decision Model</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Pivot Tables</h1>
+<p>Six questions on pivot tables: the data they need, the layout that answers a question, and how to prove the result is right.</p>
+<div class="callout tip"><strong>How to use these exercises: </strong>Choose an answer, read the explanation even when you are right, and retry any question you missed after re-reading the theory chapter.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> Which dataset is ready for a pivot table?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Products written across the top, months down the side, values typed in</button>
+<button type="button" class="quiz-opt">A screenshot of a table</button>
+<button type="button" class="quiz-opt" data-correct="true">One header row, one record per row, no blanks or merged cells</button>
+<button type="button" class="quiz-opt">Merged title cells and totals inside the data</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Pivots need tidy data: headers once, records as rows, fields as columns. Totals and merged cells corrupt the grouping.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> To see total revenue per product per month, you drag…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Revenue to Rows and Product to Values</button>
+<button type="button" class="quiz-opt">Product to Values, Revenue to Rows</button>
+<button type="button" class="quiz-opt">Everything into Filters</button>
+<button type="button" class="quiz-opt" data-correct="true">Product to Rows, Date (grouped by month) to Columns, Revenue to Values as Sum</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Rows and Columns define the groups; Values defines what is aggregated and how (Sum, Average, Count…).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> You added 200 new sales rows, but the pivot totals did not change. Most likely…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">The pivot needs Refresh, and its source must include the new rows</button>
+<button type="button" class="quiz-opt">Pivot tables update only on Fridays</button>
+<button type="button" class="quiz-opt">The new rows are too many</button>
+<button type="button" class="quiz-opt">You must rebuild the workbook</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Pivots cache their data. Refresh after changes, and use an official Table as source so the range grows automatically.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> “S7A”, “s7a” and “S7A ” (trailing space) in one column will appear in a pivot as…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">An error that stops the pivot</button>
+<button type="button" class="quiz-opt" data-correct="true">Separate categories, splitting your totals</button>
+<button type="button" class="quiz-opt">Averaged together</button>
+<button type="button" class="quiz-opt">One category</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Pivots group by exact value. Inconsistent spellings and stray spaces silently fragment categories — clean data first.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> The fastest check that a pivot's grand total is correct is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Sort the pivot</button>
+<button type="button" class="quiz-opt">Ask a friend</button>
+<button type="button" class="quiz-opt" data-correct="true">Compare it with =SUM of the source column</button>
+<button type="button" class="quiz-opt">Make the font bigger</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Grand total must equal the source sum, and record count must match. Two independent routes to the same number build trust.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> A slicer is used to…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Delete rows</button>
+<button type="button" class="quiz-opt">Slice charts into images</button>
+<button type="button" class="quiz-opt">Split the workbook</button>
+<button type="button" class="quiz-opt" data-correct="true">Filter a pivot table/chart with clickable buttons</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Slicers are visual filters for pivots and pivot charts — perfect for dashboards others will explore.</div>
+</div>
+<h2 id="check-yourself">Check yourself</h2>
+<p>Given a sales table, describe aloud the pivot layout (Rows, Columns, Values, Filters) for three different questions without touching the mouse.</p>
+<div class="pager"><a class="prev" href="01-pivot-tables.html" rel="prev"><small>← Previous</small>1. Pivot Tables</a><a class="next" href="03-advanced-functions.html" rel="next"><small>Next →</small>2. Advanced Functions</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

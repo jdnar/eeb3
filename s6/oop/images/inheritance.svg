@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Animal as parent class of Dog and Cat">
+<title>Animal as parent class of Dog and Cat</title>
+<rect x="0" y="0" width="720" height="420" fill="#fbfcfe"/>
+<text x="360" y="46" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#c2410c" text-anchor="middle"><tspan x="360" dy="0">Inheritance: reuse with specialisation</tspan></text>
+<rect x="250" y="84" width="220" height="84" rx="16" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+<text x="360" y="119" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#4f46e5" text-anchor="middle"><tspan x="360" dy="0">Animal</tspan><tspan x="360" dy="28">name, speak()</tspan></text>
+<rect x="70" y="238" width="220" height="84" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text x="180" y="273" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#2563eb" text-anchor="middle"><tspan x="180" dy="0">Dog</tspan><tspan x="180" dy="28">fetch()</tspan></text>
+<rect x="430" y="238" width="220" height="84" rx="16" fill="#ffffff" stroke="#e4572e" stroke-width="4"/>
+<text x="540" y="273" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#e4572e" text-anchor="middle"><tspan x="540" dy="0">Cat</tspan><tspan x="540" dy="28">hunt()</tspan></text>
+<text x="360" y="392" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#5b6676" text-anchor="middle"><tspan x="360" dy="0">Subclasses inherit shared behaviour and add their own.</tspan></text>
+</svg>

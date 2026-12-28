@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. Forms and Validation — Advanced Web Design</title><meta name="description" content="Advanced Web Design — Interactive Pages, Forms and Publishing — 2. Forms and Validation"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Web Design — Interactive Pages, Forms and Publishing</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-interactive-pages-with-javascript.html"><span>1. Interactive Pages with JavaScript</span></a></li><li class="k-exercises"><a href="02-exercises-interactive-javascript.html"><span>Exercises: Interactive JavaScript</span></a></li><li class="k-theory"><a href="03-forms-and-validation.html" class="active" aria-current="page"><span>2. Forms and Validation</span></a></li><li class="k-exercises"><a href="04-more-exercises-forms-and-validation.html"><span>More exercises: Forms and Validation</span></a></li><li class="k-theory"><a href="05-cms-and-publishing.html"><span>3. CMSs and Publishing a Site</span></a></li><li class="k-project"><a href="06-project-1-interactive-web-app.html"><span class="badge">Project</span><span>Project 1: An Interactive Web App</span></a></li><li class="k-theory"><a href="07-web-apps-with-data.html"><span>4. Web Apps with Data: The Big Picture</span></a></li><li class="k-project"><a href="08-project-2-publish-a-site.html"><span class="badge">Project</span><span>Project 2: Publish a Site Properly</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. Forms and Validation</h1>
+<p>Forms are how the web collects data: sign-ups, orders, surveys, logins. A good form is easy to complete, hard to get wrong, and honest about errors. <strong>Validation</strong> — checking input — is where all three are won or lost.</p>
+<figure class="diagram"><img src="images/forms.svg" alt="User typing, browser checking format, error message, then sending to server"><figcaption>Browser checks help the user; the server must check again.</figcaption></figure>
+<h2>2.1 Anatomy of an accessible form</h2>
+<div class="codeblock"><pre><code>&lt;form id=&quot;signup&quot; novalidate&gt;
+  &lt;label for=&quot;name&quot;&gt;Full name&lt;/label&gt;
+  &lt;input id=&quot;name&quot; name=&quot;name&quot; type=&quot;text&quot; autocomplete=&quot;name&quot; required&gt;
+
+  &lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;
+  &lt;input id=&quot;email&quot; name=&quot;email&quot; type=&quot;email&quot; autocomplete=&quot;email&quot; required&gt;
+  &lt;p class=&quot;error&quot; id=&quot;email-error&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+
+  &lt;label for=&quot;age&quot;&gt;Age&lt;/label&gt;
+  &lt;input id=&quot;age&quot; name=&quot;age&quot; type=&quot;number&quot; min=&quot;5&quot; max=&quot;120&quot;&gt;
+
+  &lt;button type=&quot;submit&quot;&gt;Sign up&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+<ul>
+<li>Every input has a <strong><code>&lt;label&gt;</code></strong> linked with <code>for</code>/<code>id</code> — clicking the label focuses the field, and screen readers announce it.</li>
+<li>The right <strong><code>type</code></strong> (<code>email</code>, <code>number</code>, <code>date</code>…) gives free checking and the correct phone keyboard.</li>
+<li><strong><code>autocomplete</code></strong> lets browsers fill name/email safely and quickly.</li>
+<li>Errors appear next to the field, in text (not colour alone), and are announced with <code>aria-live</code>.</li>
+</ul>
+<h2>2.2 Built-in validation first</h2>
+<p>Attributes like <code>required</code>, <code>min</code>, <code>max</code>, <code>minlength</code> and <code>pattern</code> give instant, localised checking with zero JavaScript. Use them — then add JavaScript only for friendlier messages or rules HTML cannot express.</p>
+<h2>2.3 JavaScript validation with kind messages</h2>
+<div class="codeblock"><pre><code>const form = document.querySelector(&quot;#signup&quot;);
+const email = document.querySelector(&quot;#email&quot;);
+const emailError = document.querySelector(&quot;#email-error&quot;);
+
+form.addEventListener(&quot;submit&quot;, (event) =&gt; {
+  emailError.textContent = &quot;&quot;;
+  if (!email.value.includes(&quot;@&quot;)) {
+    event.preventDefault();              // stop the submission
+    emailError.textContent = &quot;Please enter an email address with an @ sign.&quot;;
+    email.focus();                       // take the user to the problem
+  }
+});</code></pre></div>
+<p>Good error messages say <em>what</em> is wrong and <em>how to fix it</em>: “Enter a date in the future” beats “Invalid input”. Validate on submit, and re-check as the user fixes the field — never shout while they are still typing their first characters.</p>
+<h2>2.4 The server must check again</h2>
+<div class="callout important"><strong>Important: </strong>Browser validation is a courtesy, not security. Anyone can bypass it and send raw requests. The server must validate everything again before storing or acting on data — lengths, types, ranges, and permissions.</div>
+<h2>2.5 Privacy in forms</h2>
+<p>Ask only for data you genuinely need, say why you need it, and never collect passwords, addresses or other personal data in a school project form. If a form would not be safe on a public page, it does not belong in your project at all.</p>
+
+<div class="pager"><a class="prev" href="02-exercises-interactive-javascript.html" rel="prev"><small>← Previous</small>Exercises: Interactive JavaScript</a><a class="next" href="04-more-exercises-forms-and-validation.html" rel="next"><small>Next →</small>More exercises: Forms and Validation</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

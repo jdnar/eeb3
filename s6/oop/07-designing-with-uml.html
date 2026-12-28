@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Designing with UML and Good Class Design — Object-Oriented Programming</title><meta name="description" content="Object-Oriented Programming — Classes, Objects and Design in Python — 4. Designing with UML and Good Class Design"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Object-Oriented Programming — Classes, Objects and Design in Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-programming-paradigms-classes-and-objects.html"><span>1. Paradigms, Classes and Objects</span></a></li><li class="k-exercises"><a href="02-exercises-classes-and-objects.html"><span>Exercises: Classes and Objects</span></a></li><li class="k-theory"><a href="03-encapsulation.html"><span>2. Encapsulation: Protecting Your Data</span></a></li><li class="k-exercises"><a href="04-more-exercises-encapsulation.html"><span>More exercises: Encapsulation</span></a></li><li class="k-theory"><a href="05-inheritance-and-polymorphism.html"><span>3. Inheritance and Polymorphism</span></a></li><li class="k-project"><a href="06-project-1-model-a-library.html"><span class="badge">Project</span><span>Project 1: Model a Library</span></a></li><li class="k-theory"><a href="07-designing-with-uml.html" class="active" aria-current="page"><span>4. Designing with UML and Good Class Design</span></a></li><li class="k-project"><a href="08-project-2-a-small-game-or-simulation.html"><span class="badge">Project</span><span>Project 2: A Small Game or Simulation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Designing with UML and Good Class Design</h1>
+<p>Before writing a larger program, professionals sketch the classes and their relationships. <strong>UML</strong> (Unified Modeling Language) class diagrams are the standard sketch — you only need the simple core.</p>
+<figure class="diagram"><img src="images/uml.svg" alt="Simple UML class diagram for a library system"><figcaption>Boxes are classes; lines show how they are connected.</figcaption></figure>
+<h2>4.1 Reading a class box</h2>
+<p>Each box has three sections: class name, attributes (with types if helpful), and methods. A <code>+</code> means public, a <code>-</code> means private. For example, <code>- _balance: float</code> and <code>+ deposit(amount)</code> describe the Account class from Chapter 2 in two lines.</p>
+<h2>4.2 Relationships</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Relationship</strong></th><th scope="col"><strong>Meaning</strong></th><th scope="col"><strong>Example</strong></th><th scope="col"><strong>In code</strong></th></tr></thead><tbody><tr><td>Inheritance (is-a)</td><td>Subclass specialises parent; arrow points to parent</td><td>Dog → Animal</td><td><code>class Dog(Animal)</code></td></tr><tr><td>Composition (has-a)</td><td>Object owns other objects</td><td>Library ◆— Book</td><td>List of Book objects inside Library</td></tr><tr><td>Association (uses)</td><td>Objects know about each other</td><td>Member — Book (borrows)</td><td>A reference stored in an attribute</td></tr><tr><td>Multiplicity</td><td>How many: 1, 0..1, 1..*, *</td><td>One member borrows many books</td><td>Single attribute vs list</td></tr></tbody></table></div>
+<h2>4.3 Good design habits</h2>
+<ul>
+<li><strong>One responsibility:</strong> a class should have one reason to change. <code>Book</code> knows about books; it should not also print reports and send emails.</li>
+<li><strong>Meaningful names:</strong> <code>due_date</code> beats <code>d2</code>; <code>is_available()</code> beats <code>check()</code>.</li>
+<li><strong>Small public interface:</strong> few, clear methods; hide the rest. Users of your class should not need to know its internals.</li>
+<li><strong>Consistency:</strong> if <code>borrow()</code> raises on failure, <code>return_book()</code> should behave the same way.</li>
+<li><strong>Test as you go:</strong> after each class, a five-line script exercising it. Bugs are cheapest when the code is fresh.</li>
+</ul>
+<h2>4.4 From diagram to code</h2>
+<div class="codeblock"><pre><code>class Loan:
+    &quot;&quot;&quot;One borrowing of one book by one member.&quot;&quot;&quot;
+
+    def __init__(self, book, member, due_date):
+        self.book = book
+        self.member = member
+        self.due_date = due_date
+
+    def is_late(self, today):
+        return today &gt; self.due_date</code></pre></div>
+<p>Notice the docstring: one sentence saying what the class is for. Future you — and your teammates — will be grateful.</p>
+<div class="callout important"><strong>Important: </strong>A diagram is a thinking tool, not decoration. If drawing it reveals that two classes need each other's private data, the design is wrong — fix the drawing, which is cheap, instead of the code, which is not.</div>
+
+<div class="pager"><a class="prev" href="06-project-1-model-a-library.html" rel="prev"><small>← Previous</small>Project 1: Model a School Library in Python</a><a class="next" href="08-project-2-a-small-game-or-simulation.html" rel="next"><small>Next →</small>Project 2: Build a Small Game or Simulation with Classes</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

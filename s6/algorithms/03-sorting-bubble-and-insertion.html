@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. Sorting: Bubble Sort and Insertion Sort — Algorithms &amp; Data Structures</title><meta name="description" content="Algorithms &amp; Data Structures — Searching, Sorting and Recursion — 2. Sorting: Bubble Sort and Insertion Sort"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Algorithms &amp; Data Structures — Searching, Sorting and Recursion</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-searching-linear-and-binary.html"><span>1. Searching: Linear and Binary</span></a></li><li class="k-exercises"><a href="02-exercises-searching.html"><span>Exercises: Searching</span></a></li><li class="k-theory"><a href="03-sorting-bubble-and-insertion.html" class="active" aria-current="page"><span>2. Sorting: Bubble Sort and Insertion Sort</span></a></li><li class="k-exercises"><a href="04-more-exercises-sorting-and-complexity.html"><span>More exercises: Sorting and Complexity</span></a></li><li class="k-theory"><a href="05-recursion.html"><span>3. Recursion: Functions That Call Themselves</span></a></li><li class="k-project"><a href="06-project-1-search-and-sort-toolkit.html"><span class="badge">Project</span><span>Project 1: Search and Sort Toolkit</span></a></li><li class="k-theory"><a href="07-trees-stacks-and-queues.html"><span>4. Trees, Stacks and Queues</span></a></li><li class="k-project"><a href="08-project-2-choose-the-right-structure.html"><span class="badge">Project</span><span>Project 2: Choose the Right Structure</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. Sorting: Bubble Sort and Insertion Sort</h1>
+<p>Sorting puts data in order so humans can read it and binary search can use it. Two simple sorts teach the core ideas; both are <strong>O(n²)</strong> — fine for small lists, painful for huge ones, which is itself an important lesson.</p>
+<figure class="diagram"><img src="images/hero.svg" alt="Numbers compared and swapped until sorted"><figcaption>Compare, swap, repeat — until no swaps are needed.</figcaption></figure>
+<h2>2.1 Bubble sort</h2>
+<p><strong>Bubble sort</strong> repeatedly passes through the list, swapping neighbouring items that are out of order. Large values “bubble” to the end, one pass at a time. A pass with no swaps means the list is sorted, so we can stop early.</p>
+<div class="codeblock"><pre><code>def bubble_sort(values):
+    result = values[:]                 # copy: do not destroy the original
+    n = len(result)
+    for end in range(n - 1, 0, -1):    # each pass fixes the last item
+        swapped = False
+        for i in range(end):
+            if result[i] &gt; result[i + 1]:
+                result[i], result[i + 1] = result[i + 1], result[i]
+                swapped = True
+        if not swapped:
+            break                      # already sorted: stop early
+    return result
+
+print(bubble_sort([5, 2, 9, 1, 7]))    # [1, 2, 5, 7, 9]</code></pre></div>
+<p>Trace <code>[5, 2, 9, 1]</code>: pass 1 compares (5,2) swap → <code>[2,5,9,1]</code>, (5,9) keep, (9,1) swap → <code>[2,5,1,9]</code>. The 9 is home. Pass 2: (2,5) keep, (5,1) swap → <code>[2,1,5,9]</code>. Pass 3: (2,1) swap → <code>[1,2,5,9]</code>. Done.</p>
+<h2>2.2 Insertion sort</h2>
+<p><strong>Insertion sort</strong> builds a sorted section at the front, taking each next item and sliding it left into its correct place — exactly how many people sort a hand of cards.</p>
+<div class="codeblock"><pre><code>def insertion_sort(values):
+    result = values[:]
+    for i in range(1, len(result)):
+        key = result[i]
+        j = i - 1
+        while j &gt;= 0 and result[j] &gt; key:
+            result[j + 1] = result[j]   # shift bigger item right
+            j -= 1
+        result[j + 1] = key             # drop key into the gap
+    return result
+
+print(insertion_sort([5, 2, 9, 1, 7])) # [1, 2, 5, 7, 9]</code></pre></div>
+<h2>2.3 Comparing them honestly</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong></strong></th><th scope="col"><strong>Bubble sort</strong></th><th scope="col"><strong>Insertion sort</strong></th></tr></thead><tbody><tr><td>Idea</td><td>Swap neighbours; big values bubble to the end</td><td>Grow a sorted front section, inserting each item</td></tr><tr><td>Worst case</td><td>O(n²) comparisons</td><td>O(n²) comparisons</td></tr><tr><td>Already sorted</td><td>O(n) with the early-exit check</td><td>O(n) — each item stays put</td></tr><tr><td>Nearly sorted</td><td>Still many passes</td><td>Very fast: few shifts needed</td></tr><tr><td>In practice</td><td>Teaching tool; rarely used for real data</td><td>Used inside real library sorts for small chunks</td></tr></tbody></table></div>
+<div class="callout note"><strong>Note: </strong>Python's built-in <code>sorted()</code> uses Timsort, an O(n log n) algorithm far faster than both of these. Learn bubble and insertion to understand sorting; use <code>sorted()</code> in real programs.</div>
+<h2>2.4 Why O(n²) hurts</h2>
+<p>Double the list and O(n²) work roughly <em>quadruples</em>. Sorting 1,000 items might take a million operations; 100,000 items would take ten billion. That is why algorithm choice matters more than a faster computer: a better algorithm beats better hardware, every time, at scale.</p>
+
+<div class="pager"><a class="prev" href="02-exercises-searching.html" rel="prev"><small>← Previous</small>Exercises: Searching</a><a class="next" href="04-more-exercises-sorting-and-complexity.html" rel="next"><small>Next →</small>More exercises: Sorting and Complexity</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

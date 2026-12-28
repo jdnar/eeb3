@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>1. Interactive Pages with JavaScript — Advanced Web Design</title><meta name="description" content="Advanced Web Design — Interactive Pages, Forms and Publishing — 1. Interactive Pages with JavaScript"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Advanced Web Design — Interactive Pages, Forms and Publishing</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-interactive-pages-with-javascript.html" class="active" aria-current="page"><span>1. Interactive Pages with JavaScript</span></a></li><li class="k-exercises"><a href="02-exercises-interactive-javascript.html"><span>Exercises: Interactive JavaScript</span></a></li><li class="k-theory"><a href="03-forms-and-validation.html"><span>2. Forms and Validation</span></a></li><li class="k-exercises"><a href="04-more-exercises-forms-and-validation.html"><span>More exercises: Forms and Validation</span></a></li><li class="k-theory"><a href="05-cms-and-publishing.html"><span>3. CMSs and Publishing a Site</span></a></li><li class="k-project"><a href="06-project-1-interactive-web-app.html"><span class="badge">Project</span><span>Project 1: An Interactive Web App</span></a></li><li class="k-theory"><a href="07-web-apps-with-data.html"><span>4. Web Apps with Data: The Big Picture</span></a></li><li class="k-project"><a href="08-project-2-publish-a-site.html"><span class="badge">Project</span><span>Project 2: Publish a Site Properly</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>1. Interactive Pages with JavaScript</h1>
+<p>A static page just sits there. <strong>JavaScript</strong> makes it respond: buttons that calculate, menus that open, galleries that filter. The secret is the <strong>DOM</strong> (Document Object Model) — the browser's live tree representation of your HTML, which JavaScript can read and change.</p>
+<figure class="diagram"><img src="images/dom.svg" alt="DOM tree with document, heading, button and paragraph"><figcaption>JavaScript finds elements and changes text, style or structure.</figcaption></figure>
+<h2>1.1 Finding and changing elements</h2>
+<div class="codeblock"><pre><code>&lt;h1 id=&quot;title&quot;&gt;Hello&lt;/h1&gt;
+&lt;button id=&quot;go&quot; type=&quot;button&quot;&gt;Change the title&lt;/button&gt;
+&lt;p id=&quot;result&quot;&gt;&lt;/p&gt;
+
+&lt;script&gt;
+const title = document.querySelector(&quot;#title&quot;);
+const button = document.querySelector(&quot;#go&quot;);
+const result = document.querySelector(&quot;#result&quot;);
+
+button.addEventListener(&quot;click&quot;, () =&gt; {
+  title.textContent = &quot;You clicked!&quot;;
+  result.textContent = &quot;The DOM changed without reloading the page.&quot;;
+});
+&lt;/script&gt;</code></pre></div>
+<ul>
+<li><code>document.querySelector("#id")</code> finds the first matching element; <code>querySelectorAll(".class")</code> finds them all.</li>
+<li><code>textContent</code> sets safe plain text. Prefer it over <code>innerHTML</code> for user-provided text, so typed markup cannot inject itself into the page.</li>
+<li><code>addEventListener("click", ...)</code> registers a function to run when the event happens — click, input, submit, keydown and many more.</li>
+</ul>
+<h2>1.2 State: remembering what happened</h2>
+<p>Interactive pages keep <strong>state</strong> in variables and re-render from it. A counter, a quiz score, a shopping basket — all follow the same pattern: update state, then update the page to match.</p>
+<div class="codeblock"><pre><code>let score = 0;
+const scoreEl = document.querySelector(&quot;#score&quot;);
+
+function addPoint() {
+  score += 1;
+  scoreEl.textContent = &quot;Score: &quot; + score;
+}</code></pre></div>
+<h2>1.3 Showing, hiding and styling</h2>
+<p>Toggle classes rather than rewriting styles in JavaScript: CSS owns appearance, JavaScript owns behaviour.</p>
+<div class="codeblock"><pre><code>.panel { display: none; }
+.panel.open { display: block; }</code></pre></div><div class="codeblock"><pre><code>document.querySelector(&quot;#toggle&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+  document.querySelector(&quot;#panel&quot;).classList.toggle(&quot;open&quot;);
+});</code></pre></div>
+<h2>1.4 Building elements from data</h2>
+<p>Real apps render lists from data. Create elements, set their text, and append them — the same code works for 3 items or 300.</p>
+<div class="codeblock"><pre><code>const books = [&quot;Dune&quot;, &quot;The Hobbit&quot;, &quot;Matilda&quot;];
+const list = document.querySelector(&quot;#books&quot;);
+
+for (const title of books) {
+  const item = document.createElement(&quot;li&quot;);
+  item.textContent = title;
+  list.appendChild(item);
+}</code></pre></div>
+<div class="callout note"><strong>Note: </strong>Put scripts at the end of <code>&lt;body&gt;</code> or use <code>defer</code>, so the elements exist before JavaScript looks for them. “Cannot read properties of null” usually means the script ran too early or the selector has a typo.</div>
+
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-interactive-javascript.html" rel="next"><small>Next →</small>Exercises: Interactive JavaScript</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

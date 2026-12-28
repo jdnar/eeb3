@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: Modelling and Topology — Computer Graphics 3D</title><meta name="description" content="Computer Graphics 3D — Modelling, Materials, Lighting, Rendering and Animation — Exercises: Modelling and Topology"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S7 subjects</a><p class="course-name">Computer Graphics 3D — Modelling, Materials, Lighting, Rendering and Animation</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-modelling-and-topology.html"><span>1. Modelling and Clean Topology</span></a></li><li class="k-exercises"><a href="02-exercises-modelling.html" class="active" aria-current="page"><span>Exercises: Modelling and Topology</span></a></li><li class="k-theory"><a href="03-uv-materials-and-textures.html"><span>2. UV Unwrapping and PBR Materials</span></a></li><li class="k-exercises"><a href="04-more-exercises-materials.html"><span>More exercises: UVs and Materials</span></a></li><li class="k-theory"><a href="05-lighting-cameras-and-rendering.html"><span>3. Lighting, Cameras and Rendering</span></a></li><li class="k-project"><a href="06-project-1-portfolio-still.html"><span class="badge">Project</span><span>Project 1: A Portfolio Still Image</span></a></li><li class="k-theory"><a href="07-animation-and-timing.html"><span>4. Animation: Keyframes, Timing and Cameras</span></a></li><li class="k-project"><a href="08-project-2-short-animation.html"><span class="badge">Project</span><span>Project 2: A Short Animation</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: Modelling and Topology</h1>
+<p>Six questions on meshes and topology — the invisible decisions that make models shade, subdivide and animate well.</p>
+<div class="callout tip"><strong>How to use these exercises: </strong>Choose an answer, read the explanation even when you are right, and retry any question you missed after re-reading the theory chapter.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> Why do modellers prefer quads on curved, deforming surfaces?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Triangles are illegal in Blender</button>
+<button type="button" class="quiz-opt" data-correct="true">They subdivide and deform predictably; n-gons cause shading artefacts</button>
+<button type="button" class="quiz-opt">Quads use no memory</button>
+<button type="button" class="quiz-opt">Quads render in colour</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Quad topology subdivides into clean grids and bends smoothly. N-gons on curves create pinching and unpredictable shading.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Your subdivided cube looks like a balloon; you wanted crisp edges. You need…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">To delete the modifier and give up</button>
+<button type="button" class="quiz-opt">More lights</button>
+<button type="button" class="quiz-opt" data-correct="true">Supporting edge loops (or bevels/creases) near the edges</button>
+<button type="button" class="quiz-opt">A bigger camera</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Subdivision smooths everything. Support loops close to an edge keep it tight while faces stay smooth.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> Before adding modifiers and UV unwrapping, you should…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Render the final image</button>
+<button type="button" class="quiz-opt">Delete the default cube</button>
+<button type="button" class="quiz-opt">Add a soundtrack</button>
+<button type="button" class="quiz-opt" data-correct="true">Apply scale (Ctrl+A) so the object is uniformly 1,1,1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Non-uniform object scale distorts bevels, arrays, physics and UVs. Applying scale bakes it into the mesh.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> The Mirror modifier is ideal for…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">Symmetrical objects: model half, mirror the rest</button>
+<button type="button" class="quiz-opt">Animation timing</button>
+<button type="button" class="quiz-opt">Compositing</button>
+<button type="button" class="quiz-opt">Texturing</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Mirror halves the work on faces, vehicles, furniture — anything symmetric — and guarantees perfect symmetry.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> A Boolean cut leaves messy topology. The professional attitude is…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Add more Booleans</button>
+<button type="button" class="quiz-opt" data-correct="true">Use them, then clean up topology where shading/deformation needs it</button>
+<button type="button" class="quiz-opt">Never use Booleans</button>
+<button type="button" class="quiz-opt">Hide the object</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> Booleans are fast and legitimate, especially for hard-surface work. Clean up n-gons on visible curved areas afterwards.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> Block-out first, details last, because…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Details are unimportant</button>
+<button type="button" class="quiz-opt">Blender forbids details early</button>
+<button type="button" class="quiz-opt" data-correct="true">Proportions and silhouette decide whether the model reads correctly</button>
+<button type="button" class="quiz-opt">It saves electricity</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explanation:</strong> If the big forms are wrong, no amount of detail rescues the model. Silhouette first, always.</div>
+</div>
+<h2 id="check-yourself">Check yourself</h2>
+<p>Look at a model of yours and point out: one n-gon, one place needing a support loop, and one modifier you kept un-applied on purpose. Explain each.</p>
+<div class="pager"><a class="prev" href="01-modelling-and-topology.html" rel="prev"><small>← Previous</small>1. Modelling and Topology</a><a class="next" href="03-uv-materials-and-textures.html" rel="next"><small>Next →</small>2. UV and PBR Materials</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Troubleshooting and Managing a Network — Networks</title><meta name="description" content="Networks — Hardware, Protocols and Security — 4. Troubleshooting and Managing a Network"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S6 subjects</a><p class="course-name">Networks — Hardware, Protocols and Security</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-network-hardware-and-topologies.html"><span>1. Network Hardware and Topologies</span></a></li><li class="k-exercises"><a href="02-exercises-hardware-and-topologies.html"><span>Exercises: Hardware and Topologies</span></a></li><li class="k-theory"><a href="03-protocols-and-layers.html"><span>2. Protocols and Layers: OSI and TCP/IP</span></a></li><li class="k-exercises"><a href="04-more-exercises-protocols-and-layers.html"><span>More exercises: Protocols and Layers</span></a></li><li class="k-theory"><a href="05-client-server-peer-to-peer-and-security.html"><span>3. Client–Server, Peer-to-Peer and Network Security</span></a></li><li class="k-project"><a href="06-project-1-design-a-school-network.html"><span class="badge">Project</span><span>Project 1: Design a School Network</span></a></li><li class="k-theory"><a href="07-troubleshooting-and-managing-a-network.html" class="active" aria-current="page"><span>4. Troubleshooting and Managing a Network</span></a></li><li class="k-project"><a href="08-project-2-network-audit-and-improvement-plan.html"><span class="badge">Project</span><span>Project 2: Network Audit and Improvement Plan</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Troubleshooting and Managing a Network</h1>
+<p>Networks fail in boring, predictable ways: unplugged cables, expired certificates, full disks, wrong settings. Professionals do not guess — they work through the layers in order.</p>
+<h2>4.1 A layer-by-layer method</h2>
+<ol>
+<li><strong>Link:</strong> Is the cable plugged in and the light on? Is Wi-Fi connected to the right network with a decent signal?</li>
+<li><strong>Network:</strong> Does the device have a sensible IP address, gateway and DNS server? Can it <code>ping</code> the gateway?</li>
+<li><strong>Beyond:</strong> Can it ping a public IP address? If yes but websites fail by name, DNS is the suspect.</li>
+<li><strong>Service:</strong> Does the specific service respond (web page, file share, printer)? Try another device to see whether the fault is local or shared.</li>
+</ol>
+<div class="codeblock"><pre><code>ping 192.168.1.1        # the router: tests your LAN
+ping 8.8.8.8            # a public IP: tests the internet path
+nslookup example.org    # tests DNS name translation
+ipconfig /all           # Windows: address, gateway, DNS
+ip a                    # Linux/macOS: addresses and interfaces</code></pre></div>
+<h2>4.2 Common faults and their signatures</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Symptom</strong></th><th scope="col"><strong>Likely cause</strong></th><th scope="col"><strong>First check</strong></th></tr></thead><tbody><tr><td>No connection at all, no link light</td><td>Cable unplugged or damaged; switch port dead</td><td>Reseat the cable; try another port</td></tr><tr><td>Connected to Wi-Fi but “no internet”</td><td>Router or provider link down; wrong gateway</td><td>Ping the gateway; check another device</td></tr><tr><td>IP address starts 169.254.x.x</td><td>DHCP failed — device invented an address</td><td>Check DHCP server / router; renew the lease</td></tr><tr><td>Websites fail by name but ping by IP works</td><td>DNS problem</td><td><code>nslookup</code>; check DNS settings</td></tr><tr><td>One website down, everything else fine</td><td>That service, not your network</td><td>Try another device/network; wait and retry</td></tr><tr><td>Slow only in one classroom at break</td><td>Wi-Fi contention or a saturated link</td><td>Count users per access point; check switch uplink</td></tr></tbody></table></div>
+<h2>4.3 Managing the network day to day</h2>
+<ul>
+<li><strong>Accounts and permissions:</strong> least privilege — people get access to what they need, no more. Remove leavers promptly.</li>
+<li><strong>Updates:</strong> patch servers, switches, access points and the firewall; unpatched network kit is a favourite target.</li>
+<li><strong>Backups:</strong> automatic, tested by actually restoring, with one copy offline or off-site (the 3-2-1 idea).</li>
+<li><strong>Monitoring and logs:</strong> watch for failing disks, full links and repeated login failures before users report them.</li>
+<li><strong>Documentation:</strong> an up-to-date diagram and IP plan turns a crisis into a procedure.</li>
+</ul>
+<div class="callout note"><strong>Note: </strong>Never “fix” a school network by changing settings you do not own. Diagnose, write down the evidence, and report it — that is genuinely useful, and it is what professionals do outside their own systems.</div>
+
+<div class="pager"><a class="prev" href="06-project-1-design-a-school-network.html" rel="prev"><small>← Previous</small>Project 1: Design a Network for a Small School</a><a class="next" href="08-project-2-network-audit-and-improvement-plan.html" rel="next"><small>Next →</small>Project 2: Audit a Network and Propose Improvements</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

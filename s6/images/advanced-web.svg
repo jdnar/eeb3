@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Advanced Web Design</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#fdf2f8"/>
+
+<rect x="30" y="42" width="180" height="156" rx="14" fill="#ffffff" stroke="#db2777" stroke-width="7"/>
+<path d="M30 78 h180" stroke="#db2777" stroke-width="6"/>
+<circle cx="52" cy="60" r="7" fill="#e4572e"/><circle cx="76" cy="60" r="7" fill="#f59e0b"/><circle cx="100" cy="60" r="7" fill="#12836f"/>
+<text x="120" y="140" font-family="system-ui, Arial, sans-serif" font-size="52" font-weight="800" fill="#db2777" text-anchor="middle">&lt;/&gt;</text>
+<rect x="66" y="158" width="108" height="26" rx="13" fill="#db2777"/>
+<text x="120" y="177" font-family="system-ui, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">CLICK</text>
+</svg>

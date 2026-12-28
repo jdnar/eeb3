@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="JavaScript changing the DOM tree of a page">
+<title>JavaScript changing the DOM tree of a page</title>
+<rect x="0" y="0" width="720" height="420" fill="#fbfcfe"/>
+<text x="360" y="46" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#c2410c" text-anchor="middle"><tspan x="360" dy="0">The DOM: your page as a tree</tspan></text>
+<rect x="250" y="80" width="220" height="70" rx="16" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+<text x="360" y="123" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#4f46e5" text-anchor="middle"><tspan x="360" dy="0">document</tspan></text>
+<rect x="60" y="220" width="180" height="80" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text x="150" y="253" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#2563eb" text-anchor="middle"><tspan x="150" dy="0">h1</tspan><tspan x="150" dy="28">title</tspan></text>
+<rect x="270" y="220" width="180" height="80" rx="16" fill="#ffffff" stroke="#e4572e" stroke-width="4"/>
+<text x="360" y="253" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#e4572e" text-anchor="middle"><tspan x="360" dy="0">button</tspan><tspan x="360" dy="28">#go</tspan></text>
+<rect x="480" y="220" width="180" height="80" rx="16" fill="#ffffff" stroke="#12836f" stroke-width="4"/>
+<text x="570" y="253" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#12836f" text-anchor="middle"><tspan x="570" dy="0">p</tspan><tspan x="570" dy="28">#result</tspan></text>
+<text x="360" y="392" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#5b6676" text-anchor="middle"><tspan x="360" dy="0">JavaScript finds elements and changes text, style or structure.</tspan></text>
+</svg>
