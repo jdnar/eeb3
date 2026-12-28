@@ -11,6 +11,7 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S5 | HTML & CSS S5 | [`s5/html-css/`](s5/html-css/index.html) | 14 |
 | S5 | Excel | [`s5/excel/`](s5/excel/index.html) | 16 |
 | S5 | Blender | [`s5/blender/`](s5/blender/index.html) | 16 |
+| S5 | JavaScript | [`s5/javascript/`](s5/javascript/index.html) | 16 |
 | S1, S2, S3 | *(no courses yet)* | [`s1/`](s1/index.html), [`s2/`](s2/index.html), [`s3/`](s3/index.html) | placeholder |
 
 ## Structure
@@ -31,7 +32,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
     ├── sql/              # SQL (with the practice databases)
     ├── html-css/         # HTML & CSS S5
     ├── excel/            # Excel
-    └── blender/          # Blender
+    ├── blender/          # Blender
+    └── javascript/       # JavaScript
 ```
 
 All links are **relative**, so the site works from any folder, from a GitHub Pages project URL, or just by double-clicking `index.html` on your computer. Model solutions are **not** in this site: they are in the separate private package.

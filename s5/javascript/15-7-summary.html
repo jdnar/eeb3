@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>7. Summary — JavaScript</title><meta name="description" content="JavaScript — Interactive Web Pages — 7. Summary"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">JavaScript — Interactive Web Pages</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-introduction-to-javascript.html"><span>1. Introduction to JavaScript</span></a></li><li class="k-warmup"><a href="02-warm-up-1-introduction.html"><span>Warm-up 1: Introduction</span></a></li><li class="k-theory"><a href="03-2-variables-and-data.html"><span>2. Variables and Data</span></a></li><li class="k-warmup"><a href="04-warm-up-2-variables.html"><span>Warm-up 2: Variables</span></a></li><li class="k-theory"><a href="05-3-conditionals-and-loops.html"><span>3. Conditionals and Loops</span></a></li><li class="k-exercises"><a href="06-exercises-basics-1-6.html"><span>Exercises: Basics (1–6)</span></a></li><li class="k-theory"><a href="07-4-functions.html"><span>4. Functions</span></a></li><li class="k-warmup"><a href="08-warm-up-3-functions.html"><span>Warm-up 3: Functions</span></a></li><li class="k-theory"><a href="09-5-arrays-and-objects.html"><span>5. Arrays and Objects</span></a></li><li class="k-project"><a href="10-project-1-grade-calculator.html"><span class="badge">Project</span><span>Project 1: Grade Calculator</span></a></li><li class="k-theory"><a href="11-6-the-dom-and-events.html"><span>6. The DOM and Events</span></a></li><li class="k-exercises"><a href="12-exercises-dom-events-1-5.html"><span>Exercises: DOM and Events (1–5)</span></a></li><li class="k-project"><a href="13-project-2-to-do-list.html"><span class="badge">Project</span><span>Project 2: To-Do List</span></a></li><li class="k-project"><a href="14-project-3-guessing-game.html"><span class="badge">Project</span><span>Project 3: Guessing Game</span></a></li><li class="k-summary"><a href="15-7-summary.html" class="active" aria-current="page"><span class="badge">Summary</span><span>7. Summary</span></a></li></ol></aside><main class="content"><article><h1>7. Summary</h1>
+<p class="crumb">JavaScript · Quick reference</p>
+<h2 id="basics">Basics</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Idea</strong></th><th scope="col"><strong>Example</strong></th></tr></thead><tbody><tr><td>Declare</td><td><code>const name = "Ana";</code> · <code>let score = 0;</code></td></tr><tr><td>Log</td><td><code>console.log(score);</code></td></tr><tr><td>Template literal</td><td><code>`Hello ${"${name}"}`</code></td></tr><tr><td>Convert to number</td><td><code>Number(input.value)</code></td></tr><tr><td>Random 1–100</td><td><code>Math.floor(Math.random() * 100) + 1</code></td></tr></tbody></table></div>
+<h2 id="decisions-and-loops">Decisions and loops</h2>
+<div class="codeblock"><pre><code>if (grade &gt;= 5 &amp;&amp; grade &lt;= 10) {
+  console.log(&quot;Pass&quot;);
+} else {
+  console.log(&quot;Fail&quot;);
+}
+
+for (let i = 1; i &lt;= 10; i++) { console.log(i); }
+for (const item of items) { console.log(item); }
+while (lives &gt; 0) { lives--; }</code></pre></div>
+<h2 id="functions-arrays-objects">Functions, arrays, objects</h2>
+<div class="codeblock"><pre><code>function area(w, h) { return w * h; }
+const double = (n) =&gt; n * 2;
+
+const grades = [8, 6, 9];
+grades.push(10);
+grades.length;            // 4
+grades.includes(6);       // true
+
+const student = { name: &quot;Ana&quot;, grade: 8 };
+student.name;             // &quot;Ana&quot; </code></pre></div>
+<h2 id="the-dom">The DOM</h2>
+<div class="codeblock"><pre><code>const btn = document.querySelector(&quot;#btn&quot;);
+const title = document.querySelector(&quot;#title&quot;);
+
+btn.addEventListener(&quot;click&quot;, () =&gt; {
+  title.textContent = &quot;Clicked!&quot;;
+  title.classList.toggle(&quot;highlight&quot;);
+});
+
+const age = Number(document.querySelector(&quot;#age&quot;).value);</code></pre></div>
+<h2 id="golden-rules">Golden rules</h2>
+<ul><li>Console open, first error first.</li>
+<li><code>const</code> by default, <code>let</code> when it changes, never <code>var</code>.</li>
+<li>Compare with <code>===</code>.</li>
+<li>Input values are strings — convert with <code>Number()</code>.</li>
+<li>Small steps: change a little, reload, check.</li></ul>
+<div class="pager"><a class="prev" href="14-project-3-guessing-game.html" rel="prev"><small>← Previous</small>Project 3: Guessing Game</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>

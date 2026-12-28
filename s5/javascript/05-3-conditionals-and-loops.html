@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Conditionals and Loops — JavaScript</title><meta name="description" content="JavaScript — Interactive Web Pages — 3. Conditionals and Loops"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">JavaScript — Interactive Web Pages</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-introduction-to-javascript.html"><span>1. Introduction to JavaScript</span></a></li><li class="k-warmup"><a href="02-warm-up-1-introduction.html"><span>Warm-up 1: Introduction</span></a></li><li class="k-theory"><a href="03-2-variables-and-data.html"><span>2. Variables and Data</span></a></li><li class="k-warmup"><a href="04-warm-up-2-variables.html"><span>Warm-up 2: Variables</span></a></li><li class="k-theory"><a href="05-3-conditionals-and-loops.html" class="active" aria-current="page"><span>3. Conditionals and Loops</span></a></li><li class="k-exercises"><a href="06-exercises-basics-1-6.html"><span>Exercises: Basics (1–6)</span></a></li><li class="k-theory"><a href="07-4-functions.html"><span>4. Functions</span></a></li><li class="k-warmup"><a href="08-warm-up-3-functions.html"><span>Warm-up 3: Functions</span></a></li><li class="k-theory"><a href="09-5-arrays-and-objects.html"><span>5. Arrays and Objects</span></a></li><li class="k-project"><a href="10-project-1-grade-calculator.html"><span class="badge">Project</span><span>Project 1: Grade Calculator</span></a></li><li class="k-theory"><a href="11-6-the-dom-and-events.html"><span>6. The DOM and Events</span></a></li><li class="k-exercises"><a href="12-exercises-dom-events-1-5.html"><span>Exercises: DOM and Events (1–5)</span></a></li><li class="k-project"><a href="13-project-2-to-do-list.html"><span class="badge">Project</span><span>Project 2: To-Do List</span></a></li><li class="k-project"><a href="14-project-3-guessing-game.html"><span class="badge">Project</span><span>Project 3: Guessing Game</span></a></li><li class="k-summary"><a href="15-7-summary.html"><span class="badge">Summary</span><span>7. Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Conditionals and Loops</h1>
+<h2 id="3-1-if-else">3.1 Making decisions: if / else</h2>
+<div class="codeblock"><pre><code>const grade = 7;
+if (grade &gt;= 9) {
+  console.log(&quot;Excellent&quot;);
+} else if (grade &gt;= 5) {
+  console.log(&quot;Pass&quot;);
+} else {
+  console.log(&quot;Fail&quot;);
+}</code></pre></div>
+<p>Conditions use comparisons: <code>===</code> (equal), <code>!==</code> (not equal), <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>. Always use <code>===</code>, not <code>==</code>: it also checks the type, so <code>5 === "5"</code> is false.</p>
+<h2 id="3-2-logic">3.2 Combining conditions</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Operator</strong></th><th scope="col"><strong>Meaning</strong></th><th scope="col"><strong>Example</strong></th></tr></thead><tbody><tr><td><code>&amp;&amp;</code></td><td>AND — both must be true</td><td><code>age &gt;= 12 &amp;&amp; age &lt;= 18</code></td></tr><tr><td><code>||</code></td><td>OR — at least one true</td><td><code>day === "Sat" || day === "Sun"</code></td></tr><tr><td><code>!</code></td><td>NOT — flips true/false</td><td><code>!gameOver</code></td></tr></tbody></table></div>
+<h2 id="3-3-for">3.3 Repeating: for loops</h2>
+<div class="codeblock"><pre><code>for (let i = 1; i &lt;= 5; i++) {
+  console.log(`Count: ${i}`);
+}</code></pre></div>
+<p>The three parts are: start (<code>let i = 1</code>), condition to keep going (<code>i &lt;= 5</code>), and step (<code>i++</code>).</p>
+<h2 id="3-4-while">3.4 while loops</h2>
+<div class="codeblock"><pre><code>let lives = 3;
+while (lives &gt; 0) {
+  console.log(`Lives left: ${lives}`);
+  lives--;
+}
+console.log(&quot;Game over&quot;);</code></pre></div>
+<div class="callout warn"><strong>Careful: </strong>If the condition never becomes false, the loop runs forever and the page freezes. Always make sure something changes inside the loop.</div>
+<div class="pager"><a class="prev" href="04-warm-up-2-variables.html" rel="prev"><small>← Previous</small>Warm-up 2: Variables</a><a class="next" href="06-exercises-basics-1-6.html" rel="next"><small>Next →</small>Exercises: Basics (1–6)</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
