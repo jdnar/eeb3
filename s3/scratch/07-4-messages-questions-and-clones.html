@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Messages, Questions and Clones — Scratch</title><meta name="description" content="Scratch — Code with Blocks — 4. Messages, Questions and Clones"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Scratch — Code with Blocks</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-stage-sprites-and-backdrops.html"><span>1. Stage, Sprites and Backdrops</span></a></li><li class="k-warmup"><a href="02-warm-up-1-make-it-dance.html"><span>Warm-up 1: Make It Dance</span></a></li><li class="k-theory"><a href="03-2-movement-and-events.html"><span>2. Movement and Events</span></a></li><li class="k-exercises"><a href="04-exercises-movement-and-events-1-6.html"><span>Exercises: Movement and Events (1–6)</span></a></li><li class="k-theory"><a href="05-3-loops-conditions-and-score.html"><span>3. Loops, Conditions and Score</span></a></li><li class="k-project"><a href="06-project-1-catch-the-star.html"><span class="badge">Project</span><span>Project 1: Catch the Star</span></a></li><li class="k-theory"><a href="07-4-messages-questions-and-clones.html" class="active" aria-current="page"><span>4. Messages, Questions and Clones</span></a></li><li class="k-project"><a href="08-project-2-interactive-story.html"><span class="badge">Project</span><span>Project 2: An Interactive Story</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Messages, Questions and Clones</h1>
+<p>Games need reflexes; stories need teamwork between sprites. <strong>Broadcasts</strong> let sprites send messages, <strong>ask and answer</strong> lets the player join in, and <strong>clones</strong> copy a sprite many times.</p>
+<h2 id="4-1-broadcasts-sprites-talk">4.1 Broadcasts: sprites talk to each other</h2>
+<p>A <strong>broadcast</strong> is a message with a name. One script sends it; every script with a matching <code>when I receive …</code> starts at the same moment.</p>
+<div class="codeblock"><pre><code>Cat script:            Star script:
+when green flag        when I receive StartGame
+  clicked                  show
+  broadcast StartGame      ... start falling ...</code></pre></div>
+<ul><li>Use broadcasts to start scenes: <code>Scene2</code>, <code>GameOver</code>, <code>NewStar</code>.</li>
+<li><code>broadcast … and wait</code> pauses the sender until the receivers finish — perfect for dialogue: question, answer, next line.</li>
+<li>Name messages clearly. <code>message1</code> tells you nothing next week.</li></ul>
+<h2 id="4-2-ask-and-answer">4.2 Ask and answer</h2>
+<p>The Sensing block <code>ask … and wait</code> shows a question box. Whatever the player types lands in the <code>answer</code> block:</p>
+<div class="codeblock"><pre><code>ask What is your name? and wait
+say (join Hello,  (answer)) for 2 secs
+if answer = banana then
+    say That is my favourite word too!</code></pre></div>
+<p>The <code>join</code> block (Operators) glues text together. Asking a name, a favourite colour or a quiz answer makes any project feel personal.</p>
+<h2 id="4-3-clones-many-copies">4.3 Clones: many copies of one sprite</h2>
+<p>A <strong>clone</strong> is a copy of a sprite created while the project runs. One raindrop sprite can become a hundred raindrops:</p>
+<div class="codeblock"><pre><code>when green flag clicked      when I start as a clone
+repeat 50                        go to x: (pick random -240 to 240) y: 180
+    create clone of myself       repeat until y position &lt; -180
+    wait 0.2 secs                    change y by -6
+                                 delete this clone</code></pre></div>
+<div class="callout important"><strong>Important: </strong>Always <code>delete this clone</code> when a clone is finished, and never create clones inside a fast forever loop without a wait — Scratch stops at 300 clones and your project crawls.</div>
+<h2 id="4-4-story-tools">4.4 Story tools</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Tool</strong></th><th scope="col"><strong>Story use</strong></th></tr></thead><tbody><tr><td><code>switch backdrop to …</code></td><td>Change scene: forest → castle → night.</td></tr><tr><td><code>glide … to x: y:</code></td><td>Characters walk on and off stage smoothly.</td></tr><tr><td><code>say … for 2 secs</code> + broadcast and wait</td><td>Dialogue in the right order.</td></tr><tr><td><code>hide</code> / <code>show</code></td><td>Characters enter and leave.</td></tr><tr><td><code>ask … and wait</code></td><td>The reader chooses what happens next.</td></tr><tr><td>Sound blocks</td><td>Music, footsteps, a door creaking.</td></tr></tbody></table></div>
+<div class="pager"><a class="prev" href="06-project-1-catch-the-star.html" rel="prev"><small>← Previous</small>Project 1: Catch the Star</a><a class="next" href="08-project-2-interactive-story.html" rel="next"><small>Next →</small>Project 2: An Interactive Story</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

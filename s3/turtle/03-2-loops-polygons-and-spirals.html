@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. Loops: Polygons and Spirals — Turtle</title><meta name="description" content="Turtle — Draw with Python — 2. Loops: Polygons and Spirals"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Turtle — Draw with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-forward-turn-and-angles.html"><span>1. Forward, Turn and Angles</span></a></li><li class="k-warm-up"><a href="02-warm-up-1-shapes-by-hand.html"><span>Warm-up 1: Shapes by Hand</span></a></li><li class="k-theory"><a href="03-2-loops-polygons-and-spirals.html" class="active" aria-current="page"><span>2. Loops: Polygons and Spirals</span></a></li><li class="k-exercises"><a href="04-exercises-loops-and-angles-1-6.html"><span>Exercises: Loops and Angles (1–6)</span></a></li><li class="k-theory"><a href="05-3-colours-and-the-pen.html"><span>3. Colours and the Pen</span></a></li><li class="k-project"><a href="06-project-1-a-house-scene.html"><span class="badge">Project</span><span>Project 1: A House Scene</span></a></li><li class="k-theory"><a href="07-4-functions-for-patterns.html"><span>4. Functions for Patterns</span></a></li><li class="k-project"><a href="08-project-2-geometric-art-mandala.html"><span class="badge">Project</span><span>Project 2: Geometric Art — Mandala</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. Loops: Polygons and Spirals</h1>
+<p>A <strong>for loop</strong> repeats code a chosen number of times. With loops, one pattern draws every regular polygon — and changing one number per repeat creates spirals.</p>
+<figure class="diagram"><img src="images/loops-polygons.svg" alt="Triangle, square, pentagon and hexagon with their turn angles, and a for loop"><figcaption>Turn angle = 360 ÷ number of sides.</figcaption></figure>
+<h2 id="2-1-the-for-loop">2.1 The for loop</h2>
+<div class="codeblock"><pre><code>import turtle
+
+t = turtle.Turtle()
+
+for i in range(4):
+    t.forward(100)
+    t.right(90)
+
+turtle.done()</code></pre></div>
+<ul><li><code>for i in range(4):</code> means “repeat the indented block 4 times”. The colon is required.</li>
+<li>The two indented lines (4 spaces) are <em>inside</em> the loop. Un-indented lines run after it.</li>
+<li><code>i</code> counts 0, 1, 2, 3 — we will use it in a moment.</li></ul>
+<h2 id="2-2-every-polygon-one-pattern">2.2 Every polygon, one pattern</h2>
+<div class="codeblock"><pre><code>sides = 6
+
+for i in range(sides):
+    t.forward(80)
+    t.right(360 / sides)</code></pre></div>
+<p>Change <code>sides</code> to 3, 5, 8 or 12 and rerun: triangle, pentagon, octagon, dodecagon. The maths is the outside-angle rule — total turning around any closed shape is 360°, shared equally between corners. A <strong>variable</strong> (<code>sides</code>) stores the number so you change it in one place.</p>
+<h2 id="2-3-spirals-growing-steps">2.3 Spirals: growing steps</h2>
+<p>Use the counter <code>i</code> to make each step longer than the last:</p>
+<div class="codeblock"><pre><code>import turtle
+
+t = turtle.Turtle()
+t.speed(0)
+
+for i in range(60):
+    t.forward(i * 3)
+    t.right(90)
+
+turtle.done()</code></pre></div>
+<p>A square spiral! Now experiment: turn 91 instead of 90, or 60, or 144. Small angle changes make wildly different art — this is <strong>generative art</strong>, and you are the artist-programmer.</p>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Turn angle</strong></th><th scope="col"><strong>What appears</strong></th></tr></thead><tbody><tr><td>90</td><td>Square spiral</td></tr><tr><td>60</td><td>Hexagonal spiral</td></tr><tr><td>91</td><td>Slowly rotating square spiral — flower-like</td></tr><tr><td>144</td><td>Star spiral (pentagram family)</td></tr><tr><td>170</td><td>Dense woven pattern</td></tr></tbody></table></div>
+<div class="callout important"><strong>Important: </strong>Indentation is grammar in Python. Lines inside a loop must line up exactly. If Python says <code>IndentationError</code>, check your spaces first.</div>
+<div class="pager"><a class="prev" href="02-warm-up-1-shapes-by-hand.html" rel="prev"><small>← Previous</small>Warm-up 1: Shapes by Hand</a><a class="next" href="04-exercises-loops-and-angles-1-6.html" rel="next"><small>Next →</small>Exercises: Loops and Angles (1–6)</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project 2: An Interactive Story — Scratch</title><meta name="description" content="Scratch — Code with Blocks — Project 2: An Interactive Story"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Scratch — Code with Blocks</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-stage-sprites-and-backdrops.html"><span>1. Stage, Sprites and Backdrops</span></a></li><li class="k-warmup"><a href="02-warm-up-1-make-it-dance.html"><span>Warm-up 1: Make It Dance</span></a></li><li class="k-theory"><a href="03-2-movement-and-events.html"><span>2. Movement and Events</span></a></li><li class="k-exercises"><a href="04-exercises-movement-and-events-1-6.html"><span>Exercises: Movement and Events (1–6)</span></a></li><li class="k-theory"><a href="05-3-loops-conditions-and-score.html"><span>3. Loops, Conditions and Score</span></a></li><li class="k-project"><a href="06-project-1-catch-the-star.html"><span class="badge">Project</span><span>Project 1: Catch the Star</span></a></li><li class="k-theory"><a href="07-4-messages-questions-and-clones.html"><span>4. Messages, Questions and Clones</span></a></li><li class="k-project"><a href="08-project-2-interactive-story.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 2: An Interactive Story</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Project 2: An Interactive Story</h1>
+<p>Tell a short story or animation with at least three scenes, two characters who talk to each other, and one moment where the viewer makes a choice.</p>
+<h2 id="plan">Plan (on paper first!)</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Write a 5-line plan: beginning, problem, choice, ending. Example: <em>A robot loses its key → meets a cat → viewer chooses: follow the cat or search the river → happy ending.</em></li><li>List your scenes (backdrops), characters (sprites) and the choice question.</li><li>Decide who sends which broadcast: <code>Scene1</code>, <code>Scene2</code>, <code>Scene3</code>, <code>TheEnd</code>.</li></ul></div>
+<h2 id="make-it">Make it</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Create or choose 2–3 backdrops and 2 character sprites. Rename everything clearly.</li><li>Green-flag script: set the first backdrop, place characters, <code>broadcast Scene1</code>.</li><li>Each scene: characters glide in, talk with <code>say … for 2 secs</code>, use <code>broadcast … and wait</code> so lines never overlap.</li><li>The choice: <code>ask … and wait</code>, then <code>if answer = … then</code> branch to two different short endings — or one ending that mentions the answer with <code>join</code>.</li><li>Finish with a <code>The End</code> backdrop or a big <code>say</code>, and stop cleanly.</li></ul></div>
+<div class="codeblock"><pre><code>when green flag clicked
+switch backdrop to Forest
+go to x: -180  y: -80
+show
+broadcast Scene1 and wait
+ask Follow the cat or search the river? and wait
+if answer = cat then
+    broadcast EndingCat
+else
+    broadcast EndingRiver</code></pre></div>
+<h2 id="polish">Polish</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Add one sound per scene (music, birds, a splash).</li><li>Animate walking with <code>next costume</code> inside a small repeat loop while gliding.</li><li>Check timing: read every speech bubble out loud. If you cannot finish reading, add a second.</li></ul></div>
+<h2 id="check">Check</h2>
+<div class="tasks"><strong>Checklist</strong><ul class="checklist"><li>The story runs from green flag to The End without you clicking anything except answering.</li><li>Both choices work — test each one.</li><li>Characters never talk over each other or stand in the wrong scene.</li><li>Share it: show a partner and let <em>them</em> make the choice.</li></ul></div>
+<div class="pager"><a class="prev" href="07-4-messages-questions-and-clones.html" rel="prev"><small>← Previous</small>4. Messages, Questions and Clones</a><a class="next" href="09-summary.html" rel="next"><small>Next →</small>Summary</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Reacting to Sensors — LEGO Education SPIKE</title><meta name="description" content="LEGO Education SPIKE — Build and Program Robots — 3. Reacting to Sensors"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">LEGO Education SPIKE — Build and Program Robots</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-hub-motors-and-sensors.html"><span>1. Hub, Motors and Sensors</span></a></li><li class="k-warm-up"><a href="02-warm-up-1-connect-and-drive.html"><span>Warm-up 1: Connect and Drive</span></a></li><li class="k-theory"><a href="03-2-program-with-blocks.html"><span>2. Program With Blocks</span></a></li><li class="k-exercises"><a href="04-exercises-driving-and-turning-1-6.html"><span>Exercises: Driving and Turning (1–6)</span></a></li><li class="k-theory"><a href="05-3-reacting-to-sensors.html" class="active" aria-current="page"><span>3. Reacting to Sensors</span></a></li><li class="k-project"><a href="06-project-1-stop-before-the-obstacle.html"><span class="badge">Project</span><span>Project 1: Stop Before the Obstacle</span></a></li><li class="k-theory"><a href="07-4-lines-colours-and-calibration.html"><span>4. Lines, Colours and Calibration</span></a></li><li class="k-project"><a href="08-project-2-line-follower-or-sorter.html"><span class="badge">Project</span><span>Project 2: Line Follower or Colour Sorter</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Reacting to Sensors</h1>
+<p>Measured driving is blind: the robot follows orders even if a chair is in the way. <strong>Sensors</strong> close the loop — the robot reads the world and decides. The pattern is always the same: <strong>loop + if + sensor</strong>.</p>
+<figure class="diagram"><img src="images/sensors.svg" alt="Three sensors: distance sees a wall, colour sees a black line, force feels a press"><figcaption>Distance, colour and force: three ways to feel the world.</figcaption></figure>
+<h2 id="3-1-distance-stop-before-the-wall">3.1 Distance: stop before the wall</h2>
+<p>Mount the distance sensor at the front, pointing forward. Its reading (in cm) is a number you can test:</p>
+<div class="codeblock"><pre><code>when program starts
+start moving forward
+wait until distance sensor &lt; 15 cm
+stop moving
+play beep 60 for 0.2 seconds</code></pre></div>
+<p><code>wait until</code> pauses the script until the condition is true — simple and powerful. For richer behaviour, use a forever loop with ifs.</p>
+<h2 id="3-2-colour-seeing-the-floor">3.2 Colour: seeing the floor</h2>
+<p>Mount the colour sensor pointing <strong>down</strong>, about 1 cm above the floor. It reports a colour name (black, white, red…) and a <strong>reflected light</strong> value: high over white paper, low over a black line. Numbers are more reliable than colour names — measure both surfaces and pick a threshold halfway between.</p>
+<h2 id="3-3-force-the-bumper">3.3 Force: the bumper</h2>
+<p>A force sensor on the front works as a bumper: when pressed, the robot knows it touched something. It is also a friendly start button — “press to go” beats chasing a moving robot.</p>
+<h2 id="3-4-the-react-pattern">3.4 The react pattern</h2>
+<div class="codeblock"><pre><code>when program starts
+forever
+    if distance sensor &lt; 15 cm then
+        stop moving
+        move backward for 0.5 rotations
+        turn clockwise for 90 degrees
+    else
+        start moving forward</code></pre></div>
+<p>Read it as a sentence: <em>forever, if something is close, back up and turn; otherwise keep driving.</em> That one pattern is a robot vacuum, a Mars rover’s safety reflex, and your Project 1.</p>
+<div class="callout warn"><strong>Careful: </strong>Sensors have blind spots: the distance sensor misses thin chair legs and soft curtains; the colour sensor is confused by strong sunlight. Test in the real place, and mount sensors where they can actually see.</div>
+<div class="pager"><a class="prev" href="04-exercises-driving-and-turning-1-6.html" rel="prev"><small>← Previous</small>Exercises: Driving and Turning (1–6)</a><a class="next" href="06-project-1-stop-before-the-obstacle.html" rel="next"><small>Next →</small>Project 1: Stop Before the Obstacle</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

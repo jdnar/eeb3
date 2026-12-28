@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Functions for Patterns — Turtle</title><meta name="description" content="Turtle — Draw with Python — 4. Functions for Patterns"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Turtle — Draw with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-forward-turn-and-angles.html"><span>1. Forward, Turn and Angles</span></a></li><li class="k-warm-up"><a href="02-warm-up-1-shapes-by-hand.html"><span>Warm-up 1: Shapes by Hand</span></a></li><li class="k-theory"><a href="03-2-loops-polygons-and-spirals.html"><span>2. Loops: Polygons and Spirals</span></a></li><li class="k-exercises"><a href="04-exercises-loops-and-angles-1-6.html"><span>Exercises: Loops and Angles (1–6)</span></a></li><li class="k-theory"><a href="05-3-colours-and-the-pen.html"><span>3. Colours and the Pen</span></a></li><li class="k-project"><a href="06-project-1-a-house-scene.html"><span class="badge">Project</span><span>Project 1: A House Scene</span></a></li><li class="k-theory"><a href="07-4-functions-for-patterns.html" class="active" aria-current="page"><span>4. Functions for Patterns</span></a></li><li class="k-project"><a href="08-project-2-geometric-art-mandala.html"><span class="badge">Project</span><span>Project 2: Geometric Art — Mandala</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Functions for Patterns</h1>
+<p>A <strong>function</strong> names a piece of code so you can reuse it. Draw one petal in a function, call it twelve times with turns between, and a mandala blooms. Functions are how big programs stay readable.</p>
+<figure class="diagram"><img src="images/functions-pattern.svg" alt="A twelve-petal mandala next to the function and loop that draw it"><figcaption>One petal function + a loop + small turns = a mandala.</figcaption></figure>
+<h2 id="4-1-defining-a-function">4.1 Defining a function</h2>
+<div class="codeblock"><pre><code>import turtle
+
+t = turtle.Turtle()
+
+def square():
+    for i in range(4):
+        t.forward(100)
+        t.right(90)
+
+square()
+t.right(45)
+square()
+
+turtle.done()</code></pre></div>
+<ul><li><code>def square():</code> defines the function. The indented lines are its body — they do <em>not</em> run yet.</li>
+<li><code>square()</code> <strong>calls</strong> it: now the body runs.</li>
+<li>Define functions near the top, after creating the turtle; call them below.</li></ul>
+<h2 id="4-2-parameters-one-function-many-sizes">4.2 Parameters: one function, many sizes</h2>
+<p>A <strong>parameter</strong> is an input to the function. Now one square function draws any size, and one polygon function draws everything:</p>
+<div class="codeblock"><pre><code>def polygon(sides, size):
+    for i in range(sides):
+        t.forward(size)
+        t.right(360 / sides)
+
+polygon(3, 80)     # triangle
+polygon(5, 60)     # pentagon
+polygon(8, 40)     # octagon</code></pre></div>
+<p>Parameters make functions flexible; the values you pass in (<code>3, 80</code>) are called arguments.</p>
+<h2 id="4-3-patterns-from-repetition-and-turns">4.3 Patterns from repetition and turns</h2>
+<p>The mandala recipe: a shape function, a loop, and a small turn after each call. Total turning should reach 360° for a closed rosette:</p>
+<div class="codeblock"><pre><code>import turtle
+
+t = turtle.Turtle()
+t.speed(0)
+turtle.bgcolor(&quot;black&quot;)
+
+def petal():
+    t.circle(60, 90)
+    t.left(90)
+    t.circle(60, 90)
+    t.left(90)
+
+colours = [&quot;red&quot;, &quot;orange&quot;, &quot;gold&quot;, &quot;green&quot;, &quot;cyan&quot;, &quot;magenta&quot;]
+for i in range(12):
+    t.pencolor(colours[i % 6])
+    petal()
+    t.right(30)        # 12 x 30 = 360 degrees
+
+t.hideturtle()
+turtle.done()</code></pre></div>
+<p><code>t.circle(60, 90)</code> draws a quarter-circle arc of radius 60. Two arcs make a pointed petal. Try 18 petals turning 20°, or a square instead of a petal — rosettes everywhere.</p>
+<div class="callout note"><strong>Note: </strong>A well-behaved pattern function ends where it started, facing the same direction. Then the loop’s turn is the only rotation, and the pattern stays centred.</div>
+<div class="pager"><a class="prev" href="06-project-1-a-house-scene.html" rel="prev"><small>← Previous</small>Project 1: A House Scene</a><a class="next" href="08-project-2-geometric-art-mandala.html" rel="next"><small>Next →</small>Project 2: Geometric Art — Mandala</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

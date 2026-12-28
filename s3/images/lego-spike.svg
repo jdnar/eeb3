@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="LEGO SPIKE robot"><title>LEGO SPIKE robot</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#fee2e2"/>
+<rect x="58" y="62" width="124" height="84" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="8"/>
+<circle cx="92" cy="98" r="13" fill="#1c2430"/><circle cx="148" cy="98" r="13" fill="#1c2430"/>
+<path d="M92 126 q28 16 56 0" fill="none" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+<path d="M120 62 V34" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/><circle cx="120" cy="28" r="11" fill="#f59e0b"/>
+<circle cx="78" cy="176" r="26" fill="#1c2430"/><circle cx="78" cy="176" r="10" fill="#e5e7eb"/>
+<circle cx="162" cy="176" r="26" fill="#1c2430"/><circle cx="162" cy="176" r="10" fill="#e5e7eb"/></svg>

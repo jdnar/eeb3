@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Loops, Conditions and Score — Scratch</title><meta name="description" content="Scratch — Code with Blocks — 3. Loops, Conditions and Score"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Scratch — Code with Blocks</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-stage-sprites-and-backdrops.html"><span>1. Stage, Sprites and Backdrops</span></a></li><li class="k-warmup"><a href="02-warm-up-1-make-it-dance.html"><span>Warm-up 1: Make It Dance</span></a></li><li class="k-theory"><a href="03-2-movement-and-events.html"><span>2. Movement and Events</span></a></li><li class="k-exercises"><a href="04-exercises-movement-and-events-1-6.html"><span>Exercises: Movement and Events (1–6)</span></a></li><li class="k-theory"><a href="05-3-loops-conditions-and-score.html" class="active" aria-current="page"><span>3. Loops, Conditions and Score</span></a></li><li class="k-project"><a href="06-project-1-catch-the-star.html"><span class="badge">Project</span><span>Project 1: Catch the Star</span></a></li><li class="k-theory"><a href="07-4-messages-questions-and-clones.html"><span>4. Messages, Questions and Clones</span></a></li><li class="k-project"><a href="08-project-2-interactive-story.html"><span class="badge">Project</span><span>Project 2: An Interactive Story</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Loops, Conditions and Score</h1>
+<p>Three ideas turn animations into games: <strong>loops</strong> repeat actions, <strong>conditions</strong> make decisions, and <strong>variables</strong> remember numbers like the score.</p>
+<figure class="diagram"><img src="images/loops-score.svg" alt="Forever loop, if touching star then change score, and a score variable box showing 7"><figcaption>Loop + condition + variable: the recipe behind almost every game.</figcaption></figure>
+<h2 id="3-1-loops-repeat-and-forever">3.1 Loops: repeat and forever</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Block</strong></th><th scope="col"><strong>Use it when…</strong></th></tr></thead><tbody><tr><td><code>repeat 10</code></td><td>You know how many times: 10 steps of a dance, 4 sides of a square.</td></tr><tr><td><code>forever</code></td><td>It should never stop: checking keys, watching for collisions, patrolling enemies.</td></tr><tr><td><code>repeat until …</code></td><td>You stop when something becomes true: repeat until score = 10.</td></tr></tbody></table></div>
+<p>Blocks inside a loop run again and again. A tiny <code>wait</code> inside a loop slows it down so human eyes can follow — without it, a costume animation is a blur.</p>
+<h2 id="3-2-conditions-if-then">3.2 Conditions: if … then</h2>
+<p>An <code>if … then</code> block asks a yes/no question. The blocks inside run only when the answer is <em>yes</em> (true). Questions come from <strong>Sensing</strong> (light blue) and <strong>Operators</strong> (green):</p>
+<ul><li><code>touching Star?</code> — are two sprites overlapping?</li>
+<li><code>key space pressed?</code> — is a key held down?</li>
+<li><code>score &gt; 9</code> — is a number bigger than another?</li>
+<li><code>mouse down?</code>, <code>touching color …?</code>, <code>distance to …</code></li></ul>
+<p><code>if … then … else</code> adds a second path for when the answer is no. Combine questions with <code>and</code>, <code>or</code> and <code>not</code> from Operators.</p>
+<div class="callout warn"><strong>Careful: </strong>An <code>if</code> outside a loop is checked only once, at the moment the script reaches it. To keep watching, put the <code>if</code> inside a <code>forever</code> loop.</div>
+<h2 id="3-3-variables-the-score-box">3.3 Variables: the score box</h2>
+<p>A <strong>variable</strong> is a named box that stores a value which can change. Create one in <strong>Variables → Make a Variable</strong> and call it <code>score</code>. Then you get blocks like:</p>
+<div class="codeblock"><pre><code>set score to 0          (start of the game)
+change score by 1       (every time you catch a star)
+if score = 10 then      (check for winning)
+    say You win!</code></pre></div>
+<p>Tick the checkbox next to <code>score</code> in the palette to show it on the stage. Variables can also store lives, time, speed or a player name.</p>
+<h2 id="3-4-putting-it-together">3.4 Putting it together</h2>
+<div class="codeblock"><pre><code>when green flag clicked
+set score to 0
+forever
+    if touching Star? then
+        change score by 1
+        wait 0.3 secs        (so one touch counts once!)</code></pre></div>
+<p>That <code>wait</code> matters: without it, one touch inside a fast forever loop could add 30 points before the sprites separate.</p>
+<div class="pager"><a class="prev" href="04-exercises-movement-and-events-1-6.html" rel="prev"><small>← Previous</small>Exercises: Movement and Events (1–6)</a><a class="next" href="06-project-1-catch-the-star.html" rel="next"><small>Next →</small>Project 1: Catch the Star</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

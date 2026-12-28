@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Colours and the Pen — Turtle</title><meta name="description" content="Turtle — Draw with Python — 3. Colours and the Pen"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Turtle — Draw with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-forward-turn-and-angles.html"><span>1. Forward, Turn and Angles</span></a></li><li class="k-warm-up"><a href="02-warm-up-1-shapes-by-hand.html"><span>Warm-up 1: Shapes by Hand</span></a></li><li class="k-theory"><a href="03-2-loops-polygons-and-spirals.html"><span>2. Loops: Polygons and Spirals</span></a></li><li class="k-exercises"><a href="04-exercises-loops-and-angles-1-6.html"><span>Exercises: Loops and Angles (1–6)</span></a></li><li class="k-theory"><a href="05-3-colours-and-the-pen.html" class="active" aria-current="page"><span>3. Colours and the Pen</span></a></li><li class="k-project"><a href="06-project-1-a-house-scene.html"><span class="badge">Project</span><span>Project 1: A House Scene</span></a></li><li class="k-theory"><a href="07-4-functions-for-patterns.html"><span>4. Functions for Patterns</span></a></li><li class="k-project"><a href="08-project-2-geometric-art-mandala.html"><span class="badge">Project</span><span>Project 2: Geometric Art — Mandala</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Colours and the Pen</h1>
+<p>Black lines on white are only the beginning. The turtle’s pen has <strong>colour</strong>, <strong>thickness</strong>, and can <strong>lift up</strong> to move without drawing — plus you can <strong>fill</strong> shapes with colour.</p>
+<h2 id="3-1-pen-colour-and-size">3.1 Pen colour and size</h2>
+<div class="codeblock"><pre><code>t.pencolor(&quot;blue&quot;)
+t.pensize(5)
+t.forward(100)
+
+t.pencolor(&quot;red&quot;)
+t.pensize(2)
+t.forward(100)</code></pre></div>
+<p>Colour names go in quotes: <code>"red"</code>, <code>"green"</code>, <code>"purple"</code>, <code>"orange"</code>, <code>"hotpink"</code>… Or use hex codes like <code>"#1e90ff"</code>. The background has a colour too: <code>turtle.bgcolor("lightyellow")</code> near the top of your program.</p>
+<h2 id="3-2-penup-and-pendown">3.2 penup and pendown</h2>
+<p><code>t.penup()</code> lifts the pen: the turtle moves invisibly. <code>t.pendown()</code> puts it back. Together with <code>t.goto(x, y)</code> you can place drawings anywhere:</p>
+<div class="codeblock"><pre><code>t.penup()
+t.goto(-150, 100)     # top-left area
+t.pendown()
+# draw something here
+
+t.penup()
+t.goto(150, -100)     # bottom-right area
+t.pendown()
+# draw something else</code></pre></div>
+<h2 id="3-3-filling-shapes">3.3 Filling shapes</h2>
+<div class="codeblock"><pre><code>t.fillcolor(&quot;gold&quot;)
+t.begin_fill()
+for i in range(4):
+    t.forward(100)
+    t.right(90)
+t.end_fill()</code></pre></div>
+<p>Everything drawn between <code>begin_fill()</code> and <code>end_fill()</code> becomes a filled shape. The outline colour (<code>pencolor</code>) and fill colour can differ — gold fill, dark outline looks smart.</p>
+<h2 id="3-4-colours-in-a-loop">3.4 Colours in a loop</h2>
+<p>Store colours in a <strong>list</strong> and pick them by number. The <code>%</code> (modulo) trick cycles through the list forever:</p>
+<div class="codeblock"><pre><code>import turtle
+
+t = turtle.Turtle()
+t.speed(0)
+colours = [&quot;red&quot;, &quot;orange&quot;, &quot;gold&quot;, &quot;green&quot;, &quot;blue&quot;, &quot;purple&quot;]
+
+for i in range(72):
+    t.pencolor(colours[i % 6])
+    t.forward(i * 2)
+    t.right(91)
+
+turtle.done()</code></pre></div>
+<p><code>i % 6</code> gives 0,1,2,3,4,5,0,1,2… so the rainbow repeats as the spiral grows. Also handy: <code>t.hideturtle()</code> hides the turtle arrow for a clean final picture, and <code>t.write("Hello!", font=("Arial", 16, "bold"))</code> writes text at the turtle’s position.</p>
+<div class="callout tip"><strong>Tip: </strong>Dark background + bright pens = instant wow. Try <code>turtle.bgcolor("black")</code> with your rainbow spiral.</div>
+<div class="pager"><a class="prev" href="04-exercises-loops-and-angles-1-6.html" rel="prev"><small>← Previous</small>Exercises: Loops and Angles (1–6)</a><a class="next" href="06-project-1-a-house-scene.html" rel="next"><small>Next →</small>Project 1: A House Scene</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

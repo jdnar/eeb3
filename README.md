@@ -23,7 +23,13 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S2 | PowerPoint | [`s2/powerpoint/`](s2/powerpoint/index.html) | 10 |
 | S2 | Outlook | [`s2/outlook/`](s2/outlook/index.html) | 10 |
 | S2 | Publisher | [`s2/publisher/`](s2/publisher/index.html) | 10 |
-| S3 | *(no courses yet)* | [`s3/`](s3/index.html) | placeholder |
+| S3 | Scratch | [`s3/scratch/`](s3/scratch/index.html) | 10 |
+| S3 | Tinkercad | [`s3/tinkercad/`](s3/tinkercad/index.html) | 10 |
+| S3 | LEGO Education SPIKE | [`s3/lego-spike/`](s3/lego-spike/index.html) | 10 |
+| S3 | Turtle | [`s3/turtle/`](s3/turtle/index.html) | 10 |
+| S3 | Excel | [`s3/excel/`](s3/excel/index.html) | 10 |
+| S3 | Access | [`s3/access/`](s3/access/index.html) | 10 |
+| S3 | Photoshop | [`s3/photoshop/`](s3/photoshop/index.html) | 10 |
 
 ## Structure
 
@@ -38,7 +44,10 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 ├── s2/
 │   ├── index.html        # the subjects of S2
 │   ├── word/ excel/ powerpoint/ outlook/ publisher/
-├── s3/                   # index.html only (coming soon)
+├── s3/
+│   ├── index.html        # the subjects of S3
+│   ├── scratch/ tinkercad/ lego-spike/ turtle/
+│   └── excel/ access/ photoshop/
 ├── s4/
 │   ├── index.html        # the subjects of S4
 │   ├── python/           # Python S4

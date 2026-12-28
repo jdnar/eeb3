@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Turtle drawing"><title>Turtle drawing</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#d1fae5"/>
+<path d="M40 196 H120 V120 H196" fill="none" stroke="#059669" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 16"/>
+<ellipse cx="122" cy="104" rx="52" ry="40" fill="#34d399" stroke="#047857" stroke-width="8"/>
+<path d="M88 84 q34 -22 68 0 M84 118 q38 20 76 0 M122 66 v76" fill="none" stroke="#047857" stroke-width="6"/>
+<circle cx="188" cy="92" r="20" fill="#a7f3d0" stroke="#047857" stroke-width="7"/>
+<circle cx="194" cy="88" r="4" fill="#1c2430"/>
+<path d="M84 140 l-16 22 M160 140 l14 22" stroke="#047857" stroke-width="10" stroke-linecap="round"/></svg>

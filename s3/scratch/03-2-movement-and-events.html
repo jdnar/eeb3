@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. Movement and Events — Scratch</title><meta name="description" content="Scratch — Code with Blocks — 2. Movement and Events"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Scratch — Code with Blocks</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-stage-sprites-and-backdrops.html"><span>1. Stage, Sprites and Backdrops</span></a></li><li class="k-warmup"><a href="02-warm-up-1-make-it-dance.html"><span>Warm-up 1: Make It Dance</span></a></li><li class="k-theory"><a href="03-2-movement-and-events.html" class="active" aria-current="page"><span>2. Movement and Events</span></a></li><li class="k-exercises"><a href="04-exercises-movement-and-events-1-6.html"><span>Exercises: Movement and Events (1–6)</span></a></li><li class="k-theory"><a href="05-3-loops-conditions-and-score.html"><span>3. Loops, Conditions and Score</span></a></li><li class="k-project"><a href="06-project-1-catch-the-star.html"><span class="badge">Project</span><span>Project 1: Catch the Star</span></a></li><li class="k-theory"><a href="07-4-messages-questions-and-clones.html"><span>4. Messages, Questions and Clones</span></a></li><li class="k-project"><a href="08-project-2-interactive-story.html"><span class="badge">Project</span><span>Project 2: An Interactive Story</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. Movement and Events</h1>
+<p>A sprite that never moves is a picture. <strong>Motion</strong> blocks move it, and <strong>Events</strong> decide when scripts start: a flag click, a key press, a mouse click.</p>
+<figure class="diagram"><img src="images/blocks-events.svg" alt="A stack of blocks: green flag event, go to, point, move, say"><figcaption>An event block on top, then instructions that run in order.</figcaption></figure>
+<h2 id="2-1-move-turn-glide">2.1 Move, turn, glide</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Block</strong></th><th scope="col"><strong>What it does</strong></th></tr></thead><tbody><tr><td><code>move 10 steps</code></td><td>Walks forward in the direction the sprite is facing.</td></tr><tr><td><code>turn right 15 degrees</code></td><td>Rotates clockwise. <code>turn left</code> rotates the other way.</td></tr><tr><td><code>point in direction 90</code></td><td>Faces an exact direction: 90 = right, -90 = left, 0 = up, 180 = down.</td></tr><tr><td><code>go to x: … y: …</code></td><td>Teleports to an exact position. Perfect for resetting at the start.</td></tr><tr><td><code>glide 1 secs to x: … y: …</code></td><td>Slides smoothly to a position over time. Great for animations.</td></tr><tr><td><code>change x by 10</code> / <code>change y by 10</code></td><td>Moves sideways or up/down without turning.</td></tr><tr><td><code>if on edge, bounce</code></td><td>Turns the sprite around at the stage edge.</td></tr></tbody></table></div>
+<div class="callout note"><strong>Note: </strong>Direction in Scratch is measured like a compass: 0 is up, 90 is right. This is different from Turtle and maths angles — watch out when you switch courses!</div>
+<h2 id="2-2-events-start-scripts">2.2 Events start scripts</h2>
+<p>Nothing runs until an <strong>event</strong> happens. The yellow Events blocks are the only blocks with a rounded top, because nothing goes above them:</p>
+<ul><li><code>when green flag clicked</code> — the start button of your project.</li>
+<li><code>when space key pressed</code> — keyboard control. Choose any key.</li>
+<li><code>when this sprite clicked</code> — the player clicks the sprite.</li>
+<li><code>when backdrop switches to …</code> — a new scene begins.</li></ul>
+<p>One sprite can have many scripts, each with its own event. A player sprite might have four: one per arrow key.</p>
+<h2 id="2-3-keyboard-control">2.3 Keyboard control</h2>
+<p>For smooth movement, do not use four separate key scripts. Use one <code>forever</code> loop that <em>checks</em> the keys with Sensing blocks:</p>
+<div class="codeblock"><pre><code>when green flag clicked
+forever
+    if key right arrow pressed? then
+        change x by 5
+    if key left arrow pressed? then
+        change x by -5
+    if key up arrow pressed? then
+        change y by 5
+    if key down arrow pressed? then
+        change y by -5</code></pre></div>
+<p>The loop asks the questions again and again, many times per second, so the sprite moves while the key is held and stops when you let go.</p>
+<h2 id="2-4-looks-and-sound">2.4 Looks and sound</h2>
+<ul><li><code>say … for 2 secs</code> and <code>think …</code> — speech and thought bubbles.</li>
+<li><code>show</code> / <code>hide</code> — make a sprite appear or disappear.</li>
+<li><code>switch costume to …</code> / <code>next costume</code> — animation.</li>
+<li><code>set size to 100 %</code> — grow or shrink.</li>
+<li><code>start sound …</code> — play a sound without waiting; <code>play sound … until done</code> waits.</li></ul>
+<div class="pager"><a class="prev" href="02-warm-up-1-make-it-dance.html" rel="prev"><small>← Previous</small>Warm-up 1: Make It Dance</a><a class="next" href="04-exercises-movement-and-events-1-6.html" rel="next"><small>Next →</small>Exercises: Movement and Events (1–6)</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

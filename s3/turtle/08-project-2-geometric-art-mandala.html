@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project 2: Geometric Art — Mandala — Turtle</title><meta name="description" content="Turtle — Draw with Python — Project 2: Geometric Art — Mandala"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Turtle — Draw with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-forward-turn-and-angles.html"><span>1. Forward, Turn and Angles</span></a></li><li class="k-warm-up"><a href="02-warm-up-1-shapes-by-hand.html"><span>Warm-up 1: Shapes by Hand</span></a></li><li class="k-theory"><a href="03-2-loops-polygons-and-spirals.html"><span>2. Loops: Polygons and Spirals</span></a></li><li class="k-exercises"><a href="04-exercises-loops-and-angles-1-6.html"><span>Exercises: Loops and Angles (1–6)</span></a></li><li class="k-theory"><a href="05-3-colours-and-the-pen.html"><span>3. Colours and the Pen</span></a></li><li class="k-project"><a href="06-project-1-a-house-scene.html"><span class="badge">Project</span><span>Project 1: A House Scene</span></a></li><li class="k-theory"><a href="07-4-functions-for-patterns.html"><span>4. Functions for Patterns</span></a></li><li class="k-project"><a href="08-project-2-geometric-art-mandala.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 2: Geometric Art — Mandala</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Project 2: Geometric Art — Mandala</h1>
+<p>Create a finished piece of geometric art: a mandala or rosette built from at least two functions, a colour palette, and layers of repeated shapes. This is your gallery piece — make it beautiful and make the code clean.</p>
+<h2 id="plan">Plan</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Choose a motif: petals, squares, triangles, stars or circles. Sketch one motif and how it repeats.</li><li>Choose a palette of 3–6 colours and a background. Dark backgrounds make bright colours glow.</li><li>Plan layers: outer ring, middle ring, centre. Each layer = one loop.</li></ul></div>
+<h2 id="make-it">Make it</h2>
+<div class="codeblock"><pre><code>import turtle
+
+t = turtle.Turtle()
+t.speed(0)
+turtle.bgcolor(&quot;black&quot;)
+t.pensize(2)
+
+def petal(size):
+    t.circle(size, 90)
+    t.left(90)
+    t.circle(size, 90)
+    t.left(90)
+
+def ring(count, size, colours):
+    for i in range(count):
+        t.pencolor(colours[i % len(colours)])
+        petal(size)
+        t.right(360 / count)
+
+ring(12, 90, [&quot;magenta&quot;, &quot;cyan&quot;, &quot;gold&quot;])   # outer layer
+ring(8, 55, [&quot;orange&quot;, &quot;lime&quot;])             # middle layer
+ring(6, 30, [&quot;white&quot;])                      # centre
+
+t.hideturtle()
+turtle.done()</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Start from the example, run it, then make it yours: change counts, sizes, colours, motif.</li><li>Add a second motif function (for example <code>def diamond(size)</code>) and use it in one ring.</li><li>Experiment with pen size per layer: thick outside, thin inside, or the reverse.</li><li>Save versions as you go: <code>mandala_v1.py</code>, <code>mandala_v2.py</code>… so a bold experiment never destroys a good version.</li></ul></div>
+<h2 id="check">Check</h2>
+<div class="tasks"><strong>Checklist</strong><ul class="checklist"><li>At least two functions with parameters; no copy-pasted drawing blocks.</li><li>The design is centred and closed (turns add up to 360° per ring).</li><li>Colours are deliberate — you can say why you chose them.</li><li>Code has comments naming each layer, and runs without errors.</li></ul></div>
+<div class="callout tip"><strong>Tip: </strong>Screenshot your favourite version for the class gallery. Note the exact numbers that made it — in generative art, the recipe is the artwork.</div>
+<div class="pager"><a class="prev" href="07-4-functions-for-patterns.html" rel="prev"><small>← Previous</small>4. Functions for Patterns</a><a class="next" href="09-summary.html" rel="next"><small>Next →</small>Summary</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

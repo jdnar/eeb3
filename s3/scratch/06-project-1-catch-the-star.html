@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project 1: Catch the Star — Scratch</title><meta name="description" content="Scratch — Code with Blocks — Project 1: Catch the Star"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S3 subjects</a><p class="course-name">Scratch — Code with Blocks</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-stage-sprites-and-backdrops.html"><span>1. Stage, Sprites and Backdrops</span></a></li><li class="k-warmup"><a href="02-warm-up-1-make-it-dance.html"><span>Warm-up 1: Make It Dance</span></a></li><li class="k-theory"><a href="03-2-movement-and-events.html"><span>2. Movement and Events</span></a></li><li class="k-exercises"><a href="04-exercises-movement-and-events-1-6.html"><span>Exercises: Movement and Events (1–6)</span></a></li><li class="k-theory"><a href="05-3-loops-conditions-and-score.html"><span>3. Loops, Conditions and Score</span></a></li><li class="k-project"><a href="06-project-1-catch-the-star.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 1: Catch the Star</span></a></li><li class="k-theory"><a href="07-4-messages-questions-and-clones.html"><span>4. Messages, Questions and Clones</span></a></li><li class="k-project"><a href="08-project-2-interactive-story.html"><span class="badge">Project</span><span>Project 2: An Interactive Story</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Project 1: Catch the Star</h1>
+<p>Build a complete game: move your catcher with the arrow keys (or the mouse), catch falling or jumping stars, score points, and win at 10 — before the timer runs out if you want a challenge.</p>
+<h2 id="plan">Plan</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Sprites: a <strong>catcher</strong> (cat, bowl, rocket…) and a <strong>star</strong>. Choose a backdrop.</li><li>Variable: <code>score</code>, shown on the stage.</li><li>Decide: does the star jump to random places, or fall from the top? (Falling is harder — and more fun.)</li></ul></div>
+<h2 id="make-it">Make it</h2>
+<p><strong>Catcher script</strong> — keyboard control from Chapter 2, plus a reset:</p>
+<div class="codeblock"><pre><code>when green flag clicked
+go to x: 0  y: -120
+show
+forever
+    if key right arrow pressed? then  change x by 6
+    if key left arrow pressed? then   change x by -6</code></pre></div>
+<p><strong>Star script</strong> — appear at the top, fall, react to being caught or missed:</p>
+<div class="codeblock"><pre><code>when green flag clicked
+set score to 0
+forever
+    go to x: (pick random -220 to 220)  y: 160
+    show
+    repeat until y position &lt; -160
+        change y by -4
+        if touching Catcher? then
+            change score by 1
+            play sound Pop
+            hide
+            wait 0.2 secs
+            ... jump back to the top (see tip)</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Build both scripts. Test: can you catch a star and see the score rise?</li><li>Add a win check: <code>if score = 10 then say You win! for 3 secs</code> and <code>stop all</code> (Control).</li><li>Make it fair: the star must be catchable. Adjust fall speed (<code>change y by -3</code> is easier, <code>-6</code> is hard).</li></ul></div>
+<div class="callout tip"><strong>Tip: </strong>To send the star back to the top after a catch, the cleanest trick is a broadcast: the star sends <code>broadcast NewStar</code> and a <code>when I receive NewStar</code> script does the go-to-top part. Chapter 4 explains broadcasts — or simply let the repeat-until finish because you hid the star and set its y very low.</div>
+<h2 id="level-up">Level up (choose at least one)</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li><strong>Timer:</strong> a <code>time</code> variable counting down from 30; at 0, game over.</li><li><strong>Speed up:</strong> every 5 points, the star falls faster (use a <code>speed</code> variable).</li><li><strong>Bomb:</strong> a second falling sprite; touching it loses a point or a life.</li><li><strong>Mouse control:</strong> catcher follows <code>mouse x</code> instead of keys.</li></ul></div>
+<h2 id="check">Check</h2>
+<div class="tasks"><strong>Checklist</strong><ul class="checklist"><li>Green flag resets score and positions every time.</li><li>Catching adds exactly 1 point — never 2 or 20.</li><li>Winning (and losing, if you added it) actually happens.</li><li>A new player understands the game in 10 seconds. Add instructions with a <code>say</code> block if needed.</li></ul></div>
+<div class="pager"><a class="prev" href="05-3-loops-conditions-and-score.html" rel="prev"><small>← Previous</small>3. Loops, Conditions and Score</a><a class="next" href="07-4-messages-questions-and-clones.html" rel="next"><small>Next →</small>4. Messages, Questions and Clones</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

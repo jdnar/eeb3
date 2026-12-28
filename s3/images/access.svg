@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Access database"><title>Access database</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#fee2e2"/>
+<ellipse cx="120" cy="62" rx="66" ry="24" fill="#fecaca" stroke="#b91c1c" stroke-width="8"/>
+<path d="M54 62 v116 c0 13 30 24 66 24 s66 -11 66 -24 V62" fill="#ffffff" stroke="#b91c1c" stroke-width="8"/>
+<path d="M54 120 c0 13 30 24 66 24 s66 -11 66 -24" fill="none" stroke="#b91c1c" stroke-width="7"/>
+<ellipse cx="120" cy="62" rx="66" ry="24" fill="#fee2e2" stroke="#b91c1c" stroke-width="8"/>
+<text x="120" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#b91c1c">A</text></svg>
