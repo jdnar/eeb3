@@ -21,6 +21,8 @@
 <span class="tk">FROM</span> movie;</code></pre></div>
 <h2 id="3-4-where">3.4 WHERE</h2>
 <p><code>WHERE</code> filters the result using a condition, so you only get the rows you care about.</p>
+<figure class="diagram"><img src="images/select-query.svg" alt="Diagram of a WHERE filter keeping only pets older than 3"><figcaption>WHERE works like a filter: only the rows that match the condition appear in the result.</figcaption></figure>
+
 <div class="codeblock"><pre><code><span class="tk">SELECT</span> *
 <span class="tk">FROM</span> movie
 <span class="tk">WHERE</span> imdb_rating &gt; <span class="tn">8</span>;</code></pre></div>

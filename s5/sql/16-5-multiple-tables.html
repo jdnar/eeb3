@@ -12,6 +12,8 @@
 <ol><li>Open <code>multiples.db</code> in the online editor.</li><li>Examine the three tables, for example: <code>SELECT * FROM orders LIMIT 5;</code> (and likewise for <code>subscriptions</code> and <code>customers</code>).</li><li>What is the <code>description</code> of the magazine ordered in <code>order_id</code> 1?</li><li>What is the <code>customer_name</code> of the customer in <code>order_id</code> 3?</li></ol>
 <h2 id="5-3-combining-tables-with-sql-join">5.3 Combining tables with SQL: JOIN</h2>
 <p>Matching by hand is slow. SQL does it with <code>JOIN</code>. To combine <code>orders</code> and <code>customers</code>:</p>
+<figure class="diagram"><img src="images/join-tables.svg" alt="Diagram of owners and pets tables joined by matching ids"><figcaption>JOIN connects two tables where the ids match: owners.id = pets.owner_id.</figcaption></figure>
+
 <div class="codeblock"><pre><code><span class="tk">SELECT</span> *
 <span class="tk">FROM</span> orders
 <span class="tk">JOIN</span> customers

@@ -12,6 +12,8 @@ if (grade &gt;= 9) {
   console.log(&quot;Fail&quot;);
 }</code></pre></div>
 <p>Conditions use comparisons: <code>===</code> (equal), <code>!==</code> (not equal), <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>. Always use <code>===</code>, not <code>==</code>: it also checks the type, so <code>5 === "5"</code> is false.</p>
+<figure class="diagram"><img src="images/if-else-flow.svg" alt="Flowchart: if grade is at least 5 the result is Pass, otherwise Fail"><figcaption>if / else chooses one path: Yes runs one block, No runs the other.</figcaption></figure>
+
 <h2 id="3-2-logic">3.2 Combining conditions</h2>
 <div class="tablewrap"><table><thead><tr><th scope="col"><strong>Operator</strong></th><th scope="col"><strong>Meaning</strong></th><th scope="col"><strong>Example</strong></th></tr></thead><tbody><tr><td><code>&amp;&amp;</code></td><td>AND — both must be true</td><td><code>age &gt;= 12 &amp;&amp; age &lt;= 18</code></td></tr><tr><td><code>||</code></td><td>OR — at least one true</td><td><code>day === "Sat" || day === "Sun"</code></td></tr><tr><td><code>!</code></td><td>NOT — flips true/false</td><td><code>!gameOver</code></td></tr></tbody></table></div>
 <h2 id="3-3-for">3.3 Repeating: for loops</h2>

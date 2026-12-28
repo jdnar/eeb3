@@ -145,3 +145,8 @@ ul.checklist li::before { content: "\2610"; margin-right: .55rem; color: var(--m
 .hero .back-link { display: inline-block; margin-bottom: 10px; color: var(--muted); font-size: .9rem; }
 .card.empty { opacity: .7; }
 .card.empty .go { background: var(--muted); }
+
+/* educational diagrams */
+figure.diagram { margin: 1.2rem auto; text-align: center; }
+figure.diagram img { max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: #fbfcfe; }
+figure.diagram figcaption { margin-top: .45rem; font-size: .9rem; color: var(--muted); text-align: center; }
