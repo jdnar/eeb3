@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Resumen — Excel</title><meta name="description" content="Excel — Hojas de cálculo nivel 2 — Resumen"><link rel="stylesheet" href="../../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Modo oscuro">☾ Oscuro</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Navegación del curso"><a class="back" href="../index.html">← Materias S2</a><p class="course-name">Excel — Hojas de cálculo nivel 2</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-1-functions-average-min-max-count.html"><span>1. Funciones: AVERAGE, MIN, MAX, COUNT</span></a></li><li class="k-warmup"><a href="02-warm-up-1-class-scores.html"><span>Calentamiento 1: notas de la clase</span></a></li><li class="k-theory"><a href="03-2-if-and-copying-formulas.html"><span>2. Decisiones con IF y copiar fórmulas</span></a></li><li class="k-exercises"><a href="04-exercises-functions-if-1-6.html"><span>Ejercicios: funciones e IF (1–6)</span></a></li><li class="k-theory"><a href="05-3-sorting-and-filtering.html"><span>3. Ordenar y filtrar</span></a></li><li class="k-project"><a href="06-project-1-analyse-the-data.html"><span class="badge">Proyecto</span><span>Proyecto 1: analizar los datos</span></a></li><li class="k-theory"><a href="07-4-line-and-pie-charts.html"><span>4. Gráficos de líneas y circulares</span></a></li><li class="k-project"><a href="08-project-2-budget-planner.html"><span class="badge">Proyecto</span><span>Proyecto 2: planificador de presupuesto</span></a></li><li class="k-summary"><a href="09-summary.html" class="active" aria-current="page"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>Resumen</h1>
+<p class="crumb">Excel · Referencia rápida</p>
+<h2 id="functions">Funciones</h2>
+<div class="codeblock"><pre><code>=SUM(B2:B9)        total
+=AVERAGE(B2:B9)    promedio (ignora las celdas vacías)
+=MIN(B2:B9)        el más pequeño
+=MAX(B2:B9)        el más grande
+=COUNT(B2:B9)      cuántos números
+=COUNTA(A2:A9)     cuántas celdas no vacías
+=IF(B2&gt;=5, &quot;Aprobado&quot;, &quot;Inténtalo de nuevo&quot;)   decidir
+=IF(B2&gt;=$E$1, &quot;Aprobado&quot;, &quot;Inténtalo de nuevo&quot;)  $E$1 nunca se mueve al copiar</code></pre></div>
+<h2 id="key-ideas">Ideas clave</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Idea</strong></th><th scope="col"><strong>Recuerda</strong></th></tr></thead><tbody><tr><td>Rango</td><td><code>B2:B9</code> = de B2 a B9</td></tr><tr><td>Referencia relativa</td><td><code>B2</code> se ajusta al copiar hacia abajo: ideal para fórmulas fila a fila</td></tr><tr><td>Referencia absoluta</td><td><code>$E$1</code> (pulsa F4) se mantiene fija: ideal para un valor compartido</td></tr><tr><td>Ordenar</td><td>Datos → Ordenar, toda la tabla, encabezados marcados. Nunca ordenes una sola columna</td></tr><tr><td>Filtrar</td><td>Datos → Filtro oculta filas; los números de fila azules significan que hay un filtro activo</td></tr><tr><td>Gráfico de líneas</td><td>Cambio con el tiempo</td></tr><tr><td>Gráfico circular</td><td>Parte de un todo, unas seis porciones como máximo, porcentajes activados</td></tr></tbody></table></div>
+<h2 id="golden-rules">Reglas de oro</h2>
+<ul><li>Las fórmulas calculan; los humanos solo escriben datos y etiquetas.</li>
+<li>Prueba cada fórmula cambiando un dato de entrada.</li>
+<li>Lee la última fórmula copiada en la barra de fórmulas.</li>
+<li>Titula cada gráfico con su mensaje.</li></ul>
+<div class="pager"><a class="prev" href="08-project-2-budget-planner.html" rel="prev"><small>← Anterior</small>Proyecto 2: planificador de presupuesto</a><span class="gap"></span></div></article></main></div><script src="../../../assets/app.js"></script></body></html>

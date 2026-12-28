@@ -1,6 +1,6 @@
 # EEB3 ICT — Courses by year
 
-Beginner-friendly courses in English, as a static website (plain HTML, CSS and a little JavaScript — no build step, no dependencies). The site is organized by **year** (S1 to S5) and, inside each year, by **subject**.
+Beginner-friendly courses as a static website (plain HTML, CSS and a little JavaScript — no build step, no dependencies). The site is organized by **year** (S1 to S5) and, inside each year, by **subject**. **S1 and S2 are trilingual**: opening `s1/` or `s2/` shows a language selector (English · Français · Español) and every S1/S2 subject is available in all three languages. English subjects keep their original folders (`s1/word/`, …) with the English subject index at `s1/en/`; French and Spanish live in `s1/fr/<subject>/` and `s1/es/<subject>/` (same for `s2/`). S3, S4 and S5 are in English.
 
 | Year | Subject | Folder | Pages |
 |---|---|---|---|
@@ -58,12 +58,16 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 ├── .nojekyll             # tells GitHub Pages to serve the files as they are
 ├── assets/               # style.css and app.js shared by all the pages
 ├── s1/
-│   ├── index.html        # the subjects of S1
+│   ├── index.html        # language selector: English · Français · Español
+│   ├── en/               # English subject index (subjects in s1/<subject>/)
+│   ├── fr/ es/           # French and Spanish subjects: fr/<subject>/, es/<subject>/
 │   ├── word/ excel/ powerpoint/ outlook/ publisher/
 │   ├── digital-citizenship/ files-cloud/
 │   └── computer-basics/ internet-research/
 ├── s2/
-│   ├── index.html        # the subjects of S2
+│   ├── index.html        # language selector: English · Français · Español
+│   ├── en/               # English subject index (subjects in s2/<subject>/)
+│   ├── fr/ es/           # French and Spanish subjects: fr/<subject>/, es/<subject>/
 │   ├── word/ excel/ powerpoint/ outlook/ publisher/
 │   ├── video-editing/ cybersecurity/
 │   └── audio-podcast/
