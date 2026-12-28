@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Blender 3D cube</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#fdeadd"/>
+
+<polygon points="120,42 190,82 120,122 50,82" fill="#f5a65b"/>
+<polygon points="50,82 120,122 120,198 50,158" fill="#d95d1e"/>
+<polygon points="190,82 120,122 120,198 190,158" fill="#a63f0d"/>
+</svg>

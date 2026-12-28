@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Python</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#e8f1fa"/>
+
+<path d="M78 62 h62 a24 24 0 0 1 24 24 v34 h-62 a24 24 0 0 1-24-24 Z" fill="#3776ab"/>
+<path d="M162 178 h-62 a24 24 0 0 1-24-24 v-34 h62 a24 24 0 0 1 24 24 Z" fill="#ffd343"/>
+<circle cx="102" cy="88" r="9" fill="#ffffff"/>
+<circle cx="138" cy="152" r="9" fill="#ffffff"/>
+</svg>

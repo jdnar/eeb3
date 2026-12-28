@@ -150,3 +150,17 @@ ul.checklist li::before { content: "\2610"; margin-right: .55rem; color: var(--m
 figure.diagram { margin: 1.2rem auto; text-align: center; }
 figure.diagram img { max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: #fbfcfe; }
 figure.diagram figcaption { margin-top: .45rem; font-size: .9rem; color: var(--muted); text-align: center; }
+
+/* S5 subject index: image + name only */
+.subject-grid { max-width: 980px; margin: 10px auto 60px; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 22px; }
+.subject-card { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 20px 16px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-soft); color: var(--text); text-align: center; font-size: 1.2rem; font-weight: 700; }
+.subject-card img { width: 120px; height: 120px; }
+.subject-card:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-2px); }
+@media (max-width: 560px) {
+  .subject-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; padding: 0 16px; }
+  .subject-card { padding: 14px 8px; font-size: 1.05rem; }
+  .subject-card img { width: 96px; height: 96px; }
+}
+
+.subject-btn { display: inline-block; margin-top: 2px; padding: 8px 22px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 1rem; font-weight: 700; }
+.subject-card:hover .subject-btn { filter: brightness(1.12); }

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<title>Excel spreadsheet</title>
+<rect x="8" y="8" width="224" height="224" rx="40" fill="#e2f2e7"/>
+
+<rect x="52" y="52" width="136" height="136" rx="10" fill="#ffffff" stroke="#1d7a43" stroke-width="8"/>
+<path d="M97 52 v136 M143 52 v136 M52 97 h136 M52 143 h136" stroke="#1d7a43" stroke-width="6"/>
+<rect x="100" y="100" width="40" height="40" fill="#ffd343"/>
+</svg>
