@@ -164,3 +164,7 @@ figure.diagram figcaption { margin-top: .45rem; font-size: .9rem; color: var(--m
 
 .subject-btn { display: inline-block; margin-top: 2px; padding: 8px 22px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 1rem; font-weight: 700; }
 .subject-card:hover .subject-btn { filter: brightness(1.12); }
+
+/* Year buttons on the home page */
+.year-btn { justify-content: center; min-height: 140px; font-size: 2.6rem; font-weight: 800; letter-spacing: .02em; }
+@media (max-width: 560px) { .year-btn { min-height: 110px; font-size: 2rem; } }
