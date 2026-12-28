@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Video editing clapperboard"><title>Video editing clapperboard</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#fce7f3"/>
+<g transform="rotate(-8 120 78)">
+<rect x="44" y="52" width="152" height="34" rx="8" fill="#1c2430"/>
+<path d="M62 86 l18-34 M98 86 l18-34 M134 86 l18-34 M170 86 l18-34" stroke="#ffffff" stroke-width="11"/>
+</g>
+<rect x="44" y="92" width="152" height="104" rx="12" fill="#ffffff" stroke="#be185d" stroke-width="8"/>
+<polygon points="102,116 102,172 152,144" fill="#be185d"/>
+<rect x="60" y="180" width="120" height="9" rx="4" fill="#f9a8d4"/></svg>

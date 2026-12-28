@@ -22,11 +22,15 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S1 | PowerPoint | [`s1/powerpoint/`](s1/powerpoint/index.html) | 10 |
 | S1 | Outlook | [`s1/outlook/`](s1/outlook/index.html) | 10 |
 | S1 | Publisher | [`s1/publisher/`](s1/publisher/index.html) | 10 |
+| S1 | Digital Citizenship & Online Safety | [`s1/digital-citizenship/`](s1/digital-citizenship/index.html) | 10 |
+| S1 | Files, Folders & Cloud | [`s1/files-cloud/`](s1/files-cloud/index.html) | 10 |
 | S2 | Word | [`s2/word/`](s2/word/index.html) | 10 |
 | S2 | Excel | [`s2/excel/`](s2/excel/index.html) | 10 |
 | S2 | PowerPoint | [`s2/powerpoint/`](s2/powerpoint/index.html) | 10 |
 | S2 | Outlook | [`s2/outlook/`](s2/outlook/index.html) | 10 |
 | S2 | Publisher | [`s2/publisher/`](s2/publisher/index.html) | 10 |
+| S2 | Video Editing | [`s2/video-editing/`](s2/video-editing/index.html) | 10 |
+| S2 | Cybersecurity Basics | [`s2/cybersecurity/`](s2/cybersecurity/index.html) | 10 |
 | S3 | Scratch | [`s3/scratch/`](s3/scratch/index.html) | 10 |
 | S3 | Tinkercad | [`s3/tinkercad/`](s3/tinkercad/index.html) | 10 |
 | S3 | LEGO Education SPIKE | [`s3/lego-spike/`](s3/lego-spike/index.html) | 10 |
@@ -34,6 +38,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S3 | Excel | [`s3/excel/`](s3/excel/index.html) | 10 |
 | S3 | Access | [`s3/access/`](s3/access/index.html) | 10 |
 | S3 | Photoshop | [`s3/photoshop/`](s3/photoshop/index.html) | 10 |
+| S3 | Web Design | [`s3/web-design/`](s3/web-design/index.html) | 10 |
+| S3 | micro:bit | [`s3/microbit/`](s3/microbit/index.html) | 10 |
 
 ## Structure
 
@@ -45,13 +51,16 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 ├── s1/
 │   ├── index.html        # the subjects of S1
 │   ├── word/ excel/ powerpoint/ outlook/ publisher/
+│   └── digital-citizenship/ files-cloud/
 ├── s2/
 │   ├── index.html        # the subjects of S2
 │   ├── word/ excel/ powerpoint/ outlook/ publisher/
+│   └── video-editing/ cybersecurity/
 ├── s3/
 │   ├── index.html        # the subjects of S3
 │   ├── scratch/ tinkercad/ lego-spike/ turtle/
-│   └── excel/ access/ photoshop/
+│   ├── excel/ access/ photoshop/
+│   └── web-design/ microbit/
 ├── s4/
 │   ├── index.html        # the subjects of S4
 │   ├── python/           # Python S4

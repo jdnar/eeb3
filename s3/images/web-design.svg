@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Web Design browser window"><title>Web Design browser window</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#e0f2fe"/>
+<rect x="36" y="44" width="168" height="152" rx="14" fill="#ffffff" stroke="#0369a1" stroke-width="8"/>
+<path d="M36 84 h168" stroke="#0369a1" stroke-width="8"/>
+<circle cx="58" cy="64" r="8" fill="#f87171"/><circle cx="84" cy="64" r="8" fill="#facc15"/><circle cx="110" cy="64" r="8" fill="#4ade80"/>
+<rect x="54" y="102" width="84" height="14" rx="7" fill="#0369a1"/>
+<rect x="54" y="128" width="132" height="11" rx="5" fill="#cbd5e1"/>
+<rect x="54" y="148" width="104" height="11" rx="5" fill="#cbd5e1"/>
+<path d="M140 138 L140 196 L156 182 L166 204 L180 197 L170 176 L192 176 Z" fill="#ffffff" stroke="#1c2430" stroke-width="6" stroke-linejoin="round"/></svg>
