@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 1: A Registration Form — HTML & CSS S5</title>
+<meta name="description" content="HTML &amp; CSS S5 — Forms, Box Model and Layout — Project 1: A Registration Form">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← S5 subjects</a>
+  <p class="course-name">HTML &amp; CSS S5 — Forms, Box Model and Layout</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>HTML</summary><ol><li class="k-theory"><a href="01-html-forms.html"><span>Forms</span></a></li>
+<li class="k-exercises"><a href="02-html-exercises-1-2.html"><span>Exercises (1/2)</span></a></li>
+<li class="k-theory"><a href="03-html-form-validation.html"><span>Form Validation</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-2-2.html"><span>Exercises (2/2)</span></a></li>
+<li class="k-project"><a href="05-html-project-1-a-registration-form.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 1: A Registration Form</span></a></li></ol></details></li>
+<li class="group"><details><summary>CSS</summary><ol><li class="k-theory"><a href="06-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="07-css-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="08-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="09-css-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="10-css-styling-forms.html"><span>Styling Forms</span></a></li>
+<li class="k-exercises"><a href="11-css-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-project"><a href="12-css-project-2-a-styled-website-with-a-form.html"><span class="badge">Project</span><span>Project 2: A Styled Website with a Form</span></a></li></ol></details></li>
+<li class="k-summary"><a href="13-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS S5 › HTML</p><h1>Project 1: A Registration Form</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#requirements">Requirements</a></li><li><a href="#plan-your-work">Plan your work</a></li><li><a href="#checklist">Checklist</a></li></ul></nav><p>A club, a school trip or an event needs a <strong>registration form</strong>. Build the web page of the registration for an event of your choice (a tournament, a school trip, a workshop…).</p>
+<h2 id="requirements">Requirements</h2>
+<ul><li>A page <code>register.html</code> with the skeleton, a <code>&lt;header&gt;</code> with a title, a <code>&lt;main&gt;</code> that contains the form and a <code>&lt;footer&gt;</code>.</li><li><strong>Personal information</strong> in a <code>&lt;fieldset&gt;</code> with a legend: full name, e-mail, phone number (with a <code>pattern</code>), birth date and address (a <code>&lt;textarea&gt;</code>).</li><li><strong>Event details</strong> in another <code>&lt;fieldset&gt;</code>: the type of activity (radio buttons), the date (a drop-down list with at least three dates) and the options (checkboxes, for example meals or transport).</li><li>A field for <em>special requests</em> (<code>&lt;textarea&gt;</code>).</li><li>A checkbox <em>I accept the rules</em>, which must be <strong>checked</strong> to send the form.</li><li>A <em>Register</em> button and a <em>Clear</em> button.</li><li>Every field has a <strong>label</strong> and a <strong>name</strong>. At least five fields use validation attributes (<code>required</code>, <code>minlength</code>, <code>min</code>/<code>max</code>, <code>pattern</code>, <code>type="email"</code>…).</li></ul>
+<h2 id="plan-your-work">Plan your work</h2>
+<ol><li>List the information you need and <strong>sort it in groups</strong>.</li><li>Write the structure: skeleton, header, form, fieldsets.</li><li>Add the fields one group at a time, testing in the browser.</li><li>Add the validation attributes and try to send the form with wrong values.</li><li>Check your code with the <a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C validator</a>.</li></ol>
+<h2 id="checklist">Checklist</h2>
+<ul class="checklist"><li>Every label is linked to its field (<code>for</code> and <code>id</code>).</li><li>The radio buttons of a group have the same <code>name</code>.</li><li>Required fields cannot be left empty.</li><li>The phone number only accepts the format you chose.</li><li>The form is divided in groups with <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code>.</li><li>The W3C validator shows no error.</li></ul>
+<div class="callout tip"><strong>Tip:</strong> Keep this page: in Project 2 you will style it with CSS.</div>
+<div class="pager"><a class="prev" href="04-html-exercises-2-2.html" rel="prev"><small>← Previous</small>Exercises (2/2)</a><a class="next" href="06-css-the-box-model.html" rel="next"><small>Next →</small>The Box Model</a></div>
+
+</article>
+</main>
+</div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

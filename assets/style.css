@@ -140,3 +140,8 @@ footer.site { margin-top: 2.5rem; font-size: .82rem; color: var(--muted); }
 .tasks > strong { display: block; color: var(--accent); text-transform: uppercase; font-size: .75rem; letter-spacing: .07em; margin-bottom: 4px; }
 ul.checklist { list-style: none; padding-left: .2rem; }
 ul.checklist li::before { content: "\2610"; margin-right: .55rem; color: var(--muted); }
+
+/* year pages */
+.hero .back-link { display: inline-block; margin-bottom: 10px; color: var(--muted); font-size: .9rem; }
+.card.empty { opacity: .7; }
+.card.empty .go { background: var(--muted); }

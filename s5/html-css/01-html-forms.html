@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forms — HTML & CSS S5</title>
+<meta name="description" content="HTML &amp; CSS S5 — Forms, Box Model and Layout — Forms">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button>
+  <a class="brand" href="../../index.html">EEB3 ICT</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="back" href="../index.html">← S5 subjects</a>
+  <p class="course-name">HTML &amp; CSS S5 — Forms, Box Model and Layout</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Start here</span></a></li>
+<li class="group"><details open><summary>HTML</summary><ol><li class="k-theory"><a href="01-html-forms.html" class="active" aria-current="page"><span>Forms</span></a></li>
+<li class="k-exercises"><a href="02-html-exercises-1-2.html"><span>Exercises (1/2)</span></a></li>
+<li class="k-theory"><a href="03-html-form-validation.html"><span>Form Validation</span></a></li>
+<li class="k-exercises"><a href="04-html-exercises-2-2.html"><span>Exercises (2/2)</span></a></li>
+<li class="k-project"><a href="05-html-project-1-a-registration-form.html"><span class="badge">Project</span><span>Project 1: A Registration Form</span></a></li></ol></details></li>
+<li class="group"><details><summary>CSS</summary><ol><li class="k-theory"><a href="06-css-the-box-model.html"><span>The Box Model</span></a></li>
+<li class="k-exercises"><a href="07-css-exercises-1-3.html"><span>Exercises (1/3)</span></a></li>
+<li class="k-theory"><a href="08-css-layout-with-flexbox.html"><span>Layout with Flexbox</span></a></li>
+<li class="k-exercises"><a href="09-css-exercises-2-3.html"><span>Exercises (2/3)</span></a></li>
+<li class="k-theory"><a href="10-css-styling-forms.html"><span>Styling Forms</span></a></li>
+<li class="k-exercises"><a href="11-css-exercises-3-3.html"><span>Exercises (3/3)</span></a></li>
+<li class="k-project"><a href="12-css-project-2-a-styled-website-with-a-form.html"><span class="badge">Project</span><span>Project 2: A Styled Website with a Form</span></a></li></ol></details></li>
+<li class="k-summary"><a href="13-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li>
+
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">HTML &amp; CSS S5 › HTML</p><h1>Forms</h1>
+<nav class="onpage" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#the-form-element">The form element</a></li><li><a href="#text-fields-and-labels">Text fields and labels</a></li><li><a href="#types-of-fields">Types of fields</a></li><li><a href="#several-lines-textarea">Several lines: textarea</a></li><li><a href="#choices">Choices</a></li><li><a href="#buttons">Buttons</a></li><li><a href="#grouping-the-fields">Grouping the fields</a></li><li><a href="#useful-attributes">Useful attributes</a></li></ul></nav><p>A <strong>form</strong> lets a visitor send information: sign in, register for an event, answer a survey, write a message… In this page you learn to <strong>build</strong> the form. The part that receives and stores the answers is a program on a server, which is another subject.</p>
+<h2 id="the-form-element">The form element</h2>
+<div class="codeblock"><pre><code>&lt;<span class="tk">form</span> <span class="tb">action</span>=<span class="ts">"register.php"</span> <span class="tb">method</span>=<span class="ts">"post"</span>&gt;
+  <span class="tc">&lt;!-- the fields go here --&gt;</span>
+&lt;/<span class="tk">form</span>&gt;</code></pre></div>
+<div class="tablewrap"><table><thead><tr><th>Attribute</th><th>Role</th></tr></thead><tbody><tr><td><code>action</code></td><td>The address of the program that receives the data</td></tr><tr><td><code>method</code></td><td><code>get</code>: the data is written in the address (search forms). <code>post</code>: the data is sent hidden (passwords, registrations)</td></tr></tbody></table></div>
+<div class="callout note"><strong>Note:</strong> We have no server on our computers. While you practise, write <code>action="#"</code>: the form is displayed and works in the browser, but the data goes nowhere.</div>
+<h2 id="text-fields-and-labels">Text fields and labels</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">label</span> <span class="tb">for</span>=<span class="ts">"firstname"</span>&gt;First name:&lt;/<span class="tk">label</span>&gt;
+  &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"text"</span> <span class="tb">id</span>=<span class="ts">"firstname"</span> <span class="tb">name</span>=<span class="ts">"firstname"</span> <span class="tb">placeholder</span>=<span class="ts">"for example Alex"</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <label for=&quot;firstname&quot;>First name:</label>
+  <input type=&quot;text&quot; id=&quot;firstname&quot; name=&quot;firstname&quot; placeholder=&quot;for example Alex&quot;>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:70px"></iframe></div></div>
+<ul><li><code>&lt;input&gt;</code> is a void element. Its <code>type</code> decides what kind of field it is.</li><li><code>name</code> is the name of the field <strong>when the data is sent</strong>: a field without a name is not sent.</li><li><code>&lt;label for="firstname"&gt;</code> is linked to the field whose <code>id</code> is <code>firstname</code>: clicking the label selects the field, and screen readers can read it. <strong>Always</strong> use labels.</li><li><code>placeholder</code> shows an example in the empty field.</li></ul>
+<h2 id="types-of-fields">Types of fields</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;E-mail: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"email"</span> <span class="tb">name</span>=<span class="ts">"email"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+  &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;Password: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"password"</span> <span class="tb">name</span>=<span class="ts">"pwd"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+  &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;Age: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"number"</span> <span class="tb">name</span>=<span class="ts">"age"</span> <span class="tb">min</span>=<span class="ts">"1"</span> <span class="tb">max</span>=<span class="ts">"120"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+  &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;Birth date: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"date"</span> <span class="tb">name</span>=<span class="ts">"birth"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+  &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;Favorite color: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"color"</span> <span class="tb">name</span>=<span class="ts">"color"</span> <span class="tb">value</span>=<span class="ts">"#2e75b6"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+  &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;Volume: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"range"</span> <span class="tb">name</span>=<span class="ts">"vol"</span> <span class="tb">min</span>=<span class="ts">"0"</span> <span class="tb">max</span>=<span class="ts">"10"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <p><label>E-mail: <input type=&quot;email&quot; name=&quot;email&quot;></label></p>
+  <p><label>Password: <input type=&quot;password&quot; name=&quot;pwd&quot;></label></p>
+  <p><label>Age: <input type=&quot;number&quot; name=&quot;age&quot; min=&quot;1&quot; max=&quot;120&quot;></label></p>
+  <p><label>Birth date: <input type=&quot;date&quot; name=&quot;birth&quot;></label></p>
+  <p><label>Favorite color: <input type=&quot;color&quot; name=&quot;color&quot; value=&quot;#2e75b6&quot;></label></p>
+  <p><label>Volume: <input type=&quot;range&quot; name=&quot;vol&quot; min=&quot;0&quot; max=&quot;10&quot;></label></p>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:280px"></iframe></div></div>
+<div class="tablewrap"><table><thead><tr><th>Type</th><th>Field</th></tr></thead><tbody><tr><td><code>text</code></td><td>One line of text (default)</td></tr><tr><td><code>email</code>, <code>url</code>, <code>tel</code></td><td>Text with a special keyboard on a phone (and checking for <code>email</code> and <code>url</code>)</td></tr><tr><td><code>password</code></td><td>Hidden characters</td></tr><tr><td><code>number</code></td><td>A number, with arrows</td></tr><tr><td><code>date</code>, <code>time</code></td><td>A date picker, a time picker</td></tr><tr><td><code>color</code>, <code>range</code></td><td>A color picker, a slider</td></tr><tr><td><code>file</code></td><td>Choose a file on the computer</td></tr><tr><td><code>hidden</code></td><td>A field that is not displayed but is sent</td></tr></tbody></table></div>
+<h2 id="several-lines-textarea">Several lines: textarea</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">label</span> <span class="tb">for</span>=<span class="ts">"msg"</span>&gt;Your message:&lt;/<span class="tk">label</span>&gt;&lt;<span class="tk">br</span>&gt;
+  &lt;<span class="tk">textarea</span> <span class="tb">id</span>=<span class="ts">"msg"</span> <span class="tb">name</span>=<span class="ts">"message"</span> <span class="tb">rows</span>=<span class="ts">"4"</span> <span class="tb">cols</span>=<span class="ts">"40"</span>&gt;Write here…&lt;/<span class="tk">textarea</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <label for=&quot;msg&quot;>Your message:</label><br>
+  <textarea id=&quot;msg&quot; name=&quot;message&quot; rows=&quot;4&quot; cols=&quot;40&quot;>Write here…</textarea>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:140px"></iframe></div></div>
+<p><code>rows</code> and <code>cols</code> give the size. The text between the two tags is the initial content. <code>&lt;textarea&gt;</code> has a closing tag, unlike <code>&lt;input&gt;</code>.</p>
+<h2 id="choices">Choices</h2>
+<h3 id="radio-buttons-one-choice">Radio buttons: one choice</h3>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">p</span>&gt;Your level:&lt;/<span class="tk">p</span>&gt;
+  &lt;<span class="tk">label</span>&gt;&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"radio"</span> <span class="tb">name</span>=<span class="ts">"level"</span> <span class="tb">value</span>=<span class="ts">"beginner"</span> <span class="tb">checked</span>&gt; Beginner&lt;/<span class="tk">label</span>&gt;&lt;<span class="tk">br</span>&gt;
+  &lt;<span class="tk">label</span>&gt;&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"radio"</span> <span class="tb">name</span>=<span class="ts">"level"</span> <span class="tb">value</span>=<span class="ts">"medium"</span>&gt; Medium&lt;/<span class="tk">label</span>&gt;&lt;<span class="tk">br</span>&gt;
+  &lt;<span class="tk">label</span>&gt;&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"radio"</span> <span class="tb">name</span>=<span class="ts">"level"</span> <span class="tb">value</span>=<span class="ts">"expert"</span>&gt; Expert&lt;/<span class="tk">label</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <p>Your level:</p>
+  <label><input type=&quot;radio&quot; name=&quot;level&quot; value=&quot;beginner&quot; checked> Beginner</label><br>
+  <label><input type=&quot;radio&quot; name=&quot;level&quot; value=&quot;medium&quot;> Medium</label><br>
+  <label><input type=&quot;radio&quot; name=&quot;level&quot; value=&quot;expert&quot;> Expert</label>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:130px"></iframe></div></div>
+<p>The radio buttons of a group must have the <strong>same <code>name</code></strong>: this is what makes them exclusive. <code>value</code> is what is sent, <code>checked</code> selects one by default.</p>
+<h3 id="checkboxes-several-choices">Checkboxes: several choices</h3>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">p</span>&gt;Your hobbies:&lt;/<span class="tk">p</span>&gt;
+  &lt;<span class="tk">label</span>&gt;&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"checkbox"</span> <span class="tb">name</span>=<span class="ts">"hobby"</span> <span class="tb">value</span>=<span class="ts">"music"</span>&gt; Music&lt;/<span class="tk">label</span>&gt;&lt;<span class="tk">br</span>&gt;
+  &lt;<span class="tk">label</span>&gt;&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"checkbox"</span> <span class="tb">name</span>=<span class="ts">"hobby"</span> <span class="tb">value</span>=<span class="ts">"sport"</span> <span class="tb">checked</span>&gt; Sport&lt;/<span class="tk">label</span>&gt;&lt;<span class="tk">br</span>&gt;
+  &lt;<span class="tk">label</span>&gt;&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"checkbox"</span> <span class="tb">name</span>=<span class="ts">"hobby"</span> <span class="tb">value</span>=<span class="ts">"games"</span>&gt; Video games&lt;/<span class="tk">label</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <p>Your hobbies:</p>
+  <label><input type=&quot;checkbox&quot; name=&quot;hobby&quot; value=&quot;music&quot;> Music</label><br>
+  <label><input type=&quot;checkbox&quot; name=&quot;hobby&quot; value=&quot;sport&quot; checked> Sport</label><br>
+  <label><input type=&quot;checkbox&quot; name=&quot;hobby&quot; value=&quot;games&quot;> Video games</label>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:130px"></iframe></div></div>
+<h3 id="drop-down-list">Drop-down list</h3>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">label</span> <span class="tb">for</span>=<span class="ts">"city"</span>&gt;Your city:&lt;/<span class="tk">label</span>&gt;
+  &lt;<span class="tk">select</span> <span class="tb">id</span>=<span class="ts">"city"</span> <span class="tb">name</span>=<span class="ts">"city"</span>&gt;
+    &lt;<span class="tk">option</span> <span class="tb">value</span>=<span class="ts">""</span>&gt;-- choose --&lt;/<span class="tk">option</span>&gt;
+    &lt;<span class="tk">option</span> <span class="tb">value</span>=<span class="ts">"bru"</span>&gt;Brussels&lt;/<span class="tk">option</span>&gt;
+    &lt;<span class="tk">option</span> <span class="tb">value</span>=<span class="ts">"ant"</span> <span class="tb">selected</span>&gt;Antwerp&lt;/<span class="tk">option</span>&gt;
+    &lt;<span class="tk">option</span> <span class="tb">value</span>=<span class="ts">"ghe"</span>&gt;Ghent&lt;/<span class="tk">option</span>&gt;
+  &lt;/<span class="tk">select</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <label for=&quot;city&quot;>Your city:</label>
+  <select id=&quot;city&quot; name=&quot;city&quot;>
+    <option value=&quot;&quot;>-- choose --</option>
+    <option value=&quot;bru&quot;>Brussels</option>
+    <option value=&quot;ant&quot; selected>Antwerp</option>
+    <option value=&quot;ghe&quot;>Ghent</option>
+  </select>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:70px"></iframe></div></div>
+<h2 id="buttons">Buttons</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">button</span> <span class="tb">type</span>=<span class="ts">"submit"</span>&gt;Send&lt;/<span class="tk">button</span>&gt;
+  &lt;<span class="tk">button</span> <span class="tb">type</span>=<span class="ts">"reset"</span>&gt;Clear&lt;/<span class="tk">button</span>&gt;
+  &lt;<span class="tk">button</span> <span class="tb">type</span>=<span class="ts">"button"</span>&gt;Do nothing&lt;/<span class="tk">button</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <button type=&quot;submit&quot;>Send</button>
+  <button type=&quot;reset&quot;>Clear</button>
+  <button type=&quot;button&quot;>Do nothing</button>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:70px"></iframe></div></div>
+<ul><li><code>submit</code> sends the form; <code>reset</code> puts all the fields back to their initial value; <code>button</code> does nothing by itself (it is used with JavaScript).</li></ul>
+<h2 id="grouping-the-fields">Grouping the fields</h2>
+<div class="demo"><div class="codeblock"><pre><code>&lt;<span class="tk">form</span>&gt;
+  &lt;<span class="tk">fieldset</span>&gt;
+    &lt;<span class="tk">legend</span>&gt;Contact details&lt;/<span class="tk">legend</span>&gt;
+    &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;Name: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"text"</span> <span class="tb">name</span>=<span class="ts">"name"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+    &lt;<span class="tk">p</span>&gt;&lt;<span class="tk">label</span>&gt;Phone: &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"tel"</span> <span class="tb">name</span>=<span class="ts">"phone"</span>&gt;&lt;/<span class="tk">label</span>&gt;&lt;/<span class="tk">p</span>&gt;
+  &lt;/<span class="tk">fieldset</span>&gt;
+&lt;/<span class="tk">form</span>&gt;</code></pre></div><div class="result"><span class="lbl">Result</span><iframe sandbox="" srcdoc="<!DOCTYPE html><html><head><meta charset=&quot;utf-8&quot;></head><body><form>
+  <fieldset>
+    <legend>Contact details</legend>
+    <p><label>Name: <input type=&quot;text&quot; name=&quot;name&quot;></label></p>
+    <p><label>Phone: <input type=&quot;tel&quot; name=&quot;phone&quot;></label></p>
+  </fieldset>
+</form></body></html>" title="Result of the example" loading="lazy" style="height:180px"></iframe></div></div>
+<p><code>&lt;fieldset&gt;</code> draws a box around related fields and <code>&lt;legend&gt;</code> is its title.</p>
+<h2 id="useful-attributes">Useful attributes</h2>
+<div class="tablewrap"><table><thead><tr><th>Attribute</th><th>Meaning</th></tr></thead><tbody><tr><td><code>name</code></td><td>Name of the field in the data that is sent</td></tr><tr><td><code>value</code></td><td>Initial value (or the value sent for radio buttons and checkboxes)</td></tr><tr><td><code>placeholder</code></td><td>Example shown in an empty field</td></tr><tr><td><code>checked</code></td><td>Radio button or checkbox selected at the beginning</td></tr><tr><td><code>selected</code></td><td>Option selected at the beginning</td></tr><tr><td><code>disabled</code></td><td>The field cannot be used (and is not sent)</td></tr><tr><td><code>readonly</code></td><td>The field can be seen but not modified</td></tr><tr><td><code>autofocus</code></td><td>The cursor starts in this field</td></tr></tbody></table></div>
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>Start here</a><a class="next" href="02-html-exercises-1-2.html" rel="next"><small>Next →</small>Exercises (1/2)</a></div>
+
+</article>
+</main>
+</div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>
