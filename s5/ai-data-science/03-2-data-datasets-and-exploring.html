@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. Data, Datasets and Exploring with Python — AI &amp; Data Science</title><meta name="description" content="AI &amp; Data Science — Learn from Data with Python — 2. Data, Datasets and Exploring with Python"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">AI &amp; Data Science — Learn from Data with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-ai-and-machine-learning-are.html"><span>1. What AI and Machine Learning Are</span></a></li><li class="k-warmup"><a href="02-warm-up-1-spot-the-ai.html"><span>Warm-up 1: Spot the AI</span></a></li><li class="k-theory"><a href="03-2-data-datasets-and-exploring.html" class="active" aria-current="page"><span>2. Data, Datasets and Exploring with Python</span></a></li><li class="k-exercises"><a href="04-exercises-data-1-6.html"><span>Exercises: Data and Exploring (1–6)</span></a></li><li class="k-theory"><a href="05-3-training-a-simple-classifier.html"><span>3. Training a Simple Classifier</span></a></li><li class="k-project"><a href="06-project-1-analyse-class-data.html"><span class="badge">Project</span><span>Project 1: Analyse Class Data</span></a></li><li class="k-theory"><a href="07-4-bias-ethics-and-generative-ai.html"><span>4. Bias, Ethics and Generative AI</span></a></li><li class="k-project"><a href="08-project-2-build-a-classifier.html"><span class="badge">Project</span><span>Project 2: Build a Classifier or Recommender</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. Data, Datasets and Exploring with Python</h1>
+<p>A <strong>dataset</strong> is a collection of examples organised so a computer can use them — usually a table. Each <strong>row</strong> is one example (one student, one song, one photo). Each <strong>column</strong> is a <strong>feature</strong>: a measurable property (hours of sleep, tempo, number of pixels). If one column holds the answer we want to predict, it is the <strong>label</strong>.</p>
+<figure class="diagram"><img src="images/data-explore.svg" alt="A messy table with inconsistent capitals and a missing value, cleaned and turned into a bar chart with a mean line"><figcaption>Real data is messy: inconsistent capitals, missing values, numbers stored as text.</figcaption></figure>
+<h2 id="2-1-data-as-lists-of-dictionaries">2.1 Data as lists of dictionaries</h2>
+<p>In Python, a small dataset fits naturally in a list of dictionaries — one dictionary per row:</p>
+<div class="codeblock"><pre><code>students = [
+    {&quot;name&quot;: &quot;Ana&quot;,  &quot;sleep&quot;: 7.5, &quot;score&quot;: 8},
+    {&quot;name&quot;: &quot;Ben&quot;,  &quot;sleep&quot;: 6.0, &quot;score&quot;: 6},
+    {&quot;name&quot;: &quot;Cleo&quot;, &quot;sleep&quot;: 8.0, &quot;score&quot;: 9},
+    {&quot;name&quot;: &quot;Dan&quot;,  &quot;sleep&quot;: 6.5, &quot;score&quot;: 7},
+]
+
+for student in students:
+    print(student[&quot;name&quot;], &quot;slept&quot;, student[&quot;sleep&quot;], &quot;hours&quot;)</code></pre></div>
+<h2 id="2-2-cleaning-data">2.2 Cleaning data</h2>
+<p>Real data arrives dirty: names with random capitals and spaces, numbers stored as text, missing values, duplicates, impossible entries like 25 hours of sleep. <strong>Cleaning</strong> means fixing these problems <em>before</em> you calculate anything — otherwise your mean is quietly wrong.</p>
+<div class="codeblock"><pre><code>raw = [
+    {&quot;name&quot;: &quot; ana &quot;, &quot;sleep&quot;: &quot;7.5&quot;, &quot;score&quot;: 8},
+    {&quot;name&quot;: &quot;BEN&quot;,   &quot;sleep&quot;: &quot;6&quot;,   &quot;score&quot;: 6},
+    {&quot;name&quot;: &quot;Cleo&quot;,  &quot;sleep&quot;: None,  &quot;score&quot;: 9},   # missing!
+    {&quot;name&quot;: &quot;Dan&quot;,   &quot;sleep&quot;: &quot;8&quot;,   &quot;score&quot;: 9},
+]
+
+clean = []
+for row in raw:
+    if row[&quot;sleep&quot;] is None:
+        continue                      # skip rows we cannot use
+    clean.append({
+        &quot;name&quot;: row[&quot;name&quot;].strip().title(),
+        &quot;sleep&quot;: float(row[&quot;sleep&quot;]),
+        &quot;score&quot;: row[&quot;score&quot;],
+    })
+
+print(clean)
+mean_sleep = sum(s[&quot;sleep&quot;] for s in clean) / len(clean)
+print(&quot;mean sleep:&quot;, round(mean_sleep, 2))</code></pre></div>
+<div class="callout important"><strong>Important: </strong>Decide and write down what you do with missing data: skip the row, or fill in a typical value? Both choices change the result. Hiding the choice is the only real mistake.</div>
+<h2 id="2-3-exploring-means-medians-and-counts">2.3 Exploring: means, medians and counts</h2>
+<ul><li><strong>Mean</strong> (average): sum ÷ count. Sensitive to extreme values.</li>
+<li><strong>Median</strong>: the middle value when sorted. Robust when one value is huge.</li>
+<li><strong>Range</strong>: max − min. How spread out the data is.</li>
+<li><strong>Counts</strong>: how many of each category — the basis of most charts.</li></ul>
+<div class="codeblock"><pre><code>scores = [8, 6, 9, 7, 9, 5, 10]
+ordered = sorted(scores)
+median = ordered[len(ordered) // 2]
+print(&quot;mean:&quot;, round(sum(scores) / len(scores), 2))
+print(&quot;median:&quot;, median)
+print(&quot;range:&quot;, max(scores) - min(scores))
+
+subjects = [&quot;Maths&quot;, &quot;Art&quot;, &quot;Maths&quot;, &quot;Sport&quot;, &quot;Art&quot;, &quot;Maths&quot;]
+counts = {}
+for subject in subjects:
+    counts[subject] = counts.get(subject, 0) + 1
+print(counts)   # {&quot;Maths&quot;: 3, &quot;Art&quot;: 2, &quot;Sport&quot;: 1}</code></pre></div>
+<h2 id="2-4-charts-with-characters">2.4 Charts with characters</h2>
+<p>You do not need a graphics library to <em>see</em> your data. A bar made of <code>#</code> characters is a perfectly honest chart:</p>
+<div class="codeblock"><pre><code>counts = {&quot;Maths&quot;: 3, &quot;Art&quot;: 2, &quot;Sport&quot;: 1, &quot;Music&quot;: 4}
+for label, count in counts.items():
+    print(label.ljust(8), &quot;#&quot; * count, count)
+
+# Maths    ### 3
+# Art      ## 2
+# Sport    # 1
+# Music    #### 4</code></pre></div>
+<p>For big datasets, professionals use libraries such as <strong>pandas</strong> (tables) and <strong>matplotlib</strong> (charts). They do the same jobs as your loops, just faster and prettier — learn the ideas here first, and those tools will feel familiar later.</p>
+<div class="pager"><a class="prev" href="02-warm-up-1-spot-the-ai.html" rel="prev"><small>← Previous</small>Warm-up 1: Spot the AI</a><a class="next" href="04-exercises-data-1-6.html" rel="next"><small>Next →</small>Exercises: Data and Exploring (1–6)</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

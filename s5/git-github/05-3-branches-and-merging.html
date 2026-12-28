@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Branches and Merging — Git &amp; GitHub</title><meta name="description" content="Git &amp; GitHub — Version Control and Collaboration — 3. Branches and Merging"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">Git &amp; GitHub — Version Control and Collaboration</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-version-control-repositories-and-commits.html"><span>1. Version Control, Repositories and Commits</span></a></li><li class="k-warmup"><a href="02-warm-up-1-first-repository.html"><span>Warm-up 1: Your First Repository</span></a></li><li class="k-theory"><a href="03-2-add-commit-push.html"><span>2. The Daily Flow: Add, Commit, Push</span></a></li><li class="k-exercises"><a href="04-exercises-daily-flow-1-6.html"><span>Exercises: The Daily Flow (1–6)</span></a></li><li class="k-theory"><a href="05-3-branches-and-merging.html" class="active" aria-current="page"><span>3. Branches and Merging</span></a></li><li class="k-project"><a href="06-project-1-github-pages.html"><span class="badge">Project</span><span>Project 1: Publish a Personal Page on GitHub Pages</span></a></li><li class="k-theory"><a href="07-4-github-collaboration-and-good-practice.html"><span>4. GitHub Collaboration and Good Practice</span></a></li><li class="k-project"><a href="08-project-2-team-project.html"><span class="badge">Project</span><span>Project 2: A Team Project with Branches and Pull Requests</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Branches and Merging</h1>
+<p>A <strong>branch</strong> is a parallel line of work: you can experiment, build a feature or fix a bug without touching the version that works. When the work is ready, you <strong>merge</strong> the branch back. Branches are cheap in Git — creating one takes a second — so professionals use them constantly.</p>
+<figure class="diagram"><img src="images/branches.svg" alt="Main branch line, a feature branch splitting off with two commits and merging back into main"><figcaption>main stays working while the feature is built on its own branch.</figcaption></figure>
+<h2 id="3-1-why-branch">3.1 Why branch?</h2>
+<ul><li><strong>Safety:</strong> <code>main</code> always holds the working version. A broken experiment cannot hurt it.</li>
+<li><strong>Teamwork:</strong> each person builds on their own branch; nobody overwrites anybody.</li>
+<li><strong>Review:</strong> a branch can become a pull request (Chapter 4) so teammates check the work before it joins <code>main</code>.</li></ul>
+<h2 id="3-2-branch-commands">3.2 Branch commands</h2>
+<div class="codeblock"><pre><code>git branch                       # list branches (* = current)
+git switch -c feature/contact    # create a branch and move to it
+# ... edit files, add, commit as usual ...
+git switch main                  # back to the main line
+git merge feature/contact        # bring the branch work into main
+git branch -d feature/contact    # delete the finished branch</code></pre></div>
+<p>Branch names describe the work: <code>feature/contact-page</code>, <code>fix/title-typo</code>, <code>docs/readme</code>. While you are on a branch, commits belong to that branch only; switching branches changes the files in your folder to match.</p>
+<div class="callout tip"><strong>Tip: </strong>Commit or stash your work before switching branches. If Git refuses to switch because of uncommitted changes, it is protecting you — commit first, then switch.</div>
+<h2 id="3-3-merging-without-drama">3.3 Merging without drama</h2>
+<p>If the two branches changed <em>different</em> files or different parts of a file, Git merges automatically — this is the normal case, and the projects in this course are designed that way. A <strong>merge conflict</strong> only happens when both branches changed the <em>same lines</em> differently. Git then marks the spot in the file:</p>
+<div class="codeblock"><pre><code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
+Welcome to our club!
+=======
+Welcome to the coding club!
+&gt;&gt;&gt;&gt;&gt;&gt;&gt; feature/contact</code></pre></div>
+<p>To resolve it: edit the file to the version you want (deleting the marker lines), then <code>git add</code> the file and <code>git commit</code> to finish the merge. It looks scary the first time and is routine the third time. If you are stuck, ask — and remember <code>git status</code> always tells you what state you are in.</p>
+<h2 id="3-4-a-simple-branch-workflow">3.4 A simple branch workflow</h2>
+<ol><li><code>git switch main</code> and <code>git pull</code> — start from the latest working version.</li><li><code>git switch -c feature/your-task</code> — branch off.</li><li>Edit, <code>git add</code>, <code>git commit</code> in small steps. Push the branch if you want it on GitHub: <code>git push -u origin feature/your-task</code>.</li><li>Merge into <code>main</code> yourself, or open a pull request for review (Chapter 4).</li><li>Delete the branch and <code>git pull</code> so everyone has the merged result.</li></ol>
+<div class="pager"><a class="prev" href="04-exercises-daily-flow-1-6.html" rel="prev"><small>← Previous</small>Exercises: The Daily Flow (1–6)</a><a class="next" href="06-project-1-github-pages.html" rel="next"><small>Next →</small>Project 1: Publish a Personal Page on GitHub Pages</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

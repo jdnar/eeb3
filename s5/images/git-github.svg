@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Branches merging"><title>Branches merging</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#e2e8f0"/>
+<path d="M76 196 V64 C76 44 96 40 112 52 C140 74 164 84 164 116 V150" fill="none" stroke="#334155" stroke-width="11" stroke-linecap="round"/>
+<path d="M76 150 C110 150 130 140 164 116" fill="none" stroke="#f97316" stroke-width="11" stroke-linecap="round"/>
+<g fill="#ffffff" stroke-width="8">
+<circle cx="76" cy="52" r="17" stroke="#334155"/>
+<circle cx="76" cy="150" r="17" stroke="#f97316"/>
+<circle cx="76" cy="196" r="17" stroke="#334155"/>
+<circle cx="164" cy="116" r="17" stroke="#f97316"/>
+<circle cx="164" cy="170" r="17" stroke="#334155"/></g>
+<path d="M164 132 v21" stroke="#334155" stroke-width="11" stroke-linecap="round"/></svg>

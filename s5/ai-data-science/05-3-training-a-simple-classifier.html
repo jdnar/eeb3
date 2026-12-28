@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Training a Simple Classifier — AI &amp; Data Science</title><meta name="description" content="AI &amp; Data Science — Learn from Data with Python — 3. Training a Simple Classifier"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">AI &amp; Data Science — Learn from Data with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-ai-and-machine-learning-are.html"><span>1. What AI and Machine Learning Are</span></a></li><li class="k-warmup"><a href="02-warm-up-1-spot-the-ai.html"><span>Warm-up 1: Spot the AI</span></a></li><li class="k-theory"><a href="03-2-data-datasets-and-exploring.html"><span>2. Data, Datasets and Exploring with Python</span></a></li><li class="k-exercises"><a href="04-exercises-data-1-6.html"><span>Exercises: Data and Exploring (1–6)</span></a></li><li class="k-theory"><a href="05-3-training-a-simple-classifier.html" class="active" aria-current="page"><span>3. Training a Simple Classifier</span></a></li><li class="k-project"><a href="06-project-1-analyse-class-data.html"><span class="badge">Project</span><span>Project 1: Analyse Class Data</span></a></li><li class="k-theory"><a href="07-4-bias-ethics-and-generative-ai.html"><span>4. Bias, Ethics and Generative AI</span></a></li><li class="k-project"><a href="08-project-2-build-a-classifier.html"><span class="badge">Project</span><span>Project 2: Build a Classifier or Recommender</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Training a Simple Classifier</h1>
+<p>A <strong>classifier</strong> sorts new cases into categories: spam / not spam, ready / not ready, cat / dog. <strong>Training</strong> means showing it labelled examples so it can learn where the boundary between categories lies. Here is a complete classifier in plain Python — small, but genuinely machine learning in structure.</p>
+<figure class="diagram"><img src="images/classifier.svg" alt="Scatter of red not-ready and green ready examples separated by a dashed learned threshold at 4 hours, with a new star case on the ready side"><figcaption>The threshold is learned from the examples, not chosen by a person.</figcaption></figure>
+<h2 id="3-1-learning-a-threshold">3.1 Learning a threshold</h2>
+<p>Our training data: hours of practice, and whether the student was ready. The computer finds the highest “not ready” value and the lowest “ready” value, and puts the threshold halfway between them:</p>
+<div class="codeblock"><pre><code>training = [
+    (1, False), (2, False), (3, False),   # hours, ready?
+    (5, True),  (6, True),  (8, True),
+]
+
+not_ready = [hours for hours, label in training if not label]
+ready     = [hours for hours, label in training if label]
+threshold = (max(not_ready) + min(ready)) / 2
+print(&quot;learned threshold:&quot;, threshold)   # 4.0
+
+def predict(hours):
+    return hours &gt;= threshold
+
+print(predict(2))    # False
+print(predict(6.5))  # True</code></pre></div>
+<p>Compare this with Chapter 1: there, a person guessed <code>4</code>. Here, <code>4.0</code> came <strong>from the data</strong>. Feed it different examples and it learns a different threshold — that is the whole idea of machine learning, in miniature.</p>
+<h2 id="3-2-testing-and-accuracy">3.2 Testing and accuracy</h2>
+<p>Never judge a model only on the data it trained on — that is like grading a student with the exact questions they memorised. Keep some labelled examples aside as a <strong>test set</strong>:</p>
+<div class="codeblock"><pre><code>test = [(2, False), (3.5, False), (4.5, True), (7, True)]
+
+correct = 0
+for hours, label in test:
+    if predict(hours) == label:
+        correct += 1
+
+accuracy = correct / len(test)
+print(&quot;accuracy:&quot;, accuracy)   # 1.0 = 100% on this tiny test set</code></pre></div>
+<div class="callout warn"><strong>Careful: </strong>100% on four test cases proves very little. Real models are tested on thousands of cases, and a model that memorises its training data but fails on new data is called <strong>overfitted</strong>.</div>
+<h2 id="3-3-two-ways-to-be-wrong">3.3 Two ways to be wrong</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Mistake</strong></th><th scope="col"><strong>Meaning</strong></th><th scope="col"><strong>Example cost</strong></th></tr></thead><tbody><tr><td><strong>False positive</strong></td><td>Predicted “yes”, truth was “no”</td><td>A good email lands in spam; a student is told “ready” and fails</td></tr><tr><td><strong>False negative</strong></td><td>Predicted “no”, truth was “yes”</td><td>Spam reaches your inbox; a ready student is held back</td></tr></tbody></table></div>
+<p>Which mistake is worse depends on the situation — a medical test and a spam filter should not use the same threshold. Choosing that trade-off is a human, ethical decision, not a purely technical one.</p>
+<h2 id="3-4-from-one-feature-to-many">3.4 From one feature to many</h2>
+<p>Real classifiers use many features at once (sleep <em>and</em> practice <em>and</em> previous scores) and smarter methods than a single threshold: decision trees, nearest neighbours (Project 2), neural networks with millions of adjustable numbers. But the recipe never changes: <strong>labelled examples → learn a pattern → test on unseen data → measure the mistakes</strong>.</p>
+<div class="pager"><a class="prev" href="04-exercises-data-1-6.html" rel="prev"><small>← Previous</small>Exercises: Data and Exploring (1–6)</a><a class="next" href="06-project-1-analyse-class-data.html" rel="next"><small>Next →</small>Project 1: Analyse Class Data</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

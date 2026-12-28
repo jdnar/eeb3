@@ -6,6 +6,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 |---|---|---|---|
 | S4 | Python S4 | [`s4/python/`](s4/python/index.html) | 27 |
 | S4 | HTML & CSS S4 | [`s4/html-css/`](s4/html-css/index.html) | 18 |
+| S4 | Arduino | [`s4/arduino/`](s4/arduino/index.html) | 10 |
+| S4 | Cybersecurity & Encryption | [`s4/cybersecurity/`](s4/cybersecurity/index.html) | 10 |
 | S5 | Python S5 | [`s5/python/`](s5/python/index.html) | 29 |
 | S5 | SQL | [`s5/sql/`](s5/sql/index.html) | 20 |
 | S5 | HTML & CSS S5 | [`s5/html-css/`](s5/html-css/index.html) | 14 |
@@ -13,6 +15,8 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 | S5 | Blender | [`s5/blender/`](s5/blender/index.html) | 16 |
 | S5 | JavaScript | [`s5/javascript/`](s5/javascript/index.html) | 16 |
 | S5 | Networking | [`s5/networking/`](s5/networking/index.html) | 16 |
+| S5 | AI & Data Science | [`s5/ai-data-science/`](s5/ai-data-science/index.html) | 10 |
+| S5 | Git & GitHub | [`s5/git-github/`](s5/git-github/index.html) | 10 |
 | S1 | Word | [`s1/word/`](s1/word/index.html) | 10 |
 | S1 | Excel | [`s1/excel/`](s1/excel/index.html) | 10 |
 | S1 | PowerPoint | [`s1/powerpoint/`](s1/powerpoint/index.html) | 10 |
@@ -51,7 +55,9 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
 ├── s4/
 │   ├── index.html        # the subjects of S4
 │   ├── python/           # Python S4
-│   └── html-css/         # HTML & CSS S4 (with starter files)
+│   ├── html-css/         # HTML & CSS S4 (with starter files)
+│   ├── arduino/          # Arduino
+│   └── cybersecurity/    # Cybersecurity & Encryption
 └── s5/
     ├── index.html        # the subjects of S5
     ├── python/           # Python S5
@@ -60,7 +66,9 @@ Beginner-friendly courses in English, as a static website (plain HTML, CSS and a
     ├── excel/            # Excel
     ├── blender/          # Blender
     ├── javascript/       # JavaScript
-    └── networking/       # Networking
+    ├── networking/       # Networking
+    ├── ai-data-science/  # AI & Data Science
+    └── git-github/       # Git & GitHub
 ```
 
 All links are **relative**, so the site works from any folder, from a GitHub Pages project URL, or just by double-clicking `index.html` on your computer. Model solutions are **not** in this site: they are in the separate private package.

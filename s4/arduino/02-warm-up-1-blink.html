@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Warm-up 1: Blink — Arduino</title><meta name="description" content="Arduino — Electronics and Code — Warm-up 1: Blink"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S4 subjects</a><p class="course-name">Arduino — Electronics and Code</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-arduino-pins-and-safety.html"><span>1. What Is Arduino? Pins and Safety</span></a></li><li class="k-warmup"><a href="02-warm-up-1-blink.html" class="active" aria-current="page"><span>Warm-up 1: Blink</span></a></li><li class="k-theory"><a href="03-2-inputs-buttons-and-potentiometers.html"><span>2. Inputs: Buttons and Potentiometers</span></a></li><li class="k-exercises"><a href="04-exercises-inputs-and-outputs-1-6.html"><span>Exercises: Inputs and Outputs (1–6)</span></a></li><li class="k-theory"><a href="05-3-sensors-light-temperature-distance.html"><span>3. Sensors: Light, Temperature, Distance</span></a></li><li class="k-project"><a href="06-project-1-traffic-light.html"><span class="badge">Project</span><span>Project 1: Traffic Light</span></a></li><li class="k-theory"><a href="07-4-outputs-serial-monitor-and-timing.html"><span>4. Outputs, Serial Monitor and Timing</span></a></li><li class="k-project"><a href="08-project-2-distance-alarm.html"><span class="badge">Project</span><span>Project 2: Distance Meter with Warning Alarm</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Warm-up 1: Blink</h1>
+<p>Every Arduino programmer starts here: make the built-in LED blink. No wiring needed — just code, uploaded over USB.</p>
+<h2 id="step-1-1">Step 1.1 — Connect and check</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Plug the Uno into the computer with the USB cable. A green power LED should light.</li><li>Open the Arduino IDE. Under <strong>Tools → Board</strong> choose <strong>Arduino Uno</strong>, and under <strong>Tools → Port</strong> choose the port that appears when the board is plugged in.</li><li>Create a new sketch and save it as <code>Blink</code>.</li></ul></div>
+<h2 id="step-1-2">Step 1.2 — The sketch</h2>
+<p>An Arduino program is called a <strong>sketch</strong> and is written in C++. Every sketch has two functions:</p>
+<ul><li><code>setup()</code> runs <strong>once</strong>, when the board starts: prepare pins here.</li>
+<li><code>loop()</code> runs <strong>again and again</strong>, forever: the main action lives here.</li></ul>
+<div class="codeblock"><pre><code>void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);   // pin 13, the built-in LED
+}
+
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);  // LED on
+  delay(1000);                      // wait 1000 ms = 1 second
+  digitalWrite(LED_BUILTIN, LOW);   // LED off
+  delay(1000);
+}</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Type the sketch exactly. Watch the semicolons <code>;</code> and curly braces — C++ is strict.</li><li>Click <strong>Verify</strong> (tick) to check for errors, then <strong>Upload</strong> (arrow).</li><li>Watch the tiny LED near pin 13: one second on, one second off.</li></ul></div>
+<div class="callout tip"><strong>Tip: </strong>Upload failed? Check three things in order: cable fully in, correct board selected, correct port selected. Then read the error message — the first red line usually names the problem.</div>
+<h2 id="step-1-3">Step 1.3 — Make it yours</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Change both delays to <code>200</code>. How fast is the blink now?</li><li>Make an uneven pattern: on for 100 ms, off for 900 ms — a heartbeat.</li><li>Send SOS: three short blinks, three long, three short. You may copy lines inside <code>loop()</code>.</li><li>Add an external LED: pin 8 → 220 Ω resistor → LED long leg, LED short leg → GND. Change <code>LED_BUILTIN</code> to <code>8</code>. Unplug while wiring!</li></ul></div>
+<div class="pager"><a class="prev" href="01-1-what-is-arduino-pins-and-safety.html" rel="prev"><small>← Previous</small>1. What Is Arduino? Pins and Safety</a><a class="next" href="03-2-inputs-buttons-and-potentiometers.html" rel="next"><small>Next →</small>2. Inputs: Buttons and Potentiometers</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. Outputs, Serial Monitor and Timing — Arduino</title><meta name="description" content="Arduino — Electronics and Code — 4. Outputs, Serial Monitor and Timing"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S4 subjects</a><p class="course-name">Arduino — Electronics and Code</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-arduino-pins-and-safety.html"><span>1. What Is Arduino? Pins and Safety</span></a></li><li class="k-warmup"><a href="02-warm-up-1-blink.html"><span>Warm-up 1: Blink</span></a></li><li class="k-theory"><a href="03-2-inputs-buttons-and-potentiometers.html"><span>2. Inputs: Buttons and Potentiometers</span></a></li><li class="k-exercises"><a href="04-exercises-inputs-and-outputs-1-6.html"><span>Exercises: Inputs and Outputs (1–6)</span></a></li><li class="k-theory"><a href="05-3-sensors-light-temperature-distance.html"><span>3. Sensors: Light, Temperature, Distance</span></a></li><li class="k-project"><a href="06-project-1-traffic-light.html"><span class="badge">Project</span><span>Project 1: Traffic Light</span></a></li><li class="k-theory"><a href="07-4-outputs-serial-monitor-and-timing.html" class="active" aria-current="page"><span>4. Outputs, Serial Monitor and Timing</span></a></li><li class="k-project"><a href="08-project-2-distance-alarm.html"><span class="badge">Project</span><span>Project 2: Distance Meter with Warning Alarm</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. Outputs, Serial Monitor and Timing</h1>
+<p>You have LEDs. This chapter adds sound and movement, then the two professional skills behind every reliable project: <strong>debugging with the Serial Monitor</strong> and <strong>timing without freezing</strong>.</p>
+<h2 id="4-1-leds-properly">4.1 LEDs, properly</h2>
+<ul><li>Always a <strong>220 Ω resistor</strong> in series; long leg towards the pin, short leg towards GND.</li>
+<li><code>digitalWrite(pin, HIGH/LOW)</code> for on/off; <code>analogWrite(pin, 0–255)</code> on <code>~</code> pins for brightness.</li>
+<li>Several LEDs are fine — each gets its own pin and resistor. Watch the total current: a handful of LEDs is OK, a wall of them is not.</li></ul>
+<h2 id="4-2-buzzer-making-sound">4.2 Buzzer: making sound</h2>
+<p>A passive buzzer is a tiny loudspeaker: feed it a rapidly switching signal and it sings at that frequency. <code>tone(pin, frequency, duration)</code> does the switching for you — 440 Hz is the musical note A, 880 Hz is A one octave higher. <code>noTone(pin)</code> silences it. Wire buzzer + to pin 8, − to GND (check markings).</p>
+<h2 id="4-3-servo-precise-movement">4.3 Servo: precise movement</h2>
+<p>A <strong>servo motor</strong> turns to an exact angle, usually 0–180°, and holds it. That makes it perfect for pointers, barriers and robot arms. Wire: brown/black → GND, red → 5V, orange/yellow signal → pin 9. The built-in <code>Servo</code> library does the hard work:</p>
+<div class="codeblock"><pre><code>#include &lt;Servo.h&gt;
+
+Servo pointer;
+const int buzzerPin = 8;
+
+void setup() {
+  pointer.attach(9);
+  pinMode(buzzerPin, OUTPUT);
+}
+
+void loop() {
+  pointer.write(0);            // angle 0..180 degrees
+  tone(buzzerPin, 440, 300);   // 440 Hz for 300 ms
+  delay(1000);
+  pointer.write(90);
+  tone(buzzerPin, 660, 300);
+  delay(1000);
+  pointer.write(180);
+  tone(buzzerPin, 880, 300);
+  delay(1000);
+}</code></pre></div>
+<div class="callout warn"><strong>Careful: </strong>One small servo can run from the Uno’s 5V for learning. Bigger servos and DC motors need a separate power supply — a hungry motor can reset the board or damage it. Ask your teacher before connecting any motor that is not in the class kit.</div>
+<h2 id="4-4-serial-monitor-debugging">4.4 Serial Monitor: debugging like a professional</h2>
+<div class="codeblock"><pre><code>void setup() {
+  Serial.begin(9600);          // must match the Serial Monitor
+  Serial.println(&quot;Starting...&quot;);
+}
+
+void loop() {
+  int light = analogRead(A1);
+  Serial.print(&quot;light = &quot;);
+  Serial.println(light);
+  delay(250);
+}</code></pre></div>
+<ul><li><code>Serial.begin(9600)</code> once in <code>setup()</code>; the monitor must be set to the same baud rate, or you get gibberish.</li>
+<li><code>Serial.print()</code> stays on the line; <code>Serial.println()</code> ends it. Label every value.</li>
+<li>Print <em>raw</em> sensor values before converting or thresholding. Most “broken sensor” mysteries are wiring or wrong thresholds, and numbers reveal both.</li>
+<li>Too much printing slows the loop. A <code>delay(100)</code>–<code>delay(250)</code> between lines keeps it readable.</li></ul>
+<h2 id="4-5-delay-vs-millis">4.5 delay() vs millis(): timing without freezing</h2>
+<p><code>delay(4000)</code> freezes the whole board for 4 seconds: no button reading, no sensor checks. Sometimes that is fine (Blink). For responsive projects, use <code>millis()</code> — the milliseconds since switch-on — and check whether enough time has passed:</p>
+<div class="codeblock"><pre><code>unsigned long lastChange = 0;
+bool ledOn = false;
+
+void setup() {
+  pinMode(8, OUTPUT);
+}
+
+void loop() {
+  unsigned long now = millis();       // ms since switch-on
+  if (now - lastChange &gt;= 500) {
+    lastChange = now;
+    ledOn = !ledOn;
+    digitalWrite(8, ledOn ? HIGH : LOW);
+  }
+  // No delay(): the board can still read buttons here.
+}</code></pre></div>
+<p>Think of <code>delay()</code> as closing your eyes and counting, and <code>millis()</code> as glancing at a clock while you keep working. Project 2 stays responsive because it never sleeps for long.</p>
+<div class="pager"><a class="prev" href="06-project-1-traffic-light.html" rel="prev"><small>← Previous</small>Project 1: Traffic Light</a><a class="next" href="08-project-2-distance-alarm.html" rel="next"><small>Next →</small>Project 2: Distance Meter with Warning Alarm</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

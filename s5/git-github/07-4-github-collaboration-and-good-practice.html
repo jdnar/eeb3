@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4. GitHub Collaboration and Good Practice — Git &amp; GitHub</title><meta name="description" content="Git &amp; GitHub — Version Control and Collaboration — 4. GitHub Collaboration and Good Practice"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">Git &amp; GitHub — Version Control and Collaboration</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-version-control-repositories-and-commits.html"><span>1. Version Control, Repositories and Commits</span></a></li><li class="k-warmup"><a href="02-warm-up-1-first-repository.html"><span>Warm-up 1: Your First Repository</span></a></li><li class="k-theory"><a href="03-2-add-commit-push.html"><span>2. The Daily Flow: Add, Commit, Push</span></a></li><li class="k-exercises"><a href="04-exercises-daily-flow-1-6.html"><span>Exercises: The Daily Flow (1–6)</span></a></li><li class="k-theory"><a href="05-3-branches-and-merging.html"><span>3. Branches and Merging</span></a></li><li class="k-project"><a href="06-project-1-github-pages.html"><span class="badge">Project</span><span>Project 1: Publish a Personal Page on GitHub Pages</span></a></li><li class="k-theory"><a href="07-4-github-collaboration-and-good-practice.html" class="active" aria-current="page"><span>4. GitHub Collaboration and Good Practice</span></a></li><li class="k-project"><a href="08-project-2-team-project.html"><span class="badge">Project</span><span>Project 2: A Team Project with Branches and Pull Requests</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>4. GitHub Collaboration and Good Practice</h1>
+<p>GitHub adds a teamwork layer on top of Git: <strong>issues</strong> to plan work, <strong>pull requests</strong> to review it, and the <strong>README</strong> as your project’s front door. This chapter also covers the habits that keep a repository clean and safe.</p>
+<h2 id="4-1-issues-plan-the-work">4.1 Issues: plan the work</h2>
+<p>An <strong>issue</strong> is a tracked task or bug report with a title, a description and a discussion. Good issues are small and clear: “Add contact page”, “Title overlaps the photo on mobile”. Assign them to people, label them (<code>bug</code>, <code>enhancement</code>), and close them when done — writing <code>Fixes #3</code> in a pull request description closes issue 3 automatically when it merges.</p>
+<h2 id="4-2-pull-requests-review-the-work">4.2 Pull requests: review the work</h2>
+<p>A <strong>pull request (PR)</strong> says: “Here is my branch — please review it and merge it into <code>main</code>.” It shows every changed line, lets teammates comment, and only merges when approved. The flow:</p>
+<ol><li>Push your feature branch: <code>git push -u origin feature/contact-page</code>.</li><li>On GitHub, click <strong>Compare &amp; pull request</strong>. Write a title and a short description: what changed, why, and how to test it. Link the issue (<code>Fixes #3</code>).</li><li>A teammate reviews the diff, asks questions or approves. Push more commits to the same branch to fix anything — the PR updates itself.</li><li>Merge the PR, delete the branch, and everyone runs <code>git pull</code> on <code>main</code>.</li></ol>
+<div class="callout note"><strong>Note: </strong>Review kindly and specifically: comment on the code, not the person, and say what you tested. “Looks good — I opened the page and the form works” is a useful review.</div>
+<h2 id="4-3-readme-the-front-door">4.3 README: the front door</h2>
+<p>The <code>README.md</code> file is shown on the repository home page. It uses <strong>Markdown</strong> — plain text with simple symbols:</p>
+<div class="codeblock"><pre><code># My Page
+
+A personal page about my hobbies, built with HTML and CSS.
+
+## Sections
+- About me
+- My projects
+- Favourite links
+
+## Credits
+- Photo by A. Example, used with permission</code></pre></div>
+<p>A good README answers: what is this, how do I run or view it, and who made it?</p>
+<h2 id="4-4-gitignore-and-secrets">4.4 .gitignore and secrets</h2>
+<p>Some files should never be committed: generated files, editor settings, and above all <strong>secrets</strong>. List them in a <code>.gitignore</code> file and Git will leave them untracked:</p>
+<div class="codeblock"><pre><code># .gitignore
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+.env          # secrets live here — never commit this</code></pre></div>
+<div class="callout important"><strong>Important: </strong>.gitignore only prevents <em>future</em> tracking. If a password or token was already pushed, deleting the file is not enough — it remains in the history. Tell your teacher immediately, and change/revoke that password or token. Never share account passwords with teammates; invite them as collaborators instead.</div>
+<h2 id="4-5-good-practice-checklist">4.5 Good-practice checklist</h2>
+<ul><li>Small commits, one logical change each, messages in the imperative: “Add…”, “Fix…”, “Update…”.</li>
+<li>Branch for features; keep <code>main</code> working; pull before you start, push when you finish.</li>
+<li>Issues for tasks, pull requests for review, README always up to date.</li>
+<li>Public-safe content only: no secrets, no private data, credit reused work, respect licences.</li>
+<li>When stuck: <code>git status</code>, read the message, then ask. Git almost never loses committed work.</li></ul>
+<div class="pager"><a class="prev" href="06-project-1-github-pages.html" rel="prev"><small>← Previous</small>Project 1: Publish a Personal Page on GitHub Pages</a><a class="next" href="08-project-2-team-project.html" rel="next"><small>Next →</small>Project 2: A Team Project with Branches and Pull Requests</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Sensors: Light, Temperature, Distance — Arduino</title><meta name="description" content="Arduino — Electronics and Code — 3. Sensors: Light, Temperature, Distance"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S4 subjects</a><p class="course-name">Arduino — Electronics and Code</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-arduino-pins-and-safety.html"><span>1. What Is Arduino? Pins and Safety</span></a></li><li class="k-warmup"><a href="02-warm-up-1-blink.html"><span>Warm-up 1: Blink</span></a></li><li class="k-theory"><a href="03-2-inputs-buttons-and-potentiometers.html"><span>2. Inputs: Buttons and Potentiometers</span></a></li><li class="k-exercises"><a href="04-exercises-inputs-and-outputs-1-6.html"><span>Exercises: Inputs and Outputs (1–6)</span></a></li><li class="k-theory"><a href="05-3-sensors-light-temperature-distance.html" class="active" aria-current="page"><span>3. Sensors: Light, Temperature, Distance</span></a></li><li class="k-project"><a href="06-project-1-traffic-light.html"><span class="badge">Project</span><span>Project 1: Traffic Light</span></a></li><li class="k-theory"><a href="07-4-outputs-serial-monitor-and-timing.html"><span>4. Outputs, Serial Monitor and Timing</span></a></li><li class="k-project"><a href="08-project-2-distance-alarm.html"><span class="badge">Project</span><span>Project 2: Distance Meter with Warning Alarm</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>3. Sensors: Light, Temperature, Distance</h1>
+<p>Sensors turn the physical world into numbers. The pattern never changes: <strong>read a value, compare it with a threshold or convert it to a unit, then act</strong>.</p>
+<figure class="diagram"><img src="images/sense-decide-act.svg" alt="Sensors feed the Arduino, which drives LED, buzzer and servo outputs, in a repeating loop"><figcaption>Sense, decide, act — the loop behind every project in this course.</figcaption></figure>
+<h2 id="3-1-light-the-ldr">3.1 Light: the LDR</h2>
+<p>A <strong>light-dependent resistor</strong> (LDR) changes resistance with light: bright → low resistance, dark → high resistance. Pair it with a fixed 10 kΩ resistor as a <strong>voltage divider</strong>: 5V → LDR → a middle point wired to <strong>A1</strong> → 10 kΩ → GND. The middle voltage, read as 0–1023, now reports brightness.</p>
+<div class="codeblock"><pre><code>const int ldrPin = A1;
+const int ledPin = 8;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  int light = analogRead(ldrPin);
+  Serial.println(light);          // watch the numbers first!
+  if (light &lt; 400) {              // your threshold may differ
+    digitalWrite(ledPin, HIGH);   // dark: lamp on
+  } else {
+    digitalWrite(ledPin, LOW);
+  }
+  delay(100);
+}</code></pre></div>
+<div class="callout tip"><strong>Tip: </strong>Never copy a threshold blindly. Print the values in your room, cover the LDR with your hand, note both numbers, and choose a threshold halfway between them. That is calibration.</div>
+<h2 id="3-2-temperature-the-tmp36">3.2 Temperature: the TMP36</h2>
+<p>The TMP36 reports temperature as a voltage: 0.5 V at 0 °C, rising 10 mV per degree. Wire 5V and GND to its outer pins (check the flat side and your teacher’s diagram) and its middle pin to <strong>A2</strong>, then convert:</p>
+<div class="codeblock"><pre><code>void setup() {
+  Serial.begin(9600);
+}
+
+void loop() {
+  int raw = analogRead(A2);
+  float volts = raw * 5.0 / 1023.0;
+  float celsius = (volts - 0.5) * 100.0;   // TMP36 formula
+  Serial.print(celsius);
+  Serial.println(&quot; C&quot;);
+  delay(1000);
+}</code></pre></div>
+<p>Hold the sensor gently between two fingers and watch the reading climb towards body temperature. Expect roughly ±2 °C accuracy — good enough to learn with, not to run a hospital.</p>
+<h2 id="3-3-distance-the-hc-sr04">3.3 Distance: the HC-SR04 ultrasonic sensor</h2>
+<p>The HC-SR04 works like a bat: it shouts an ultrasonic <em>ping</em> from its <strong>Trig</strong> pin and times how long the echo takes to return to its <strong>Echo</strong> pin. Sound travels about 0.0343 cm per microsecond, and the ping makes a round trip, so distance = time × 0.0343 ÷ 2. Wire VCC → 5V, GND → GND, Trig → pin 7, Echo → pin 6.</p>
+<div class="codeblock"><pre><code>const int trigPin = 7;
+const int echoPin = 6;
+
+long readDistanceCm() {
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+  long duration = pulseIn(echoPin, HIGH, 30000);
+  if (duration == 0) return -1;          // no echo heard
+  return duration * 0.0343 / 2;          // cm
+}
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+}
+
+void loop() {
+  Serial.print(readDistanceCm());
+  Serial.println(&quot; cm&quot;);
+  delay(200);
+}</code></pre></div>
+<ul><li>Useful range is roughly <strong>2 cm to 400 cm</strong>. Too close or too far gives nonsense or no echo — the code above returns −1 then.</li>
+<li>Soft or angled surfaces swallow or deflect the ping. Flat and hard works best.</li>
+<li>Wait at least ~60 ms between pings so old echoes fade.</li></ul>
+<h2 id="3-4-choosing-a-sensor">3.4 Choosing a sensor</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>You want to detect…</strong></th><th scope="col"><strong>Sensor</strong></th><th scope="col"><strong>Reading</strong></th></tr></thead><tbody><tr><td>Darkness / brightness</td><td>LDR + 10 kΩ divider</td><td>analogRead 0–1023, threshold you calibrate</td></tr><tr><td>Temperature</td><td>TMP36</td><td>analogRead, converted to °C</td></tr><tr><td>Distance to an object</td><td>HC-SR04 ultrasonic</td><td>pulseIn time, converted to cm</td></tr><tr><td>A press / touch</td><td>Pushbutton</td><td>digitalRead HIGH/LOW</td></tr><tr><td>A dial position</td><td>Potentiometer</td><td>analogRead 0–1023</td></tr></tbody></table></div>
+<div class="pager"><a class="prev" href="04-exercises-inputs-and-outputs-1-6.html" rel="prev"><small>← Previous</small>Exercises: Inputs and Outputs (1–6)</a><a class="next" href="06-project-1-traffic-light.html" rel="next"><small>Next →</small>Project 1: Traffic Light</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

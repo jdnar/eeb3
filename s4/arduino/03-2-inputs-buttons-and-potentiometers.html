@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. Inputs: Buttons and Potentiometers — Arduino</title><meta name="description" content="Arduino — Electronics and Code — 2. Inputs: Buttons and Potentiometers"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S4 subjects</a><p class="course-name">Arduino — Electronics and Code</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-is-arduino-pins-and-safety.html"><span>1. What Is Arduino? Pins and Safety</span></a></li><li class="k-warmup"><a href="02-warm-up-1-blink.html"><span>Warm-up 1: Blink</span></a></li><li class="k-theory"><a href="03-2-inputs-buttons-and-potentiometers.html" class="active" aria-current="page"><span>2. Inputs: Buttons and Potentiometers</span></a></li><li class="k-exercises"><a href="04-exercises-inputs-and-outputs-1-6.html"><span>Exercises: Inputs and Outputs (1–6)</span></a></li><li class="k-theory"><a href="05-3-sensors-light-temperature-distance.html"><span>3. Sensors: Light, Temperature, Distance</span></a></li><li class="k-project"><a href="06-project-1-traffic-light.html"><span class="badge">Project</span><span>Project 1: Traffic Light</span></a></li><li class="k-theory"><a href="07-4-outputs-serial-monitor-and-timing.html"><span>4. Outputs, Serial Monitor and Timing</span></a></li><li class="k-project"><a href="08-project-2-distance-alarm.html"><span class="badge">Project</span><span>Project 2: Distance Meter with Warning Alarm</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. Inputs: Buttons and Potentiometers</h1>
+<p>Blinking is output. Now the board starts listening. A <strong>digital input</strong> answers yes or no; an <strong>analog input</strong> answers “how much?”</p>
+<figure class="diagram"><img src="images/digital-analog.svg" alt="A button giving LOW or HIGH, and a potentiometer dial giving values from 0 to 1023"><figcaption>Button: two possible answers. Potentiometer: 1024 possible answers.</figcaption></figure>
+<h2 id="2-1-digital-input-the-button">2.1 Digital input: the button</h2>
+<p>Wire a pushbutton between <strong>pin 2</strong> and <strong>GND</strong>. Then tell the pin to use its built-in pull-up resistor:</p>
+<div class="codeblock"><pre><code>const int buttonPin = 2;
+const int ledPin = 8;
+
+void setup() {
+  pinMode(buttonPin, INPUT_PULLUP);  // pressed = LOW
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  int pressed = digitalRead(buttonPin);
+  if (pressed == LOW) {
+    digitalWrite(ledPin, HIGH);
+  } else {
+    digitalWrite(ledPin, LOW);
+  }
+}</code></pre></div>
+<p>With <code>INPUT_PULLUP</code>, the pin rests at HIGH and the button pulls it to LOW when pressed — so <strong>pressed means LOW</strong>. It feels backwards at first, but it needs no extra resistor and gives a clean, reliable signal. Without a pull-up (or pull-down), an unconnected input “floats” and reads random values.</p>
+<div class="callout note"><strong>Note: </strong>Wire the LED with its 220 Ω resistor: pin 8 → resistor → LED long leg → LED short leg → GND.</div>
+<h2 id="2-2-analog-input-the-potentiometer">2.2 Analog input: the potentiometer</h2>
+<p>A <strong>potentiometer</strong> is a dial that shares voltage out in proportion to how far you turn it. Connect its two outer legs to <strong>5V</strong> and <strong>GND</strong>, and its middle leg to <strong>A0</strong>. Turning the dial sweeps the middle voltage from 0 V to 5 V, and <code>analogRead(A0)</code> reports it as <strong>0 to 1023</strong>.</p>
+<div class="codeblock"><pre><code>const int potPin = A0;
+const int ledPin = 9;        // ~ pin: PWM works here
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  int value = analogRead(potPin);          // 0..1023
+  int brightness = map(value, 0, 1023, 0, 255);
+  analogWrite(ledPin, brightness);
+  Serial.println(value);
+  delay(50);
+}</code></pre></div>
+<h2 id="2-3-pwm-faking-analog-output">2.3 PWM: faking analog output</h2>
+<p>Digital pins are only fully on or fully off — but pins marked <code>~</code> (3, 5, 6, 9, 10, 11) can switch on and off so fast that an LED looks dimmer or brighter. This is <strong>PWM</strong> (pulse-width modulation), controlled by <code>analogWrite(pin, value)</code> with a value from <strong>0 to 255</strong>.</p>
+<p>Notice the mismatch: analog input gives 0–1023, PWM output takes 0–255. The <code>map()</code> function rescales one range into another: <code>map(value, 0, 1023, 0, 255)</code>. You will use <code>map()</code> constantly.</p>
+<h2 id="2-4-the-serial-monitor-your-window">2.4 The Serial Monitor: your window into the board</h2>
+<p>The board has no screen, so it talks back through USB. <code>Serial.begin(9600)</code> in <code>setup()</code> starts the conversation; <code>Serial.println(value)</code> sends a value plus a new line. Open <strong>Tools → Serial Monitor</strong> and set it to <strong>9600 baud</strong> to match. Turn the potentiometer and watch the numbers sweep. Whenever a sensor confuses you, print its raw value first — guessing is slower than looking.</p>
+<div class="pager"><a class="prev" href="02-warm-up-1-blink.html" rel="prev"><small>← Previous</small>Warm-up 1: Blink</a><a class="next" href="04-exercises-inputs-and-outputs-1-6.html" rel="next"><small>Next →</small>Exercises: Inputs and Outputs (1–6)</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

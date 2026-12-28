@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project 2: Build a Classifier or Recommender — AI &amp; Data Science</title><meta name="description" content="AI &amp; Data Science — Learn from Data with Python — Project 2: Build a Classifier or Recommender"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">AI &amp; Data Science — Learn from Data with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-ai-and-machine-learning-are.html"><span>1. What AI and Machine Learning Are</span></a></li><li class="k-warmup"><a href="02-warm-up-1-spot-the-ai.html"><span>Warm-up 1: Spot the AI</span></a></li><li class="k-theory"><a href="03-2-data-datasets-and-exploring.html"><span>2. Data, Datasets and Exploring with Python</span></a></li><li class="k-exercises"><a href="04-exercises-data-1-6.html"><span>Exercises: Data and Exploring (1–6)</span></a></li><li class="k-theory"><a href="05-3-training-a-simple-classifier.html"><span>3. Training a Simple Classifier</span></a></li><li class="k-project"><a href="06-project-1-analyse-class-data.html"><span class="badge">Project</span><span>Project 1: Analyse Class Data</span></a></li><li class="k-theory"><a href="07-4-bias-ethics-and-generative-ai.html"><span>4. Bias, Ethics and Generative AI</span></a></li><li class="k-project"><a href="08-project-2-build-a-classifier.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 2: Build a Classifier or Recommender</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Project 2: Build a Classifier or Recommender</h1>
+<p>Build a small machine-learning system that predicts or recommends something, test it honestly, and write a short ethical reflection. Choose one of the two routes — both use only plain Python.</p>
+<h2 id="route-a">Route A — Predict with a learned threshold</h2>
+<p>Extend Chapter 3: collect or invent at least 12 labelled examples with one numeric feature (practice hours → ready, temperature → ice-cream day, pages read → finished the book…). Learn the threshold from the training examples, then test on at least 5 new labelled cases and report accuracy plus the false positives and false negatives.</p>
+<h2 id="route-b">Route B — Recommend with nearest neighbours</h2>
+<p>Recommend an activity from two features scored 1–10: energy and how social you feel. The model stores labelled examples and copies the label of the <strong>nearest</strong> one:</p>
+<div class="codeblock"><pre><code>training = [
+    # energy, social, activity
+    (2, 2, &quot;read a book&quot;),
+    (3, 3, &quot;read a book&quot;),
+    (8, 9, &quot;team game&quot;),
+    (9, 7, &quot;team game&quot;),
+    (6, 2, &quot;go for a run&quot;),
+    (7, 3, &quot;go for a run&quot;),
+]
+
+def recommend(energy, social):
+    best_label = None
+    best_distance = None
+    for e, s, label in training:
+        distance = abs(energy - e) + abs(social - s)
+        if best_distance is None or distance &lt; best_distance:
+            best_distance = distance
+            best_label = label
+    return best_label
+
+print(recommend(8, 8))   # team game
+print(recommend(2, 3))   # read a book</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Add at least 6 more training examples of your own, covering all your categories.</li><li>Test with 5 new cases where you know the “right” answer. Count how often the recommender agrees with you.</li><li>Try a case exactly between two categories. What does the model do, and is that sensible?</li></ul></div>
+<h2 id="either-route">Either route</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Separate <strong>training</strong> and <strong>test</strong> data. Report accuracy as “X correct out of Y”, not just a percentage.</li><li>Show one mistake your model makes and explain why it probably happened (too little data? overlapping categories? a missing feature?).</li><li>Improve one thing — more examples, a better feature, a different threshold — and re-test. Did it actually help?</li></ul></div>
+<h2 id="ethical-reflection">Ethical reflection (half a page)</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Who labelled your training data, and whose taste or judgement does the model therefore copy?</li><li>Who might this system work badly for, or exclude? What data is missing?</li><li>What personal data would a real version collect, and how would you protect it?</li><li>When should a human overrule your model? Give a concrete example.</li></ul></div>
+<h2 id="check">Check</h2>
+<div class="tasks"><strong>Checklist</strong><ul class="checklist"><li>The model learns from examples — the rule is not simply hand-written.</li><li>Test results are reported honestly, including mistakes.</li><li>The reflection names a real bias or privacy risk in <em>your</em> system, not just in AI in general.</li></ul></div>
+<div class="pager"><a class="prev" href="07-4-bias-ethics-and-generative-ai.html" rel="prev"><small>← Previous</small>4. Bias, Ethics and Generative AI</a><a class="next" href="09-summary.html" rel="next"><small>Next →</small>Summary</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

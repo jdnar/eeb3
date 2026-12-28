@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Neural network with data bars"><title>Neural network with data bars</title><rect x="8" y="8" width="224" height="224" rx="40" fill="#ede9fe"/>
+<g stroke="#7c3aed" stroke-width="5">
+<path d="M70 66 L120 48 L170 66 M70 66 L120 120 L170 66 M70 128 L120 120 L170 128 M70 128 L120 182 L170 128 M70 66 V128 M170 66 V128 M120 48 V120 M120 120 V182"/></g>
+<g fill="#ffffff" stroke="#6d28d9" stroke-width="6">
+<circle cx="70" cy="66" r="17"/><circle cx="70" cy="128" r="17"/>
+<circle cx="120" cy="48" r="17"/><circle cx="120" cy="120" r="19"/><circle cx="120" cy="182" r="17"/>
+<circle cx="170" cy="66" r="17"/><circle cx="170" cy="128" r="17"/></g>
+<circle cx="120" cy="120" r="8" fill="#f59e0b"/>
+<path d="M52 206 h136" stroke="#6d28d9" stroke-width="6" stroke-linecap="round"/></svg>

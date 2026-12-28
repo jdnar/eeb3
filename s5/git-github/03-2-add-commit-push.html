@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2. The Daily Flow: Add, Commit, Push — Git &amp; GitHub</title><meta name="description" content="Git &amp; GitHub — Version Control and Collaboration — 2. The Daily Flow: Add, Commit, Push"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">Git &amp; GitHub — Version Control and Collaboration</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-version-control-repositories-and-commits.html"><span>1. Version Control, Repositories and Commits</span></a></li><li class="k-warmup"><a href="02-warm-up-1-first-repository.html"><span>Warm-up 1: Your First Repository</span></a></li><li class="k-theory"><a href="03-2-add-commit-push.html" class="active" aria-current="page"><span>2. The Daily Flow: Add, Commit, Push</span></a></li><li class="k-exercises"><a href="04-exercises-daily-flow-1-6.html"><span>Exercises: The Daily Flow (1–6)</span></a></li><li class="k-theory"><a href="05-3-branches-and-merging.html"><span>3. Branches and Merging</span></a></li><li class="k-project"><a href="06-project-1-github-pages.html"><span class="badge">Project</span><span>Project 1: Publish a Personal Page on GitHub Pages</span></a></li><li class="k-theory"><a href="07-4-github-collaboration-and-good-practice.html"><span>4. GitHub Collaboration and Good Practice</span></a></li><li class="k-project"><a href="08-project-2-team-project.html"><span class="badge">Project</span><span>Project 2: A Team Project with Branches and Pull Requests</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>2. The Daily Flow: Add, Commit, Push</h1>
+<p>Almost everything in Git is one loop: edit files, <strong>add</strong> the changes you want, <strong>commit</strong> them as a snapshot, and <strong>push</strong> the snapshot to GitHub. Understanding the three places your work can be makes the loop obvious.</p>
+<figure class="diagram"><img src="images/workflow.svg" alt="Working folder to staging area with git add, to local repository with git commit, to GitHub with git push, and git pull returning"><figcaption>Add chooses, commit saves, push shares; pull brings teammates’ work back.</figcaption></figure>
+<h2 id="2-1-three-places">2.1 Three places</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Place</strong></th><th scope="col"><strong>What it holds</strong></th><th scope="col"><strong>How work gets there</strong></th></tr></thead><tbody><tr><td><strong>Working folder</strong></td><td>The files you see and edit</td><td>You type in your editor</td></tr><tr><td><strong>Staging area</strong></td><td>Changes chosen for the next commit</td><td><code>git add file</code> (or <code>git add .</code> for everything)</td></tr><tr><td><strong>Local repository</strong></td><td>All committed snapshots (in <code>.git</code>)</td><td><code>git commit -m "message"</code></td></tr><tr><td><strong>Remote (GitHub)</strong></td><td>The shared copy of the repository</td><td><code>git push</code> sends; <code>git pull</code> receives</td></tr></tbody></table></div>
+<p>The staging area is the part beginners find strange, and it is genuinely useful: you can edit three files but commit only one finished change, keeping each commit small and meaningful.</p>
+<h2 id="2-2-the-daily-loop">2.2 The daily loop</h2>
+<div class="codeblock"><pre><code>git status                       # 1. Where am I? What changed?
+git diff                         # 2. Review the exact changes
+git add index.html style.css     # 3. Stage the finished change
+git commit -m &quot;Add home page layout&quot;   # 4. Snapshot it
+git push                         # 5. Share it on GitHub</code></pre></div>
+<ul><li><code>git diff</code> shows unstaged changes; <code>git diff --staged</code> shows what is about to be committed.</li>
+<li>Staged something by mistake? <code>git restore --staged file</code> unstages it without touching your edits.</li>
+<li>Want to throw away edits to a file completely? <code>git restore file</code> returns it to the last commit. Careful: uncommitted work is gone for good.</li></ul>
+<h2 id="2-3-connecting-to-github">2.3 Connecting to GitHub</h2>
+<p>A <strong>remote</strong> is a named address for another copy of your repo; by convention the main one is called <code>origin</code>. Create an empty repository on GitHub first (no README, to avoid a clash), then connect and push:</p>
+<div class="codeblock"><pre><code>git remote add origin https://github.com/USERNAME/REPO.git
+git branch -M main          # make sure your branch is called main
+git push -u origin main     # first push: -u remembers the pairing
+
+# From now on, plain commands are enough:
+git push
+git pull</code></pre></div>
+<p>Going the other way — starting from a repo that already exists on GitHub — is <strong>cloning</strong>:</p>
+<div class="codeblock"><pre><code>git clone https://github.com/USERNAME/REPO.git
+cd REPO
+git log --oneline</code></pre></div>
+<div class="callout note"><strong>Note: </strong>Pushing asks you to sign in to GitHub (browser or token, depending on setup). That is normal — but it should be <em>your</em> account, on a computer you trust. Never type your password into a random website that claims to be GitHub.</div>
+<h2 id="2-4-pull-before-you-work">2.4 Pull before you work</h2>
+<p>If a teammate pushed while you were away, your copy is behind. <code>git pull</code> downloads their commits and merges them into yours. Make it a ritual: <strong>pull at the start, push at the end</strong>, and most “Git problems” never happen.</p>
+<div class="pager"><a class="prev" href="02-warm-up-1-first-repository.html" rel="prev"><small>← Previous</small>Warm-up 1: Your First Repository</a><a class="next" href="04-exercises-daily-flow-1-6.html" rel="next"><small>Next →</small>Exercises: The Daily Flow (1–6)</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

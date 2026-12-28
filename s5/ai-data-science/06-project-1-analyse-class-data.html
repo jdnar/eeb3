@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project 1: Analyse Class Data — AI &amp; Data Science</title><meta name="description" content="AI &amp; Data Science — Learn from Data with Python — Project 1: Analyse Class Data"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">← S5 subjects</a><p class="course-name">AI &amp; Data Science — Learn from Data with Python</p><ol><li class="k-theory"><a href="index.html"><span>Start here</span></a></li><li class="k-theory"><a href="01-1-what-ai-and-machine-learning-are.html"><span>1. What AI and Machine Learning Are</span></a></li><li class="k-warmup"><a href="02-warm-up-1-spot-the-ai.html"><span>Warm-up 1: Spot the AI</span></a></li><li class="k-theory"><a href="03-2-data-datasets-and-exploring.html"><span>2. Data, Datasets and Exploring with Python</span></a></li><li class="k-exercises"><a href="04-exercises-data-1-6.html"><span>Exercises: Data and Exploring (1–6)</span></a></li><li class="k-theory"><a href="05-3-training-a-simple-classifier.html"><span>3. Training a Simple Classifier</span></a></li><li class="k-project"><a href="06-project-1-analyse-class-data.html" class="active" aria-current="page"><span class="badge">Project</span><span>Project 1: Analyse Class Data</span></a></li><li class="k-theory"><a href="07-4-bias-ethics-and-generative-ai.html"><span>4. Bias, Ethics and Generative AI</span></a></li><li class="k-project"><a href="08-project-2-build-a-classifier.html"><span class="badge">Project</span><span>Project 2: Build a Classifier or Recommender</span></a></li><li class="k-summary"><a href="09-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Project 1: Analyse Class Data</h1>
+<p>Become data scientists for your own class: design a short anonymous survey, clean the answers, explore them with Python, and present one honest chart with a conclusion — and its limitations.</p>
+<h2 id="plan">Plan</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Choose <strong>one question</strong> with countable answers, e.g. “How do you travel to school?”, “How many hours of sport per week?” or “Favourite subject?”. Nothing sensitive, nothing that identifies anyone.</li><li>Write down, before collecting: what you expect to find, and what could make the data biased (only asking friends, asking at lunch, leading wording).</li><li>Decide the exact answer categories in advance so counting is easy.</li></ul></div>
+<h2 id="collect-and-clean">Collect and clean</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Collect answers anonymously (paper slips or a form with no names). Aim for at least 15 responses.</li><li>Type the answers into Python as a list. Keep the raw list unchanged — clean into a <em>new</em> list so you can always show your working.</li><li>Clean: fix capitals/spaces, convert numbers stored as text, decide what to do with blanks or impossible values — and note every decision.</li></ul></div>
+<h2 id="analyse">Analyse</h2>
+<p>Starter code — adapt it to your question:</p>
+<div class="codeblock"><pre><code>answers = [&quot;Bus&quot;, &quot;walk&quot;, &quot;Bus&quot;, &quot;bike&quot;, &quot;Walk&quot;, &quot;bus&quot;, &quot;&quot;, &quot;Bike&quot;]
+
+clean = []
+for answer in answers:
+    answer = answer.strip().title()
+    if answer != &quot;&quot;:
+        clean.append(answer)
+
+counts = {}
+for answer in clean:
+    counts[answer] = counts.get(answer, 0) + 1
+
+for label, count in counts.items():
+    percent = round(100 * count / len(clean))
+    print(label.ljust(8), &quot;#&quot; * count, count, f&quot;({percent}%)&quot;)
+
+print(&quot;responses used:&quot;, len(clean), &quot;of&quot;, len(answers))</code></pre></div>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Print counts, percentages and a text bar chart. If your data is numeric, also print mean, median and range.</li><li>Check: do the percentages add up to about 100? Does the chart match the raw slips?</li></ul></div>
+<h2 id="present">Present</h2>
+<div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>One chart (text chart copied neatly, or redrawn), one conclusion sentence, and one limitation sentence (“We only asked our class, so this may not describe the whole school”).</li><li>State your sample size and one cleaning decision out loud. That is what honest data science sounds like.</li></ul></div>
+<h2 id="check">Check</h2>
+<div class="tasks"><strong>Checklist</strong><ul class="checklist"><li>No names or sensitive data anywhere in the project.</li><li>Raw data preserved; cleaning steps written down.</li><li>Chart, counts and percentages agree with each other.</li><li>Conclusion does not claim more than the data supports.</li></ul></div>
+<div class="pager"><a class="prev" href="05-3-training-a-simple-classifier.html" rel="prev"><small>← Previous</small>3. Training a Simple Classifier</a><a class="next" href="07-4-bias-ethics-and-generative-ai.html" rel="next"><small>Next →</small>4. Bias, Ethics and Generative AI</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
