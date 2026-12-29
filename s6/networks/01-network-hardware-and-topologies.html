@@ -42,4 +42,27 @@
   <div class="quiz-explain" hidden><strong>Explanation:</strong> Fixed machines belong on wired Ethernet (RJ45): fast, stable, no shared airtime. A headset is a short-range, low-power device — exactly what Bluetooth is for. WLAN would work for the PCs but is shared and weaker through walls; infrared needs line of sight.</div>
 </div>
 <!-- ict-syllabus-check:end -->
+<!-- ict-syllabus-check2:start -->
+<h2>The other topologies: tree, line and fully connected</h2>
+<p>Star, bus, ring and mesh are not the whole list. Three more named topologies complete the set you should be able to recognise and compare:</p>
+<figure class="diagram"><img src="images/more-topologies.svg" alt="Tree topology, line topology, fully connected topology, and choosing by cost and failure"><figcaption>Three more shapes a network can take.</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Topology</strong></th><th scope="col"><strong>Shape</strong></th><th scope="col"><strong>Strengths and weaknesses</strong></th></tr></thead><tbody>
+<tr><td><strong>Tree</strong></td><td>Stars joined in a hierarchy: a core switch feeds floor switches, which feed classroom switches</td><td>Scales to a whole school and is easy to extend; a failed branch switch cuts off everything below it. This is how most school and company LANs are really built</td></tr>
+<tr><td><strong>Line</strong></td><td>Devices in a chain, each linked only to its neighbours, with two ends</td><td>Cheapest possible wiring; one break or one switched-off device splits the chain, and the ends are far apart in hops</td></tr>
+<tr><td><strong>Fully connected</strong></td><td>Every device has a direct link to every other device</td><td>Fastest and most fault-tolerant — no single failure disconnects anyone — but the number of cables grows with the square of the devices, so it is only realistic for a few critical machines</td></tr>
+</tbody></table></div>
+<p>Choosing a topology is choosing a trade-off between cable cost, speed and what happens when something fails. Real networks mix them: a tree of stars in the building, a mesh between core switches, a fully connected pair of servers.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A school LAN has a core switch feeding one switch per floor, and each floor switch feeds the classroom sockets. Which topology is this?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Line, because the floors are stacked</button>
+    <button type="button" class="quiz-opt" data-correct="true">Tree, because stars are joined in a hierarchy</button>
+    <button type="button" class="quiz-opt">Fully connected, because every classroom can reach the core</button>
+    <button type="button" class="quiz-opt">Ring, because traffic returns to the core</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Stars joined in a hierarchy — core, floors, classrooms — form a tree. It is not fully connected (classrooms have no direct links to each other) and not a line or ring (there is a branching hierarchy, not a chain or loop).</div>
+</div>
+<!-- ict-syllabus-check2:end -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-hardware-and-topologies.html" rel="next"><small>Next →</small>Exercises: Hardware and Topologies</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -17667,6 +17667,23 @@ window.EEB3_EXAM_BANK = [
   "index": 0
  },
  {
+  "question": "A school LAN has a core switch feeding one switch per floor, and each floor switch feeds the classroom sockets. Which topology is this?",
+  "options": [
+   "Line, because the floors are stacked",
+   "Tree, because stars are joined in a hierarchy",
+   "Fully connected, because every classroom can reach the core",
+   "Ring, because traffic returns to the core"
+  ],
+  "correct": 1,
+  "explanation": "Stars joined in a hierarchy — core, floors, classrooms — form a tree. It is not fully connected (classrooms have no direct links to each other) and not a line or ring (there is a branching hierarchy, not a chain or loop).",
+  "subject": "Networks",
+  "subjectKey": "s6/networks",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/networks/01-network-hardware-and-topologies.html",
+  "index": 1
+ },
+ {
   "question": "A classroom of 30 PCs all cable back to one switch in the cabinet. Which topology is this?",
   "options": [
    "Bus",
@@ -17886,6 +17903,23 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s6/oop/01-programming-paradigms-classes-and-objects.html",
   "index": 0
+ },
+ {
+  "question": "A <code>BankAccount</code> class keeps <code>balance</code> private and only allows changes through <code>deposit()</code> and <code>withdraw()</code>, which reject negative amounts. Which principle is this?",
+  "options": [
+   "Inheritance, because the account inherits the balance",
+   "Recursion, because the methods call themselves",
+   "Information hiding, because the internal data is hidden behind methods",
+   "A fully connected topology of methods"
+  ],
+  "correct": 2,
+  "explanation": "Hiding internal data behind methods that enforce the rules is information hiding, the principle behind encapsulation. Nothing is inherited and nothing calls itself here.",
+  "subject": "Object-Oriented Programming",
+  "subjectKey": "s6/oop",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/oop/01-programming-paradigms-classes-and-objects.html",
+  "index": 1
  },
  {
   "question": "What is the difference between a class and an object?",
@@ -19585,6 +19619,40 @@ window.EEB3_EXAM_BANK = [
   "year": "S7",
   "lang": "en",
   "page": "s7/advanced-spreadsheets/05-modelling-and-what-if.html",
+  "index": 0
+ },
+ {
+  "question": "In economics, a class models a school shop: fixed costs, cost per item and selling price are inputs, and they use Goal Seek to find how many items must be sold for profit to be zero. What are they doing?",
+  "options": [
+   "Formatting cells so the sheet looks professional",
+   "Using the spreadsheet for problem solving: a break-even model they can interrogate",
+   "Creating a pivot table of past sales",
+   "Recording a macro to print the sheet"
+  ],
+  "correct": 1,
+  "explanation": "Building a model with separated inputs and asking it a what-if question (break-even via Goal Seek) is spreadsheet problem solving, here in economics. No pivot table, macro or mere formatting is involved.",
+  "subject": "Advanced Spreadsheets",
+  "subjectKey": "s7/advanced-spreadsheets",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/advanced-spreadsheets/05-modelling-and-what-if.html",
+  "index": 1
+ },
+ {
+  "question": "A student models a new school library and renders one photorealistic image of the reading room for the architects. Which half of computer graphics is this?",
+  "options": [
+   "Animated 3D graphics, because the model can be moved",
+   "Static 3D graphics, as in architectural design",
+   "Multimedia, because it is a picture",
+   "Advanced web design, because the image will be published"
+  ],
+  "correct": 1,
+  "explanation": "One rendered image of a building is static 3D graphics, with architectural design as the classic example. It becomes animated 3D only when frames over time — movement and timing — are the product.",
+  "subject": "Computer Graphics 3D",
+  "subjectKey": "s7/computer-graphics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/computer-graphics/01-modelling-and-topology.html",
   "index": 0
  },
  {
