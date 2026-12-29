@@ -16,4 +16,74 @@
 <li>Never commit secrets or private data — history remembers. Use <code>.gitignore</code>.</li>
 <li>Never share passwords; invite collaborators instead.</li>
 <li>Conflicts are normal: edit out the markers, add, commit, move on.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-team-project.html" rel="prev"><small>← Previous</small>Project 2: A Team Project with Branches and Pull Requests</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> How do you create a branch called <code>feature/contact</code> and move onto it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>git switch -c feature/contact</code></button>
+    <button type="button" class="quiz-opt"><code>git branch -d feature/contact</code></button>
+    <button type="button" class="quiz-opt"><code>git merge feature/contact</code></button>
+    <button type="button" class="quiz-opt"><code>git clone feature/contact</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> While you are on a branch, commits belong to that branch only; main stays working.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A merge conflict marks a file with <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</code> and <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>. How do you resolve it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Delete the whole file and pull again</button>
+    <button type="button" class="quiz-opt">Push harder until GitHub accepts it</button>
+    <button type="button" class="quiz-opt">Rename the branch and merge again</button>
+    <button type="button" class="quiz-opt" data-correct="true">Edit the file to the version you want, delete the marker lines, then add and commit</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Conflicts happen when both branches changed the same lines differently; they are normal, not a disaster.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does a pull request ask for?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Permission to download the repository</button>
+    <button type="button" class="quiz-opt" data-correct="true">“Here is my branch — please review it and merge it into main”</button>
+    <button type="button" class="quiz-opt">A request to delete a branch</button>
+    <button type="button" class="quiz-opt">Help installing Git</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> It shows every changed line, teammates comment or approve, and pushing more commits updates it.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Writing <code>Fixes #3</code> in a pull request description does what?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Deletes branch number 3</button>
+    <button type="button" class="quiz-opt" data-correct="true">Closes issue 3 automatically when the pull request merges</button>
+    <button type="button" class="quiz-opt">Runs the tests three times</button>
+    <button type="button" class="quiz-opt">Assigns the issue to three people</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Issues plan the work; linking them to pull requests keeps the project tidy.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A password was committed and pushed, then the file was deleted. Is the secret safe now?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">No — it remains in the history; tell your teacher and change/revoke the password or token</button>
+    <button type="button" class="quiz-opt">Yes — deleting the file deletes it everywhere</button>
+    <button type="button" class="quiz-opt">Yes, if you also add it to .gitignore</button>
+    <button type="button" class="quiz-opt">Yes, after the next push</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> .gitignore only prevents future tracking. History remembers, so the secret itself must be changed.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> What is the difference between <code>git clone</code> and <code>git remote add origin</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Clone uploads; remote add downloads</button>
+    <button type="button" class="quiz-opt">They do exactly the same thing</button>
+    <button type="button" class="quiz-opt">Remote add creates a branch called origin</button>
+    <button type="button" class="quiz-opt" data-correct="true">Clone copies an existing GitHub repo down; remote add connects your local repo to a GitHub address</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> First push after connecting: <code>git branch -M main</code> then <code>git push -u origin main</code>.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="08-project-2-team-project.html" rel="prev"><small>← Previous</small>Project 2: A Team Project with Branches and Pull Requests</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

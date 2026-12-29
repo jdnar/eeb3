@@ -14,4 +14,74 @@
 
 <div class="tablewrap"><table><thead><tr><th scope="col"><strong>Function / clause</strong></th><th scope="col"><strong>Purpose</strong></th></tr></thead><tbody><tr><td><code>COUNT()</code></td><td>Counts the number of rows</td></tr><tr><td><code>SUM()</code></td><td>Sum of the values in a column</td></tr><tr><td><code>MAX()</code> / <code>MIN()</code></td><td>Largest / smallest value</td></tr><tr><td><code>AVG()</code></td><td>Average of the values in a column</td></tr><tr><td><code>ROUND()</code></td><td>Rounds the values in a column</td></tr><tr><td><code>GROUP BY</code></td><td>Used with aggregate functions to combine data from one or more columns</td></tr><tr><td><code>HAVING</code></td><td>Limits the results of a query based on an aggregate property</td></tr></tbody></table></div>
 <h2 id="multiple-tables">Multiple tables</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Concept</strong></th><th scope="col"><strong>Meaning</strong></th></tr></thead><tbody><tr><td><code>JOIN</code></td><td>Combines rows from different tables when the join condition is true</td></tr><tr><td><code>LEFT JOIN</code></td><td>Returns every row of the left table; where the condition is not met, <code>NULL</code> fills the right table&#x27;s columns</td></tr><tr><td>Primary key</td><td>A column that serves as a unique identifier for the rows of a table</td></tr><tr><td>Foreign key</td><td>A column that contains the primary key of another table</td></tr><tr><td><code>CROSS JOIN</code></td><td>Combines all rows of one table with all rows of another</td></tr><tr><td><code>UNION</code></td><td>Stacks one dataset on top of another</td></tr><tr><td><code>WITH</code></td><td>Defines one or more temporary tables that can be used in the final query</td></tr></tbody></table></div><div class="pager"><a class="prev" href="18-project-7-lyft.html" rel="prev"><small>← Previous</small>Project 7: Lyft</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Concept</strong></th><th scope="col"><strong>Meaning</strong></th></tr></thead><tbody><tr><td><code>JOIN</code></td><td>Combines rows from different tables when the join condition is true</td></tr><tr><td><code>LEFT JOIN</code></td><td>Returns every row of the left table; where the condition is not met, <code>NULL</code> fills the right table&#x27;s columns</td></tr><tr><td>Primary key</td><td>A column that serves as a unique identifier for the rows of a table</td></tr><tr><td>Foreign key</td><td>A column that contains the primary key of another table</td></tr><tr><td><code>CROSS JOIN</code></td><td>Combines all rows of one table with all rows of another</td></tr><tr><td><code>UNION</code></td><td>Stacks one dataset on top of another</td></tr><tr><td><code>WITH</code></td><td>Defines one or more temporary tables that can be used in the final query</td></tr></tbody></table></div><!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does a <code>JOIN</code> do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Stacks one dataset on top of another</button>
+    <button type="button" class="quiz-opt" data-correct="true">Combines rows from different tables when the join condition is true</button>
+    <button type="button" class="quiz-opt">Deletes duplicate rows from both tables</button>
+    <button type="button" class="quiz-opt">Renames a table for the query</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Stacking datasets is UNION; WITH defines temporary tables for the final query.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> In a <code>LEFT JOIN</code> of customers to orders, a customer with no orders appears how?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The customer disappears from the result</button>
+    <button type="button" class="quiz-opt">The customer appears once per order in the whole table</button>
+    <button type="button" class="quiz-opt">The query fails</button>
+    <button type="button" class="quiz-opt" data-correct="true">The customer row is kept, with NULL filling the order columns</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> LEFT JOIN returns every row of the left table, matched or not.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What is the difference between a primary key and a foreign key?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Primary keys are text; foreign keys are numbers</button>
+    <button type="button" class="quiz-opt">A foreign key must be unique in its table</button>
+    <button type="button" class="quiz-opt" data-correct="true">A primary key uniquely identifies rows in its table; a foreign key holds another table's primary key</button>
+    <button type="button" class="quiz-opt">They are two names for the same column</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Constraints like PRIMARY KEY, UNIQUE, NOT NULL and DEFAULT control how a column may be used.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Which query shows the 5 highest-rated movies, best first?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>SELECT title FROM movies LIMIT 5 ORDER BY rating;</code></button>
+    <button type="button" class="quiz-opt"><code>SELECT MAX(rating) FROM movies LIMIT 5;</code></button>
+    <button type="button" class="quiz-opt"><code>SELECT title FROM movies WHERE rating &gt; 5;</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>SELECT title FROM movies ORDER BY rating DESC LIMIT 5;</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> ORDER BY sorts the rows and LIMIT keeps only the first ones.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> What does <code>CASE</code> do in a query?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Creates different outputs depending on conditions, like “expensive” or “cheap”</button>
+    <button type="button" class="quiz-opt">Changes the capitalisation of text</button>
+    <button type="button" class="quiz-opt">Opens a transaction</button>
+    <button type="button" class="quiz-opt">Filters rows like WHERE</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> CASE builds a new value per row from conditions you specify.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> A <code>CROSS JOIN</code> of 4 pants and 3 shirts returns how many rows?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">12 — every row of one table combined with every row of the other</button>
+    <button type="button" class="quiz-opt">7 — the rows of both tables added</button>
+    <button type="button" class="quiz-opt">4 — only matched pairs</button>
+    <button type="button" class="quiz-opt">1 — a single combined row</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> CROSS JOIN is the full combination; a normal JOIN keeps only rows where the condition is true.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="18-project-7-lyft.html" rel="prev"><small>← Previous</small>Project 7: Lyft</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

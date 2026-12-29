@@ -25,4 +25,74 @@
 <li>textContent for internet data, encodeURIComponent for user input.</li>
 <li>Never publish keys; respect rate limits; cache instead of refetching.</li>
 <li>Credit your sources and respect their licences.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-mini-data-dashboard.html" rel="prev"><small>← Previous</small>Project 2: Mini Data Dashboard</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Why display API data with <code>textContent</code> and never <code>innerHTML</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">textContent is faster to type</button>
+    <button type="button" class="quiz-opt">innerHTML only works for numbers</button>
+    <button type="button" class="quiz-opt">textContent automatically translates the data</button>
+    <button type="button" class="quiz-opt" data-correct="true">innerHTML would let a malicious or compromised API inject markup or script into your page</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Internet data is untrusted: show it as plain text.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A user types a country name with spaces and accents, which you put in a URL. What must you do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Remove all vowels from the name</button>
+    <button type="button" class="quiz-opt">Put the name in double quotes inside the URL</button>
+    <button type="button" class="quiz-opt" data-correct="true">Encode it with <code>encodeURIComponent(name)</code> so it cannot break or hijack the URL</button>
+    <button type="button" class="quiz-opt">Send it as a POST instead</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> User input must be encoded before it goes into a URL.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> You accidentally published your API key on GitHub. What is the correct reaction?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Delete the file and say nothing</button>
+    <button type="button" class="quiz-opt" data-correct="true">Revoke/regenerate the key immediately — deleting the file is not enough, history remembers</button>
+    <button type="button" class="quiz-opt">Rename the repository</button>
+    <button type="button" class="quiz-opt">Wait: bots never scan public code</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Bots scan public code for keys within minutes, and a stolen key can run up bills in your name.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Your app refetches the same data on every click and starts getting 429 responses. What is the fix?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Add a second API key and alternate requests</button>
+    <button type="button" class="quiz-opt" data-correct="true">Fetch once, cache and reuse the data; respect the rate limit instead of hammering the API</button>
+    <button type="button" class="quiz-opt">Put the fetch in a tighter loop so it finishes sooner</button>
+    <button type="button" class="quiz-opt">Ignore 429 — it means the data is ready</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Rate limits cap requests per minute or day; repeated abuse gets your key or IP blocked.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> You reuse a dataset under a CC BY licence in your project. What must you do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Credit the source — use and modify is allowed, even commercially, with attribution</button>
+    <button type="button" class="quiz-opt">Nothing at all, not even credit</button>
+    <button type="button" class="quiz-opt">Share your version under the same licence</button>
+    <button type="button" class="quiz-opt">Pay the publisher for every visitor</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> CC0 needs nothing, CC BY needs credit, CC BY-SA also needs share-alike. Put the credit on your page.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> In Python, what are <code>timeout=10</code> and <code>raise_for_status()</code> for?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Retry the request 10 times, then print the status</button>
+    <button type="button" class="quiz-opt">Limit the response to 10 items and sort it</button>
+    <button type="button" class="quiz-opt">They convert JSON into dictionaries</button>
+    <button type="button" class="quiz-opt" data-correct="true">Never wait forever for a server, and raise an error if the status is not 2xx</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> They are the Python twins of the JavaScript pattern: check the status, parse JSON, handle errors.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="08-project-2-mini-data-dashboard.html" rel="prev"><small>← Previous</small>Project 2: Mini Data Dashboard</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

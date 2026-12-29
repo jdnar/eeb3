@@ -56,11 +56,48 @@
 <h2 id="common-mistakes-to-avoid">Common mistakes to avoid</h2>
 <ul><li>A tag that is <strong>not closed</strong>, or tags that cross each other.</li><li>Forgetting the quotes of an attribute value or the <code>alt</code> of an image.</li><li>Wrong <strong>path</strong> in <code>href</code> or <code>src</code> (check the folder and the upper/lower case).</li><li>Forgetting the <strong>semicolon</strong> at the end of a CSS declaration, or a closing <code>}</code>.</li><li>Writing <code>class</code> selectors without the dot (<code>.</code>) or <code>id</code> selectors without the hash (<code>#</code>).</li><li>Modifying the CSS and forgetting to <strong>save and refresh</strong> the page.</li></ul>
 <div class="callout note"><strong>Note:</strong> Next: <strong>S5</strong> teaches you forms, the box model and the layout of a page.</div>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is the best way to style a whole website?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Inline <code>style</code> attributes on every element</button>
+    <button type="button" class="quiz-opt">A <code>&lt;style&gt;</code> block copied into each page</button>
+    <button type="button" class="quiz-opt" data-correct="true">One external <code>style.css</code> file linked from the head of every page</button>
+    <button type="button" class="quiz-opt">Choosing colours separately in each HTML file</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> External CSS separates content from appearance: change one file and the whole site follows.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> In <code>rgba(0, 0, 0, 0.5)</code>, what does the last number mean?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The amount of blue, out of 5</button>
+    <button type="button" class="quiz-opt">The size of the text</button>
+    <button type="button" class="quiz-opt" data-correct="true">The opacity: 0.5 is half-transparent black</button>
+    <button type="button" class="quiz-opt">A darker shade of black</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> RGB values run 0–255; the alpha in rgba() runs 0 (invisible) to 1 (solid). Hex like #2e75b6 is the same idea.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Your CSS change has no effect on the page. Which checklist does the course suggest?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Did you save both files and refresh? Is the selector right (dot for class, # for id)? Is every declaration closed with ; and }?</button>
+    <button type="button" class="quiz-opt">Restart the computer and reinstall the browser</button>
+    <button type="button" class="quiz-opt">Rename the HTML file to index.html</button>
+    <button type="button" class="quiz-opt">Add more colours until something changes</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Most “CSS does nothing” cases are an unsaved file, a wrong selector, or a missing semicolon or brace.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="16-css-project-2-colors-and-text-for-your-website.html" rel="prev"><small>← Previous</small>Project 2: Colors and Text for Your Website</a><span class="gap"></span></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

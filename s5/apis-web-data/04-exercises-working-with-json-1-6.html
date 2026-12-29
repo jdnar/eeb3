@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — User input, safely</h2>
 <p>Add a text input and button: the user types a country (or city/currency), you fetch with <code>encodeURIComponent</code> and display the result. Test with “United Kingdom”, with an empty input, and with a country that does not exist. All three must behave sensibly.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>All six exercises run; failures show friendly messages, never a blank page or a console-only error.</li><li>You can explain why fetch needs the response.ok check.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-fetch-a-public-api-with-javascript.html" rel="prev"><small>← Previous</small>2. Fetch a Public API with JavaScript</a><a class="next" href="05-3-keys-limits-and-errors.html" rel="next"><small>Next →</small>3. Keys, Limits and Errors</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> In <code>GET https://api.example.com/jokes?lang=en</code>, what is <code>?lang=en</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The endpoint — the item on the menu</button>
+    <button type="button" class="quiz-opt">The method — “give me data”</button>
+    <button type="button" class="quiz-opt" data-correct="true">Query parameters — options that refine the request, after the ?</button>
+    <button type="button" class="quiz-opt">The status code of the response</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A request is method + base URL + endpoint + query parameters. The documentation is the menu: read it.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which HTTP method asks a server to give you data, and which sends new data?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">GET gives data; POST sends data</button>
+    <button type="button" class="quiz-opt">POST gives data; GET sends data</button>
+    <button type="button" class="quiz-opt">DELETE gives data; PUT sends data</button>
+    <button type="button" class="quiz-opt">Both GET and POST only receive data</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> GET is the only method this course needs; PUT/PATCH update and DELETE removes.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> An API answers 404, then later 429, then 500. What do they mean?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">All three mean the server is offline</button>
+    <button type="button" class="quiz-opt">404 success, 429 not found, 500 too many requests</button>
+    <button type="button" class="quiz-opt" data-correct="true">404 not found (your request), 429 too many requests (slow down), 500 their server broke</button>
+    <button type="button" class="quiz-opt">They are the size of the response in bytes</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> 2xx success, 4xx your request was wrong, 5xx their server broke.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Which of these is valid JSON?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>{'id': 42, 'ok': True}</code></button>
+    <button type="button" class="quiz-opt"><code>{"id": "42", ok: "true"}</code></button>
+    <button type="button" class="quiz-opt"><code>[id=42, ok=true]</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>{"id": 42, "ok": true, "note": null}</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> JSON uses double-quoted keys and strings; numbers, booleans and null have no quotes.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Why does the fetch pattern contain two <code>await</code>s?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The first sends the request twice for safety</button>
+    <button type="button" class="quiz-opt" data-correct="true">One waits for the response, the second waits while the JSON body is read and parsed</button>
+    <button type="button" class="quiz-opt">One is for GET and one is for POST</button>
+    <button type="button" class="quiz-opt">JavaScript requires every await to be duplicated</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>await fetch(url)</code> then <code>await response.json()</code> — network requests take time, so the function pauses.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Your page shows nothing when the API returns 404, and no error appears. What is the classic beginner bug?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">fetch only rejects on network failure — a 404 still “succeeds”, so you must check <code>response.ok</code></button>
+    <button type="button" class="quiz-opt">The URL needs a trailing slash</button>
+    <button type="button" class="quiz-opt">JSON cannot represent an error</button>
+    <button type="button" class="quiz-opt">The browser blocked the request because of the status code</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Check <code>if (!response.ok) throw …</code> inside try/catch, and show a friendly message plus a Loading state.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="03-2-fetch-a-public-api-with-javascript.html" rel="prev"><small>← Previous</small>2. Fetch a Public API with JavaScript</a><a class="next" href="05-3-keys-limits-and-errors.html" rel="next"><small>Next →</small>3. Keys, Limits and Errors</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

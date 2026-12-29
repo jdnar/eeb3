@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Trace your sketch</h2>
 <p>Sketch a simple object on paper (mug, leaf, shoe, fish). Photograph or scan it, place it on a locked layer at 40% opacity, and trace it with shapes and the pen on a layer above. Hide the sketch: does your vector stand on its own?</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>For the heart, write down your final node count and what you deleted to get there.</li><li>Export the crescent as a PNG at 512 × 512 and zoom right in. Sharp? That is the point.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-nodes-and-the-bezier-pen.html" rel="prev"><small>← Previous</small>2. Nodes and the Bézier Pen</a><a class="next" href="05-3-layers-colour-and-type.html" rel="next"><small>Next →</small>3. Layers, Colour and Type</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A logo must print crisply on a pen and on a poster. Which kind of image do you choose?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Raster — pixels get sharper when enlarged</button>
+    <button type="button" class="quiz-opt">JPG — compression keeps edges crisp</button>
+    <button type="button" class="quiz-opt">A screenshot of the logo at small size</button>
+    <button type="button" class="quiz-opt" data-correct="true">Vector — shapes described by maths stay sharp at any size</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Vectors scale forever without losing quality; raster images get blocky or blurry when enlarged.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A shape has a red fill and no visible outline. What is the most likely explanation?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The shape is not selected</button>
+    <button type="button" class="quiz-opt">The file was exported as PNG</button>
+    <button type="button" class="quiz-opt" data-correct="true">Fill and stroke are independent — the stroke colour is set to none</button>
+    <button type="button" class="quiz-opt">The shape has too many nodes</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Each shape has its own fill and stroke, each with its own colour; either can be set to none.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does snapping do in a vector editor?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Deletes nodes you do not need</button>
+    <button type="button" class="quiz-opt">Converts text into paths</button>
+    <button type="button" class="quiz-opt">Exports the drawing as SVG</button>
+    <button type="button" class="quiz-opt" data-correct="true">Makes edges click together exactly when you move objects</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Snapping (the magnet icon) aligns things precisely and instantly makes work look more professional.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> You need a sharp star point on a path. Which node type do you use?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A smooth node — handles stay in a straight line</button>
+    <button type="button" class="quiz-opt">A symmetric node — handles are equal and opposite</button>
+    <button type="button" class="quiz-opt">No node: star points cannot be edited</button>
+    <button type="button" class="quiz-opt" data-correct="true">A corner node — its handles move independently, so direction can change suddenly</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Corner = sharp, smooth = flowing curve, symmetric = perfectly balanced curve.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Your Bézier curve looks wobbly. What does the course suggest first?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Add more nodes so you control every wiggle</button>
+    <button type="button" class="quiz-opt">Convert the path to a raster image</button>
+    <button type="button" class="quiz-opt" data-correct="true">Delete nodes — fewer nodes usually means a smoother curve</button>
+    <button type="button" class="quiz-opt">Make the stroke much thicker</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A wobbly path usually has too many nodes fighting each other; delete half and watch it relax.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> You draw two overlapping circles and want a crescent moon. Which boolean operation?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Union — it merges shapes into one outline</button>
+    <button type="button" class="quiz-opt" data-correct="true">Difference — it cuts the top shape out of the bottom one</button>
+    <button type="button" class="quiz-opt">Intersection — it keeps only the overlap</button>
+    <button type="button" class="quiz-opt">Exclusion — it keeps everything except the overlap</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Circle minus circle makes a crescent. Union would make one merged blob, like a cloud.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="03-2-nodes-and-the-bezier-pen.html" rel="prev"><small>← Previous</small>2. Nodes and the Bézier Pen</a><a class="next" href="05-3-layers-colour-and-type.html" rel="next"><small>Next →</small>3. Layers, Colour and Type</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

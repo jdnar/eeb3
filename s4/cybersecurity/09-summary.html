@@ -16,4 +16,74 @@
 <li>Unique passphrases + 2FA stop most account theft, even after a leak.</li>
 <li>Backups and updates are boring — and they are what saves you.</li>
 <li>Permission is the line: your systems or a lab, never someone else’s.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-security-audit-and-family-plan.html" rel="prev"><small>← Previous</small>Project 2: Security Audit and Family Plan</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> With a Caesar shift of 3, what does HELLO become?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">JGNNQ</button>
+    <button type="button" class="quiz-opt" data-correct="true">KHOOR</button>
+    <button type="button" class="quiz-opt">EBIIL</button>
+    <button type="button" class="quiz-opt">HELLO</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Each letter moves three places: H→K, E→H, L→O, L→O, O→R.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Why is the Caesar cipher so easy to break?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The alphabet is too short</button>
+    <button type="button" class="quiz-opt">It only works on short messages</button>
+    <button type="button" class="quiz-opt">The key must be sent with the message</button>
+    <button type="button" class="quiz-opt" data-correct="true">There are only 25 possible shifts, so an attacker simply tries them all</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A good cipher needs so many possible keys that trying them all is hopeless.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> In the Vigenère cipher with key KEY, the two L's of HELLO become different letters. Why does that help?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The keyword is longer than the message</button>
+    <button type="button" class="quiz-opt">It removes repeated letters from the plaintext</button>
+    <button type="button" class="quiz-opt" data-correct="true">A keyword shifts each letter by a different amount, defeating simple letter-counting</button>
+    <button type="button" class="quiz-opt">It hides that a message exists at all</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The same plaintext letter can become different ciphertext letters — though repeated key lengths eventually betray it.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Caesar, Vigenère and AES are all symmetric. What is their shared problem?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The same key locks and unlocks, so the key must be shared safely with the other person</button>
+    <button type="button" class="quiz-opt">They are too slow for modern computers</button>
+    <button type="button" class="quiz-opt">They only work on text, not on files</button>
+    <button type="button" class="quiz-opt">Anyone can unlock them with a public key</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Sharing the key over a watched network defeats the purpose — public/private keys solve exactly this.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A friend wants to send you a secret using public-key encryption. Which key do they encrypt with?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Your private key, which you send them first</button>
+    <button type="button" class="quiz-opt" data-correct="true">Your public key — only your private key can decrypt it</button>
+    <button type="button" class="quiz-opt">Their private key, so you can read it with yours</button>
+    <button type="button" class="quiz-opt">A Caesar shift you agree on in the message</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Anyone can lock with the public key; only the owner unlocks with the private key, which is never shared.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Your browser shows a padlock and https:// on a login page. What does that guarantee?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The site is honest and safe to trust</button>
+    <button type="button" class="quiz-opt">The site can never be a phishing page</button>
+    <button type="button" class="quiz-opt">Your password is stored safely by the site</button>
+    <button type="button" class="quiz-opt" data-correct="true">The connection to that site is private — you must still check the domain name letter by letter</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> HTTPS encrypts the connection and proves the domain's identity, but a phishing site can have HTTPS too.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="08-project-2-security-audit-and-family-plan.html" rel="prev"><small>← Previous</small>Project 2: Security Audit and Family Plan</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

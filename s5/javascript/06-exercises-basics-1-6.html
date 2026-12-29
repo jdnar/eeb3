@@ -15,4 +15,74 @@
 <p>With a <code>while</code> loop, count down from 10 to 1, then log <code>Liftoff!</code></p>
 <h2 id="exercise-6">Exercise 6 — Ticket price</h2>
 <p>A museum ticket costs: free under 6, 5 € from 6 to 17, 9 € for adults, 6 € from 65. Given an age variable, log the price. Test with ages 4, 15, 30 and 70.</p>
-<div class="pager"><a class="prev" href="05-3-conditionals-and-loops.html" rel="prev"><small>← Previous</small>3. Conditionals and Loops</a><a class="next" href="07-4-functions.html" rel="next"><small>Next →</small>4. Functions</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> <code>const score = 10; score = score + 5;</code> — what happens?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">score becomes 15</button>
+    <button type="button" class="quiz-opt">score stays 10 and the line is ignored</button>
+    <button type="button" class="quiz-opt">score becomes "105"</button>
+    <button type="button" class="quiz-opt" data-correct="true">An error: const cannot be reassigned; use let for values that change</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> const by default, let when it changes, never var. JavaScript is case-sensitive too.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What is <code>"2" + 3</code> in JavaScript, and how do you get 5?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">5 already; no conversion needed</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>"23"</code> — + joins strings; convert first with <code>Number("2")</code></button>
+    <button type="button" class="quiz-opt">An error: text and numbers cannot be added</button>
+    <button type="button" class="quiz-opt"><code>"5"</code> as a string</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Input values are always strings, even from number inputs — convert with Number() before calculating.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What are <code>15 % 4</code> and <code>2 ** 3</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">3 (remainder) and 8 (power)</button>
+    <button type="button" class="quiz-opt">3.75 and 6</button>
+    <button type="button" class="quiz-opt">1 and 8</button>
+    <button type="button" class="quiz-opt">3 and 9</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> % is the remainder, ** is power; += adds and stores, ++ adds 1.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Why does the course insist on <code>===</code> instead of <code>==</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">== is slower to type</button>
+    <button type="button" class="quiz-opt">=== assigns a value as well as comparing</button>
+    <button type="button" class="quiz-opt" data-correct="true">=== also checks the type, so <code>5 === "5"</code> is false</button>
+    <button type="button" class="quiz-opt">== only works for strings</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Compare with === and !==; combine conditions with && (both), || (at least one) and ! (not).</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> How many times does <code>for (let i = 1; i &lt;= 5; i++)</code> run its block, and what is i last?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">4 times; i ends at 4</button>
+    <button type="button" class="quiz-opt">6 times; i ends at 6</button>
+    <button type="button" class="quiz-opt">Forever; i never changes</button>
+    <button type="button" class="quiz-opt" data-correct="true">5 times; i is 5 in the last run</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Start, condition to keep going, step. In a while loop, make sure something changes or the page freezes.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> With <code>name = "Ana"</code> and <code>age = 15</code>, what does the template literal <code>`Hello ${name}, next year ${age + 1}`</code> produce?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>Hello ${name}, next year ${age + 1}</code></button>
+    <button type="button" class="quiz-opt"><code>Hello Ana, next year 151</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>Hello Ana, next year 16</code></button>
+    <button type="button" class="quiz-opt">An error: calculations are not allowed inside ${}</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Template literals use backticks and ${...} to insert values and even calculations.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="05-3-conditionals-and-loops.html" rel="prev"><small>← Previous</small>3. Conditionals and Loops</a><a class="next" href="07-4-functions.html" rel="next"><small>Next →</small>4. Functions</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

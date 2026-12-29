@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Push and clone (GitHub account needed)</h2>
 <p>Create an empty repository on GitHub, connect it as <code>origin</code>, and push (Chapter 2). Then clone it into a <em>different</em> folder and confirm your files and history arrived. No account yet? Write out the exact commands you would run, in order, and check them against Chapter 2.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Your log shows at least five small, clearly named commits.</li><li>You can explain working folder vs staging area vs repository without notes.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-add-commit-push.html" rel="prev"><small>← Previous</small>2. The Daily Flow: Add, Commit, Push</a><a class="next" href="05-3-branches-and-merging.html" rel="next"><small>Next →</small>3. Branches and Merging</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is a commit?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A copy of the whole repository on GitHub</button>
+    <button type="button" class="quiz-opt">A branch that is ready to merge</button>
+    <button type="button" class="quiz-opt" data-correct="true">One snapshot of the tracked files, with a message, an author and a timestamp</button>
+    <button type="button" class="quiz-opt">The hidden .git folder itself</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Commits form a chain, each pointing to its parent; HEAD is where you are now.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What is the difference between Git and GitHub?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Git is a program on your computer that works offline; GitHub is the website that hosts shared copies</button>
+    <button type="button" class="quiz-opt">Git is the website; GitHub is the program</button>
+    <button type="button" class="quiz-opt">They are two names for the same thing</button>
+    <button type="button" class="quiz-opt">GitHub works offline, Git needs an account</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> You can use Git with no account at all; GitHub adds hosting, issues, pull requests and Pages.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Why does the staging area exist?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">To store files that should never be committed</button>
+    <button type="button" class="quiz-opt" data-correct="true">So you can edit three files but commit only the one finished change, keeping commits small and meaningful</button>
+    <button type="button" class="quiz-opt">To back up your work on GitHub automatically</button>
+    <button type="button" class="quiz-opt">To hold deleted files for 30 days</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>git add</code> chooses what goes into the next commit; <code>git diff --staged</code> shows it.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What is the correct daily loop?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">push → commit → add → status</button>
+    <button type="button" class="quiz-opt">commit → push → add → diff</button>
+    <button type="button" class="quiz-opt" data-correct="true">status → diff → add → commit → push</button>
+    <button type="button" class="quiz-opt">add → push → commit → status</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Add chooses, commit saves, push shares — and pull brings teammates' work back. Pull at the start, push at the end.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> You staged a file by mistake but want to keep your edits. Which command?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>git restore file</code></button>
+    <button type="button" class="quiz-opt"><code>git commit -m "undo"</code></button>
+    <button type="button" class="quiz-opt"><code>git push --force</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>git restore --staged file</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>git restore file</code> throws the edits away completely — uncommitted work is gone for good.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Your project folder has no history yet. Which command turns it into a repository?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>git clone</code></button>
+    <button type="button" class="quiz-opt"><code>git remote add origin</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>git init</code></button>
+    <button type="button" class="quiz-opt"><code>git branch -M main</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>git init</code> creates the hidden .git folder — never edit or delete it by hand.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="03-2-add-commit-push.html" rel="prev"><small>← Previous</small>2. The Daily Flow: Add, Commit, Push</a><a class="next" href="05-3-branches-and-merging.html" rel="next"><small>Next →</small>3. Branches and Merging</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

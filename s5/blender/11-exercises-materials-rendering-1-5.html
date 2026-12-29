@@ -13,4 +13,52 @@
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Duplicate the file. Darken the World, lower the Sun, and add warm Point lights inside the windows.</li><li>Which version tells a better story? Write one sentence in a text file or on paper.</li></ul></div>
 <h2 id="exercise-5">Exercise 5 — Render it</h2>
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Frame the house nicely in camera view (rule of thirds).</li><li>Render with Eevee at 1920×1080 and save the PNG.</li><li>Render the same shot with Cycles. Compare shadows and colours.</li></ul></div>
-<div class="pager"><a class="prev" href="10-5-camera-and-rendering.html" rel="prev"><small>← Previous</small>5. Camera and Rendering</a><a class="next" href="12-project-2-still-life.html" rel="next"><small>Next →</small>Project 2: Still Life</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> You model half a house and want the other half generated. Which modifier, and what setting keeps the centre joined?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Array, with count set to 2</button>
+    <button type="button" class="quiz-opt">Boolean Difference, hiding the cutter</button>
+    <button type="button" class="quiz-opt">Subdivision Surface at level 2</button>
+    <button type="button" class="quiz-opt" data-correct="true">Mirror, with Clipping enabled so centre-line vertices stick together</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Mirror works around the object's origin. Modifiers are non-destructive until you Apply them.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A cube with Subdivision Surface becomes a rounded blob, but you want one edge to stay sharp. How?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Increase the subdivision level to 6</button>
+    <button type="button" class="quiz-opt" data-correct="true">Add loop cuts (Ctrl+R) near that edge</button>
+    <button type="button" class="quiz-opt">Delete the faces near the edge</button>
+    <button type="button" class="quiz-opt">Switch the render engine to Cycles</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Loop cuts close to an edge keep it sharp; keep the level at 2 while working, higher is slow.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> In the Principled BSDF, what do Roughness 0 and Metallic 1 mean?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Completely matte, and a non-metal</button>
+    <button type="button" class="quiz-opt">Invisible, and glowing</button>
+    <button type="button" class="quiz-opt" data-correct="true">Mirror-smooth surface, and a metal (like gold or chrome)</button>
+    <button type="button" class="quiz-opt">Roughness is colour; Metallic is size</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Roughness 1 is chalk-matte; painted metal has Metallic 0. Base Color is the surface colour.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Your scene looks flat and grey in the render. What does the course say to fix first?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The lighting — move the key light to the side so shadows reveal the shapes</button>
+    <button type="button" class="quiz-opt">Add more objects to fill the scene</button>
+    <button type="button" class="quiz-opt">Increase the render resolution</button>
+    <button type="button" class="quiz-opt">Delete the camera and render from the viewport</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Materials give colour; light makes objects look 3D. Try three-point lighting: key, fill and rim.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="10-5-camera-and-rendering.html" rel="prev"><small>← Previous</small>5. Camera and Rendering</a><a class="next" href="12-project-2-still-life.html" rel="next"><small>Next →</small>Project 2: Still Life</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

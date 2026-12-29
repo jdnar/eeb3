@@ -13,4 +13,41 @@
 <li>Apply scale (Ctrl+A) before bevels and modifiers.</li>
 <li>Flat-looking scene? Fix the lighting first.</li>
 <li>Compose through the camera, not the viewport.</li></ul>
-<div class="pager"><a class="prev" href="14-project-3-bouncing-ball.html" rel="prev"><small>← Previous</small>Project 3: Bouncing Ball</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Which render engine is fast and stylised, and which is slow and physically realistic?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Cycles is fast; Eevee is realistic</button>
+    <button type="button" class="quiz-opt">Both render at the same speed</button>
+    <button type="button" class="quiz-opt">Eevee is only for animation, Cycles only for stills</button>
+    <button type="button" class="quiz-opt" data-correct="true">Eevee is fast; Cycles is slow and realistic</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Eevee suits previews, low-poly and animation; try Cycles for a final still image. F12 renders an image.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> You keyframe a ball at frame 1 and frame 30 at a new position, then press Space. What does Blender do, and how long is the move at 24 fps?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">It fills in the movement between the poses; 30 frames is a little over one second</button>
+    <button type="button" class="quiz-opt">It jumps instantly at frame 30; 30 seconds</button>
+    <button type="button" class="quiz-opt">Nothing until you render with Ctrl+F12; 24 seconds</button>
+    <button type="button" class="quiz-opt">It moves only if you also keyframe the camera; half a second</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Keyframe with I → Location. Keyframe the properties you actually change, or they will not animate.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A camera focal length of 24 mm versus 100 mm: what changes?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">24 mm zooms in; 100 mm is wide-angle</button>
+    <button type="button" class="quiz-opt">Only the brightness changes</button>
+    <button type="button" class="quiz-opt" data-correct="true">24 mm is wide and dramatic; 100 mm flattens and zooms; 50 mm looks natural</button>
+    <button type="button" class="quiz-opt">Focal length changes the render resolution</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Compose through the camera (numpad 0), not the viewport, and try the rule of thirds.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="14-project-3-bouncing-ball.html" rel="prev"><small>← Previous</small>Project 3: Bouncing Ball</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

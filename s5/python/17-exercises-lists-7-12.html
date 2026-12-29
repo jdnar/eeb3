@@ -90,11 +90,59 @@ askAgain = <span class="tk">True</span>
 It appears at the following index: [0, 3].</code></pre></div>
 <div class="callout tip"><strong>Tip:</strong> To return several values write <code>return (variable1, variable2)</code>. When you call the function, keep the result in a variable such as <code>result</code>, then read <code>result[0]</code> and <code>result[1]</code> (see section 1.2).</div>
 
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is <code>"Hello"[-1]</code> and <code>"Hello"[1:3]</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>"H"</code> and <code>"ell"</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>"o"</code> and <code>"el"</code></button>
+    <button type="button" class="quiz-opt"><code>"o"</code> and <code>"ell"</code></button>
+    <button type="button" class="quiz-opt">An error: negative indexes do not exist</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Negative indexes count from the end; a slice excludes its end index.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does <code>"STOP YELLING !".capitalize()</code> give?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>"STOP YELLING !"</code></button>
+    <button type="button" class="quiz-opt"><code>"Stop Yelling !"</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>"Stop yelling !"</code></button>
+    <button type="button" class="quiz-opt"><code>"stop yelling !"</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>capitalize()</code> uppercases only the first character and lowercases the rest; <code>lower()</code> and <code>upper()</code> do the whole string.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> With <code>nums = [1, 2, 3]</code>, what is the list after <code>nums.append(56)</code> then <code>nums.insert(1, 9)</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>[1, 9, 2, 3, 56]</code></button>
+    <button type="button" class="quiz-opt"><code>[56, 1, 9, 2, 3]</code></button>
+    <button type="button" class="quiz-opt"><code>[1, 2, 9, 3, 56]</code></button>
+    <button type="button" class="quiz-opt"><code>[9, 1, 2, 3, 56]</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>append</code> adds at the end; <code>insert(i, x)</code> adds at position i, shifting the rest right.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What is the difference between <code>del my_list[2]</code> and <code>my_list.remove(2)</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The first deletes the element at index 2; the second deletes the first element whose value is 2</button>
+    <button type="button" class="quiz-opt">They are identical</button>
+    <button type="button" class="quiz-opt">The first deletes by value; the second by index</button>
+    <button type="button" class="quiz-opt"><code>remove</code> deletes the whole list</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Delete by index with <code>del</code>, by value with <code>remove(x)</code>.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="16-warm-up-3-lists.html" rel="prev"><small>← Previous</small>Warm-up 3: Lists</a><a class="next" href="18-4-split-and-join.html" rel="next"><small>Next →</small>4. Split &amp; Join</a></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

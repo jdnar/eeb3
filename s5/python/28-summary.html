@@ -62,11 +62,59 @@
 <div class="tablewrap"><table><thead><tr><th>Tool</th><th>Purpose</th></tr></thead><tbody><tr><td><code>[]</code> or <code>list()</code></td><td>Create an empty list</td></tr><tr><td><code>append(x)</code></td><td>Add at the end</td></tr><tr><td><code>insert(i, x)</code></td><td>Add at position <code>i</code></td></tr><tr><td><code>extend(other)</code> or <code>+</code></td><td>Concatenate lists</td></tr><tr><td><code>del my_list[i]</code></td><td>Delete by index</td></tr><tr><td><code>remove(x)</code></td><td>Delete by value</td></tr><tr><td><code>my_list[i]</code>, <code>my_list[a:b]</code></td><td>Select (and modify) elements or slices</td></tr><tr><td><code>for elem in my_list:</code> / <code>x in my_list</code></td><td>Loop over a list / test membership</td></tr></tbody></table></div>
 <h2 id="split-join-dictionaries-files">Split, join, dictionaries, files</h2>
 <div class="tablewrap"><table><thead><tr><th>Tool</th><th>Purpose</th></tr></thead><tbody><tr><td><code>text.split(sep)</code></td><td>String to list</td></tr><tr><td><code>sep.join(my_list)</code></td><td>List to string</td></tr><tr><td><code>{"key": value}</code></td><td>Create a dictionary</td></tr><tr><td><code>d[key]</code>, <code>d[key] = v</code>, <code>del d[key]</code>, <code>key in d</code></td><td>Read, add/change, remove, test a key</td></tr><tr><td><code>for key in d:</code></td><td>Loop over the keys</td></tr><tr><td><code>open(path, mode)</code></td><td>Open a file (<code>"r"</code>, <code>"w"</code>, <code>"a"</code>)</td></tr><tr><td><code>read()</code>, <code>write(text)</code>, <code>close()</code></td><td>Read, write, close (always close!)</td></tr></tbody></table></div>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does <code>"Hello World".split(" ")</code> give, and what undoes it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>["Hello World"]</code>; <code>list.join(" ")</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>["Hello", "World"]</code>; <code>" ".join(list)</code> turns it back into a string</button>
+    <button type="button" class="quiz-opt"><code>"HelloWorld"</code>; <code>split</code> again</button>
+    <button type="button" class="quiz-opt"><code>["H", "e", "l", "l", "o"]</code>; <code>"".join</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>split(sep)</code> cuts a string into a list; <code>sep.join(list)</code> inserts the separator between elements.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> With <code>student = {"name": "Alice", "age": 25}</code>, what does <code>"age" in student</code> test, and what is <code>student["age"]</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Whether 25 is a value; the key "age"</button>
+    <button type="button" class="quiz-opt">The number of pairs; the first key</button>
+    <button type="button" class="quiz-opt">Nothing: dictionaries have no order or keys</button>
+    <button type="button" class="quiz-opt" data-correct="true">Whether the key exists (True); the value 25</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Dictionaries store key–value pairs with unique keys; loop over them with <code>for key in d:</code>.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> You open an existing file with mode <code>"w"</code> and write one line. What happened to its old content?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The new line was added at the end</button>
+    <button type="button" class="quiz-opt">The old content moved to a backup file</button>
+    <button type="button" class="quiz-opt">Nothing until you call read()</button>
+    <button type="button" class="quiz-opt" data-correct="true">It was deleted — "w" starts from an empty file; use "a" to append</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> "r" reads, "w" overwrites (creating if needed), "a" appends. Always close the file.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What does this print? <code>words = "one two three".split()</code> then <code>print(len(words), words[0])</code></p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>13 one</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>3 one</code></button>
+    <button type="button" class="quiz-opt"><code>3 three</code></button>
+    <button type="button" class="quiz-opt"><code>2 two</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> split() with no argument cuts on spaces, giving three words; indexing starts at 0.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="27-project-the-hangman.html" rel="prev"><small>← Previous</small>Project: The Hangman</a><span class="gap"></span></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

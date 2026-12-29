@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Reaction game (starter)</h2>
 <p>LED turns on after a random wait (<code>delay(random(1000, 4000))</code>); measure how quickly the button is pressed using <code>millis()</code> before and after, and print the reaction time in milliseconds. Chapter 4 explains <code>millis()</code> properly — try to make a first version now.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Save each working sketch with a clear name.</li><li>Show a partner Exercise 2 or 6 working, and explain pressed = LOW.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-inputs-buttons-and-potentiometers.html" rel="prev"><small>← Previous</small>2. Inputs: Buttons and Potentiometers</a><a class="next" href="05-3-sensors-light-temperature-distance.html" rel="next"><small>Next →</small>3. Sensors: Light, Temperature, Distance</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> In an Arduino sketch, what does <code>setup()</code> do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It runs again and again, forever</button>
+    <button type="button" class="quiz-opt">It uploads the sketch to the board</button>
+    <button type="button" class="quiz-opt" data-correct="true">It runs once when the board starts, to prepare the pins</button>
+    <button type="button" class="quiz-opt">It reads all the sensors at once</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>setup()</code> runs once at start-up; <code>loop()</code> is the part that repeats forever.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A button is wired between pin 2 and GND and the pin uses <code>INPUT_PULLUP</code>. What does <code>digitalRead(2)</code> return while the button is pressed?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>HIGH</code></button>
+    <button type="button" class="quiz-opt"><code>1023</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>LOW</code></button>
+    <button type="button" class="quiz-opt">A random value</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> With <code>INPUT_PULLUP</code> the pin rests at HIGH and the button pulls it to LOW, so pressed = LOW.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What range of values does <code>analogRead(A0)</code> return?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">0 to 255</button>
+    <button type="button" class="quiz-opt">0 to 5</button>
+    <button type="button" class="quiz-opt">HIGH or LOW only</button>
+    <button type="button" class="quiz-opt" data-correct="true">0 to 1023</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Analog pins measure 0–5 V and report it as a number from 0 to 1023.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> You want an LED on pin 9 to glow at half brightness. Which call is right?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>analogWrite(9, 128)</code></button>
+    <button type="button" class="quiz-opt"><code>analogWrite(9, 512)</code></button>
+    <button type="button" class="quiz-opt"><code>digitalWrite(9, 128)</code></button>
+    <button type="button" class="quiz-opt"><code>analogRead(9, 128)</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Pin 9 is a ~ (PWM) pin and <code>analogWrite</code> takes 0–255, so about 128 is half brightness.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A potentiometer gives <code>value = 1023</code>. What does <code>map(value, 0, 1023, 0, 255)</code> return?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">1023</button>
+    <button type="button" class="quiz-opt" data-correct="true">255</button>
+    <button type="button" class="quiz-opt">128</button>
+    <button type="button" class="quiz-opt">5</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>map()</code> rescales the top of the 0–1023 range to the top of the 0–255 range.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Why does every LED in this course get a 220 Ω resistor in series?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Without it the LED takes too much current and can burn out</button>
+    <button type="button" class="quiz-opt">To make the LED change colour</button>
+    <button type="button" class="quiz-opt">To store the sketch on the board</button>
+    <button type="button" class="quiz-opt">So the LED works without GND</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> An LED alone takes too much current; the resistor limits it. The long leg goes towards the pin, the short leg towards GND.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="03-2-inputs-buttons-and-potentiometers.html" rel="prev"><small>← Previous</small>2. Inputs: Buttons and Potentiometers</a><a class="next" href="05-3-sensors-light-temperature-distance.html" rel="next"><small>Next →</small>3. Sensors: Light, Temperature, Distance</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -15,4 +15,41 @@
 <li>Values used everywhere live in one labelled cell and are referenced with <code>$</code> or looked up.</li>
 <li>Format for reading: currency with 2 decimals, percentages as fractions, headings that stand out.</li>
 <li>Before trusting a sheet, change an input and check that everything that should update, does.</li></ul>
-<div class="pager"><a class="prev" href="14-project-3-school-shop.html" rel="prev"><small>← Previous</small>Project 3: School Shop</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Which chart for each job: compare average grade per subject, temperature each month, share of a budget?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Line, pie, column</button>
+    <button type="button" class="quiz-opt">Pie, column, line</button>
+    <button type="button" class="quiz-opt">Scatter for all three</button>
+    <button type="button" class="quiz-opt" data-correct="true">Column/bar, line, pie (few slices)</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Bar compares, line shows change over time, pie shows parts of a whole, scatter shows a relationship — and correlation is not causation.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does <code>=COUNTIF(B2:B10, "&gt;=5")</code> count?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Grades of at least 5 — the comparison goes in quotes</button>
+    <button type="button" class="quiz-opt">Cells containing the text ">=5"</button>
+    <button type="button" class="quiz-opt">Grades below 5</button>
+    <button type="button" class="quiz-opt">Empty cells in the range</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> COUNTIF, SUMIF and AVERAGEIF count, add or average with a condition.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> In <code>=VLOOKUP("P03", A2:B6, 2, FALSE)</code>, what does the 2 mean, and why FALSE?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Search in row 2; FALSE means the price is not final</button>
+    <button type="button" class="quiz-opt" data-correct="true">Return the value from the 2nd column of the table; FALSE means exact match only</button>
+    <button type="button" class="quiz-opt">Return 2 values; FALSE hides errors</button>
+    <button type="button" class="quiz-opt">The table has 2 rows; FALSE sorts it first</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Keep one master price list and look prices up everywhere; wrap in IFERROR(…, "Not found") for a friendly message.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="14-project-3-school-shop.html" rel="prev"><small>← Previous</small>Project 3: School Shop</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

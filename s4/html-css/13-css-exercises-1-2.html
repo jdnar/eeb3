@@ -81,11 +81,48 @@
 <span class="tb">.rare</span> { <span class="tb">color</span>: green; }
 <span class="tk">li</span><span class="tb">.rare</span> { <span class="tb">color</span>: orange; }
 <span class="tb">#special</span> { <span class="tb">color</span>: red; }</code></pre></div>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> In the rule <code>h1 { color: darkblue; }</code>, what is <code>color</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The selector</button>
+    <button type="button" class="quiz-opt" data-correct="true">A property, paired with the value <code>darkblue</code> in a declaration</button>
+    <button type="button" class="quiz-opt">A class name</button>
+    <button type="button" class="quiz-opt">An HTML attribute</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A rule is selector { property: value; } — every declaration ends with a semicolon.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which selector styles every element with <code>class="important"</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>#important</code></button>
+    <button type="button" class="quiz-opt"><code>important</code></button>
+    <button type="button" class="quiz-opt"><code>class.important</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>.important</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Class selectors start with a dot and can be reused; id selectors start with # and identify one element.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does the selector <code>nav a</code> select?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The <code>&lt;nav&gt;</code> and all <code>&lt;a&gt;</code> elements on the page</button>
+    <button type="button" class="quiz-opt">Only links that are direct children of the body</button>
+    <button type="button" class="quiz-opt" data-correct="true">Every <code>&lt;a&gt;</code> inside a <code>&lt;nav&gt;</code></button>
+    <button type="button" class="quiz-opt">Nothing: selectors cannot contain spaces</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A space means “inside”. Compare <code>h1, h2</code> (both kinds) and <code>ul &gt; li</code> (directly inside).</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="12-css-selectors.html" rel="prev"><small>← Previous</small>Selectors</a><a class="next" href="14-css-colors-and-text.html" rel="next"><small>Next →</small>Colors and Text</a></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

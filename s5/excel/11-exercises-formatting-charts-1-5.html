@@ -13,4 +13,52 @@
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Sort the students by average, highest first.</li><li>Filter to show only the students who passed. How many are there?</li><li>Clear the filter.</li></ul></div>
 <h2 id="exercise-5">Exercise 5 — Chart</h2>
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Create a column chart of the class average per subject, with a title and axis labels.</li><li>Change one grade and watch the chart update.</li></ul></div>
-<div class="pager"><a class="prev" href="10-5-sorting-filtering-charts.html" rel="prev"><small>← Previous</small>5. Sorting, Filtering and Charts</a><a class="next" href="12-project-2-monthly-budget.html" rel="next"><small>Next →</small>Project 2: Monthly Budget</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Grades are in B2:B10. Which formula counts how many cells contain numbers, and which counts non-empty cells?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">COUNT counts text; COUNTA counts numbers</button>
+    <button type="button" class="quiz-opt">Both count the same thing</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>=COUNT(B2:B10)</code> counts numbers; <code>=COUNTA(B2:B10)</code> counts non-empty cells</button>
+    <button type="button" class="quiz-opt"><code>=SUM</code> counts numbers; <code>=AVERAGE</code> counts cells</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> SUM totals, AVERAGE means, MIN/MAX give extremes, ROUND(value, decimals) rounds.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does <code>=IF(B2&gt;=5, "Pass", "Fail")</code> show when B2 is 5?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">"Fail" — 5 is not greater than 5</button>
+    <button type="button" class="quiz-opt">TRUE</button>
+    <button type="button" class="quiz-opt" data-correct="true">"Pass" — the condition B2&gt;=5 is true</button>
+    <button type="button" class="quiz-opt">An error: text needs single quotes</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> IF(condition, if true, if false); combine conditions with AND and OR, and text goes in double quotes.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A cell stores 0.21 and is formatted as Percentage. What is displayed, and what value calculates?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">21% is displayed; calculations still use 0.21</button>
+    <button type="button" class="quiz-opt">2100% is displayed; calculations use 21</button>
+    <button type="button" class="quiz-opt">0.21% is displayed; calculations use 0.0021</button>
+    <button type="button" class="quiz-opt">21 is displayed; the stored value becomes 21</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Formatting changes how a value looks, never the value itself. Typing 21% stores 0.21.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> You filter a table to show only students who passed, then SUM the grades. What does the SUM include?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Only the visible passed rows</button>
+    <button type="button" class="quiz-opt" data-correct="true">All rows, including the hidden ones — use SUBTOTAL(109, range) for visible rows only</button>
+    <button type="button" class="quiz-opt">Only the hidden rows</button>
+    <button type="button" class="quiz-opt">Nothing: SUM refuses filtered data</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Filtering hides rows, never deletes them. Sorting must always sort the whole table, or names and grades stop matching.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="10-5-sorting-filtering-charts.html" rel="prev"><small>← Previous</small>5. Sorting, Filtering and Charts</a><a class="next" href="12-project-2-monthly-budget.html" rel="next"><small>Next →</small>Project 2: Monthly Budget</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

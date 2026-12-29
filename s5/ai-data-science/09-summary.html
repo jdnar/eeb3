@@ -35,4 +35,74 @@ print(&quot;threshold:&quot;, threshold, &quot; predict(6):&quot;, predict(6))</
 <li>Never judge a model only on its training data.</li>
 <li>Collect the minimum personal data, anonymously, with permission.</li>
 <li>Use generative AI to understand, verify its output, and disclose its help.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-build-a-classifier.html" rel="prev"><small>← Previous</small>Project 2: Build a Classifier or Recommender</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Training data: not-ready hours are 1, 2, 3 and ready hours are 5, 6, 8. What threshold does the course's classifier learn?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">4.0 — halfway between the highest not-ready (3) and the lowest ready (5)</button>
+    <button type="button" class="quiz-opt">3 — the highest not-ready value</button>
+    <button type="button" class="quiz-opt">5 — the lowest ready value</button>
+    <button type="button" class="quiz-opt">4.5 — the mean of all six values</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The threshold comes from the data, not from a person guessing: (3 + 5) / 2 = 4.0.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Why must a model be judged on a test set it never trained on?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Test data is always cleaner than training data</button>
+    <button type="button" class="quiz-opt">Training data cannot be labelled</button>
+    <button type="button" class="quiz-opt" data-correct="true">Judging on training data is like grading a student with the exact questions they memorised</button>
+    <button type="button" class="quiz-opt">Models refuse to predict their training examples</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A model that memorises training data but fails on new data is overfitted; 100% on four test cases proves little.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A spam filter sends a good email to the spam folder. Which mistake is that?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">A false positive — predicted “yes” (spam), truth was “no”</button>
+    <button type="button" class="quiz-opt">A false negative — predicted “no”, truth was “yes”</button>
+    <button type="button" class="quiz-opt">Overfitting</button>
+    <button type="button" class="quiz-opt">A hallucination</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Which mistake is worse depends on the situation — that trade-off is a human, ethical decision.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> A face-recognition system trained mostly on one skin tone works badly for everyone else. What is the root cause?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The camera resolution is too low</button>
+    <button type="button" class="quiz-opt">The model was tested too carefully</button>
+    <button type="button" class="quiz-opt" data-correct="true">Unrepresentative training data — the model repeats the bias of its data</button>
+    <button type="button" class="quiz-opt">Faces are impossible for computers to recognise</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The fix is better data, testing on every group affected, and humans checking important decisions.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A chatbot invents a source and quotes it with total confidence. What is this called, and what do you do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Overfitting — give it more training data</button>
+    <button type="button" class="quiz-opt">A false negative — ask the question again</button>
+    <button type="button" class="quiz-opt" data-correct="true">A hallucination — verify facts and sources in a book or trusted site before using them</button>
+    <button type="button" class="quiz-opt">Bias — the source must exist somewhere</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Generative AI predicts plausible next words; plausible is not the same as true.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> What is the course's rule for personal data in AI projects?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Collect everything; more data is always better</button>
+    <button type="button" class="quiz-opt">Names are fine as long as you remove the photos</button>
+    <button type="button" class="quiz-opt">Anonymous data can never identify anyone</button>
+    <button type="button" class="quiz-opt" data-correct="true">Collect the minimum, with permission, aggregate when you can, and never paste personal data into a chatbot</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A few details together can identify someone, so “anonymous” is harder than it sounds.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="08-project-2-build-a-classifier.html" rel="prev"><small>← Previous</small>Project 2: Build a Classifier or Recommender</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

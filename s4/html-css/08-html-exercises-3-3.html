@@ -65,11 +65,81 @@
   &lt;/<span class="tk">tr</span>&gt;
 &lt;/<span class="tk">table</span>&gt;
 &lt;<span class="tk">img</span> <span class="tb">src</span>=<span class="ts">"logo.svg"</span>&gt;</code></pre></div>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Where does the text inside <code>&lt;title&gt;</code> appear?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">In the browser tab (and in search results), not in the page itself</button>
+    <button type="button" class="quiz-opt">As the biggest heading at the top of the page</button>
+    <button type="button" class="quiz-opt">In the footer of every page</button>
+    <button type="button" class="quiz-opt">Only in the source code, never anywhere visible</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The head is for the browser, the body is for the visitor: visible content goes in <code>&lt;body&gt;</code>.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which of these is a void element, with no closing tag?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>&lt;img&gt;</code></button>
+    <button type="button" class="quiz-opt"><code>&lt;p&gt;</code></button>
+    <button type="button" class="quiz-opt"><code>&lt;a&gt;</code></button>
+    <button type="button" class="quiz-opt"><code>&lt;li&gt;</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Void elements have no content: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;meta&gt;</code> and <code>&lt;link&gt;</code>.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> You need the steps of a recipe, in order. Which list do you use?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>&lt;ul&gt;</code> with one <code>&lt;li&gt;</code> per step</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>&lt;ol&gt;</code> with one <code>&lt;li&gt;</code> per step</button>
+    <button type="button" class="quiz-opt"><code>&lt;list&gt;</code> with <code>&lt;step&gt;</code> tags</button>
+    <button type="button" class="quiz-opt">A paragraph with <code>&lt;br&gt;</code> between steps</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>&lt;ol&gt;</code> is the ordered (numbered) list for when order matters; <code>&lt;ul&gt;</code> is bulleted.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What is wrong with <code>&lt;a src="about.html"&gt;About&lt;/a&gt;</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The link text must be the full address</button>
+    <button type="button" class="quiz-opt" data-correct="true">Links use <code>href</code> for the destination, not <code>src</code></button>
+    <button type="button" class="quiz-opt"><code>&lt;a&gt;</code> is a void element and needs no closing tag</button>
+    <button type="button" class="quiz-opt">Nothing — it is correct</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>href</code> holds the address (absolute, relative, <code>#id</code> anchor or <code>mailto:</code>); <code>src</code> is for images.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Why must every <code>&lt;img&gt;</code> have an <code>alt</code> attribute?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It sets the size of the image in pixels</button>
+    <button type="button" class="quiz-opt">It is the address of the image file</button>
+    <button type="button" class="quiz-opt">Browsers refuse to show images without it</button>
+    <button type="button" class="quiz-opt" data-correct="true">Screen readers read it aloud, and it shows when the image cannot load</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>src</code> is the file address; <code>alt</code> is a short description of the image.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Which tag holds the main navigation menu of a page?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>&lt;main&gt;</code></button>
+    <button type="button" class="quiz-opt"><code>&lt;aside&gt;</code></button>
+    <button type="button" class="quiz-opt"><code>&lt;div&gt;</code> — semantic tags are only for headings</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>&lt;nav&gt;</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Semantic tags say what each part is for: header, nav, main, section, article, aside, footer.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="07-html-images-and-tables.html" rel="prev"><small>← Previous</small>Images and Tables</a><a class="next" href="09-html-page-layout-with-semantic-tags.html" rel="next"><small>Next →</small>Page Layout with Semantic Tags</a></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

@@ -75,11 +75,59 @@ The remainder of the division is 1
 <h2 id="exercise-5-exercise5">Exercise 5 — exercise5</h2>
 <p>Write a program that asks for the name and the age of the user. It prints a first message including the name, saying it is a nice name, and a second message including the age saying that you are one year older and showing that age.</p>
 
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does <code>print(17 // 5, 17 % 5)</code> show?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>3.4 2</code></button>
+    <button type="button" class="quiz-opt"><code>2 3</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>3 2</code></button>
+    <button type="button" class="quiz-opt"><code>3 3</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>//</code> is the truncated quotient (17 ÷ 5 = 3 whole times) and <code>%</code> is the remainder (2).</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which variable name is NOT allowed in Python?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>score2</code></button>
+    <button type="button" class="quiz-opt"><code>my_score</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>2score</code></button>
+    <button type="button" class="quiz-opt"><code>Score</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Names use letters, numbers and _, cannot start with a number, and are case sensitive.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> The user types <code>3</code> and then <code>4</code> at two <code>input()</code> prompts, stored as <code>a</code> and <code>b</code>. What is <code>a + b</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>7</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>"34"</code> — input() always returns a string</button>
+    <button type="button" class="quiz-opt"><code>12</code></button>
+    <button type="button" class="quiz-opt">An error, because text cannot be added</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Convert with <code>int()</code> or <code>float()</code> before calculating; <code>"3" + "4"</code> joins the texts.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What is the type of <code>7 / 2</code> in Python?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>float</code> — division always gives a decimal number</button>
+    <button type="button" class="quiz-opt"><code>int</code>, because both numbers are whole</button>
+    <button type="button" class="quiz-opt"><code>str</code></button>
+    <button type="button" class="quiz-opt"><code>bool</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>/</code> gives a float (3.5); use <code>//</code> for the truncated quotient. Check any type with <code>type()</code>.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="10-warm-up-5-script-input-and-output.html" rel="prev"><small>← Previous</small>Warm-up 5: Script, Input &amp; Output</a><a class="next" href="12-6-booleans.html" rel="next"><small>Next →</small>6. Booleans</a></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

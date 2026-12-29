@@ -21,4 +21,74 @@ C) ping 8.8.8.8:  time=24ms, 25ms, 24ms, 26ms   Lost = 0%</code></pre></div>
 <p>A family router still uses the factory admin password, WPA (old) with the password <code>home1234</code>, and has never been updated. List the changes you would recommend, in order of importance, and explain each in one sentence.</p>
 <h2 id="exercise-5">Exercise 5 — Spot the phish</h2>
 <p>An email from <code>support@paypa1-secure.example</code> says: “URGENT: verify your account within 24 hours or it will be closed” with a button linking to <code>paypa1-secure.example/login</code>. List at least four warning signs, and write what the receiver should do instead.</p>
-<div class="pager"><a class="prev" href="11-6-wi-fi-and-security.html" rel="prev"><small>← Previous</small>6. Wi-Fi and Security</a><a class="next" href="13-project-2-diagnose-a-slow-connection.html" rel="next"><small>Next →</small>Project 2: Diagnose a Slow Connection</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> “The internet works, but no website loads” — apps that know addresses still work. What is probably broken?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The Wi-Fi radio</button>
+    <button type="button" class="quiz-opt">TCP, because pages need reliability</button>
+    <button type="button" class="quiz-opt" data-correct="true">DNS — names are not being translated into IP addresses</button>
+    <button type="button" class="quiz-opt">The subnet mask</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> DNS is the internet's phone book; answers are cached, so repeat visits are instant.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> In <code>https://www.example.org/courses/index.html?lang=en</code>, what are the scheme, host, path and query?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">www, example, org, lang</button>
+    <button type="button" class="quiz-opt">https is the host; example.org is the scheme</button>
+    <button type="button" class="quiz-opt" data-correct="true">https, www.example.org, /courses/index.html, lang=en</button>
+    <button type="button" class="quiz-opt">The query is /courses/index.html</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Read domains right to left: TLD, then the organisation's domain, then subdomains like www or mail.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Pinging your router takes 2 ms, a server abroad 90 ms, with 0% loss. Is something wrong?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Yes — ping should always be under 10 ms</button>
+    <button type="button" class="quiz-opt">Yes — 0% loss means the test failed</button>
+    <button type="button" class="quiz-opt">Yes — the router is too fast</button>
+    <button type="button" class="quiz-opt" data-correct="true">No — 1–5 ms to the router and 30–150 ms abroad can be perfectly healthy</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Ping measures latency and packet loss. Diagnose near to far: router → public IP → name.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Your connection downloads huge files quickly but games feel laggy. Which two quantities are involved?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Low bandwidth and low latency</button>
+    <button type="button" class="quiz-opt">Bandwidth and latency are the same measurement</button>
+    <button type="button" class="quiz-opt">The DNS server is too far away</button>
+    <button type="button" class="quiz-opt" data-correct="true">High bandwidth (Mbps) but high latency (ms) — speed is not latency</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Bandwidth decides download time; latency decides responsiveness. Satellite internet is the classic example.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> In a far bedroom, a device clings to a weak signal and is slow. What is the likely band problem?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">2.4 GHz is faster but shorter-range than 5 GHz</button>
+    <button type="button" class="quiz-opt" data-correct="true">It is on 5 GHz, which is faster but walls weaken it; 2.4 GHz reaches further</button>
+    <button type="button" class="quiz-opt">The device needs WEP security to go faster</button>
+    <button type="button" class="quiz-opt">Wi-Fi bands only matter outdoors</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> 2.4 GHz: longer range, slower, crowded. 5 GHz: faster, shorter range, quieter.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Which Wi-Fi security should a home network use, and what else matters?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Open, so guests can join easily</button>
+    <button type="button" class="quiz-opt" data-correct="true">WPA3 when available (WPA2 with a strong password is fine); change the router admin password and update firmware</button>
+    <button type="button" class="quiz-opt">WEP, the oldest and most compatible</button>
+    <button type="button" class="quiz-opt">Any standard: the password does not matter</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> WEP and old WPA are broken. A firewall and VPN help, but habits protect the person.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="11-6-wi-fi-and-security.html" rel="prev"><small>← Previous</small>6. Wi-Fi and Security</a><a class="next" href="13-project-2-diagnose-a-slow-connection.html" rel="next"><small>Next →</small>Project 2: Diagnose a Slow Connection</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

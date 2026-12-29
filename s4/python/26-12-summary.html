@@ -61,11 +61,59 @@
 <div class="tablewrap"><table><thead><tr><th>Concept</th><th>Summary</th></tr></thead><tbody><tr><td><code>while condition:</code></td><td>Repeats while the condition is true. Four parts: initialisation, condition, processing, change.</td></tr><tr><td><code>for item in sequence:</code></td><td>Repeats for each item of a sequence (string, list…).</td></tr><tr><td><code>range(stop)</code>, <code>range(start, stop)</code>, <code>range(start, stop, step)</code></td><td>Sequence of numbers; the stop value is not included.</td></tr><tr><td><code>import random</code></td><td><code>random.randint(a, b)</code> integer (both included); <code>random.uniform(a, b)</code> float; <code>random.choice(seq)</code> one item.</td></tr></tbody></table></div>
 <h2 id="common-mistakes-to-avoid">Common mistakes to avoid</h2>
 <ul><li>Using <code>=</code> (assignment) instead of <code>==</code> (comparison).</li><li>Forgetting that <code>input()</code> returns text: <code>"3" + "4"</code> is <code>"34"</code>, not 7.</li><li>Forgetting the colon <code>:</code> at the end of <code>if</code>, <code>elif</code>, <code>else</code>, <code>while</code> and <code>for</code> lines, or forgetting the indentation.</li><li>Forgetting the <strong>change</strong> part of a <code>while</code> loop (infinite loop).</li><li>Expecting <code>range(5)</code> to include 5: it stops at 4.</li></ul>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A <code>while</code> loop never ends. Which of its four parts is most likely missing?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The initialisation before the loop</button>
+    <button type="button" class="quiz-opt">The colon after the condition</button>
+    <button type="button" class="quiz-opt">The <code>print()</code> inside the loop</button>
+    <button type="button" class="quiz-opt" data-correct="true">The change — nothing inside the loop makes the condition become false</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A while loop needs initialisation, condition, processing and change; forget the change and it loops forever.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What numbers does <code>range(2, 10, 3)</code> produce?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">2, 5, 8, 11</button>
+    <button type="button" class="quiz-opt">3, 6, 9</button>
+    <button type="button" class="quiz-opt">2, 3, 4, 5, 6, 7, 8, 9</button>
+    <button type="button" class="quiz-opt" data-correct="true">2, 5, 8</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Start at 2, step by 3, and stop before 10: the stop value is never included.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> After <code>import random</code>, which call gives a whole number from 1 to 6, both included — like a die?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>random.uniform(1, 6)</code></button>
+    <button type="button" class="quiz-opt"><code>random.choice(1, 6)</code></button>
+    <button type="button" class="quiz-opt"><code>random.randint(1, 5)</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>random.randint(1, 6)</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>randint(a, b)</code> includes both ends; <code>uniform</code> gives a float and <code>choice</code> picks from a sequence.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What does this print? <code>total = 0</code> then <code>for n in range(1, 5): total += n</code> then <code>print(total)</code></p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>15</code> (1 + 2 + 3 + 4 + 5)</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>10</code> (1 + 2 + 3 + 4)</button>
+    <button type="button" class="quiz-opt"><code>4</code></button>
+    <button type="button" class="quiz-opt"><code>5</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>range(1, 5)</code> stops at 4, so the sum is 1+2+3+4 = 10.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="25-11-projects.html" rel="prev"><small>← Previous</small>11. Projects</a><span class="gap"></span></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

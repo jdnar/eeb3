@@ -52,11 +52,59 @@
 <ul><li><code>label { display: block; }</code>, <code>input { width: 100%; box-sizing: border-box; }</code>, <code>font: inherit</code>.</li><li><code>:focus</code>, <code>:valid</code>, <code>:invalid</code>, <code>:not(:placeholder-shown)</code> to give feedback.</li><li><code>input[type="checkbox"]</code> (attribute selector) and <code>accent-color</code> for checkboxes and radio buttons.</li></ul>
 <h2 id="common-mistakes-to-avoid">Common mistakes to avoid</h2>
 <ul><li>A label with <code>for</code> that does not match the <code>id</code> of the field, or a field without <code>name</code>.</li><li>Radio buttons of the same group with different <code>name</code>.</li><li>Forgetting <code>box-sizing: border-box</code> and wondering why the boxes are too wide.</li><li><code>margin: 0 auto;</code> without a <code>width</code> (nothing to center).</li><li>Forgetting <code>display: flex</code> on the <strong>container</strong> (not on the items).</li><li>Trusting the browser validation as a protection.</li></ul>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Why add <code>font: inherit</code> to form fields?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">So the field inherits the label's colour</button>
+    <button type="button" class="quiz-opt" data-correct="true">So fields use the page font instead of the browser's small default font</button>
+    <button type="button" class="quiz-opt">To make the text bold automatically</button>
+    <button type="button" class="quiz-opt">It is required for validation to work</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Together with <code>label { display: block; }</code> and <code>width: 100%; box-sizing: border-box;</code> fields look consistent.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which selector styles a field while the visitor is typing in it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>input:hover</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>input:focus</code></button>
+    <button type="button" class="quiz-opt"><code>input:valid</code></button>
+    <button type="button" class="quiz-opt"><code>input[type="text"]</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> :focus shows where the keyboard is; :valid and :invalid can colour fields using HTML validation.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does <code>@media (max-width: 600px) { … }</code> do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Prints the page at 600 px</button>
+    <button type="button" class="quiz-opt" data-correct="true">Applies the rules inside only on screens up to 600 px wide — small-screen layout</button>
+    <button type="button" class="quiz-opt">Loads a video of width 600</button>
+    <button type="button" class="quiz-opt">Applies the rules only when printing</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Media queries adapt the page to phones; <code>max-width: 100%</code> keeps images flexible.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Which input type checks the format by itself, and which attribute adds a custom format?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>type="text"</code> checks everything; <code>placeholder</code> adds the format</button>
+    <button type="button" class="quiz-opt"><code>type="password"</code> checks email format; <code>minlength</code> is custom</button>
+    <button type="button" class="quiz-opt">No type checks anything without JavaScript</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>type="email"</code> checks for @ and a domain; <code>pattern</code> (with <code>title</code>) defines a custom format</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Types email/url/number check formats; min, max and step limit numbers and dates.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="12-css-project-2-a-styled-website-with-a-form.html" rel="prev"><small>← Previous</small>Project 2: A Styled Website with a Form</a><span class="gap"></span></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

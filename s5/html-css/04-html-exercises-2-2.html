@@ -53,11 +53,59 @@
 <div class="codeblock"><pre><code>&lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"number"</span> <span class="tb">min</span>=<span class="ts">"1"</span> <span class="tb">max</span>=<span class="ts">"10"</span> <span class="tb">required</span>&gt;       <span class="tc">&lt;!-- a) 10   b) 0   c) (empty) --&gt;</span>
 &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"text"</span> <span class="tb">pattern</span>=<span class="ts">"[a-z]{3}"</span> <span class="tb">required</span>&gt;      <span class="tc">&lt;!-- d) abc   e) abcd   f) ABC --&gt;</span>
 &lt;<span class="tk">input</span> <span class="tb">type</span>=<span class="ts">"email"</span> <span class="tb">required</span>&gt;                        <span class="tc">&lt;!-- g) alex@school   h) alex.school --&gt;</span></code></pre></div>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A field has <code>id="firstname"</code> but no <code>name</code>. What happens when the form is sent?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The field is not sent — <code>name</code> is the field's name in the submitted data</button>
+    <button type="button" class="quiz-opt">It is sent under its id instead</button>
+    <button type="button" class="quiz-opt">The browser invents a name for it</button>
+    <button type="button" class="quiz-opt">The whole form is refused</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>id</code> links the label (<code>for</code> = <code>id</code>); <code>name</code> is what gets sent.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> When do you use <code>method="get"</code> and when <code>method="post"</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">GET for passwords, POST for searches</button>
+    <button type="button" class="quiz-opt">GET is newer and replaces POST everywhere</button>
+    <button type="button" class="quiz-opt" data-correct="true">GET puts data in the address (search forms); POST sends it hidden (passwords, registrations)</button>
+    <button type="button" class="quiz-opt">It makes no difference to where data appears</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The <code>action</code> is where data goes; the method is how.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Two radio buttons must work as one either/or choice. What must they share?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The same <code>id</code></button>
+    <button type="button" class="quiz-opt">The same <code>value</code></button>
+    <button type="button" class="quiz-opt" data-correct="true">The same <code>name</code> — different names make separate groups</button>
+    <button type="button" class="quiz-opt">The same placeholder</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Same name = one group where only one can be checked. Checkboxes, by contrast, allow several.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> A password field has <code>minlength="8" maxlength="20" required</code>. What does the browser check before sending?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">That the password is the user's real password</button>
+    <button type="button" class="quiz-opt">That it contains a number and a symbol</button>
+    <button type="button" class="quiz-opt" data-correct="true">That it is filled in and has between 8 and 20 characters</button>
+    <button type="button" class="quiz-opt">Nothing: validation needs JavaScript</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> HTML validation needs no programming — but never trust it as protection; the server must check too.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="03-html-form-validation.html" rel="prev"><small>← Previous</small>Form Validation</a><a class="next" href="05-html-project-1-a-registration-form.html" rel="next"><small>Next →</small>Project 1: A Registration Form</a></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

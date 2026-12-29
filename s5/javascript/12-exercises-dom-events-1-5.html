@@ -13,4 +13,74 @@
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>A text input for a name. As the visitor types (<code>"input"</code> event), a heading updates: <code>Hello, Ana!</code></li><li>When the input is empty, show <code>Hello, friend!</code></li></ul></div>
 <h2 id="exercise-5">Exercise 5 — Mini calculator</h2>
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Two number inputs and four buttons: <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>.</li><li>Clicking a button shows the result. Remember <code>Number()</code>!</li><li>Handle division by zero with a friendly message instead of <code>Infinity</code>.</li></ul></div>
-<div class="pager"><a class="prev" href="11-6-the-dom-and-events.html" rel="prev"><small>← Previous</small>6. The DOM and Events</a><a class="next" href="13-project-2-to-do-list.html" rel="next"><small>Next →</small>Project 2: To-Do List</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does <code>area(3, 4)</code> return for <code>function area(w, h) { return w * h; }</code>, and what if return were missing?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">7; without return it gives back 0</button>
+    <button type="button" class="quiz-opt" data-correct="true">12; without return the function gives back undefined</button>
+    <button type="button" class="quiz-opt">"w * h"; without return it throws an error</button>
+    <button type="button" class="quiz-opt">12; console.log inside would return the same</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> console.log only shows a value; return hands it back so the program can use it.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does <code>const double = (n) =&gt; n * 2;</code> make <code>double(21)</code> equal?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">undefined — arrow functions need return</button>
+    <button type="button" class="quiz-opt" data-correct="true">42 — with a single expression the return is automatic</button>
+    <button type="button" class="quiz-opt">"n * 2"</button>
+    <button type="button" class="quiz-opt">An error: functions need the function keyword</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Arrow functions are a shorter way to write functions; default parameters like <code>name = "friend"</code> fill in missing arguments.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> With <code>subjects = ["Maths", "English", "Science"]</code>, what are <code>subjects[0]</code> and <code>subjects.length</code> after <code>subjects.push("Art")</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>"Maths"</code> and 4</button>
+    <button type="button" class="quiz-opt"><code>"Art"</code> and 3</button>
+    <button type="button" class="quiz-opt"><code>"Maths"</code> and 3</button>
+    <button type="button" class="quiz-opt">An error: const arrays cannot change</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Counting starts at 0; push adds at the end, pop removes the last, includes tests membership.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> With <code>student = { name: "Ana", grades: [8, 7, 9] }</code>, what is <code>student.grades[1]</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">7</button>
+    <button type="button" class="quiz-opt">8</button>
+    <button type="button" class="quiz-opt">"Ana"</button>
+    <button type="button" class="quiz-opt">9</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Objects use curly braces and named properties; arrays use square brackets and numbered positions.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> How do you select the element <code>&lt;h1 id="title"&gt;</code> and change its text?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>document.querySelector(".title")</code>, then set its <code>value</code></button>
+    <button type="button" class="quiz-opt"><code>document.getElementByTag("title")</code></button>
+    <button type="button" class="quiz-opt">You cannot change text after the page loads</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>document.querySelector("#title")</code>, then set its <code>textContent</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> querySelector uses CSS selectors: #id, .class or a tag name; it returns the first match.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> In <code>btn.addEventListener("click", () =&gt; { clicks++; })</code>, when does the arrow function run?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Immediately, once, when the page loads</button>
+    <button type="button" class="quiz-opt">Only when the page is closed</button>
+    <button type="button" class="quiz-opt" data-correct="true">Later, on each click — the browser calls it; it is not called immediately</button>
+    <button type="button" class="quiz-opt">Never: click is not a real event</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Events include click, input, submit and keydown. Reading an input gives a string — convert with Number().</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="11-6-the-dom-and-events.html" rel="prev"><small>← Previous</small>6. The DOM and Events</a><a class="next" href="13-project-2-to-do-list.html" rel="next"><small>Next →</small>Project 2: To-Do List</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -22,4 +22,74 @@
    <span class="tk">COUNT</span>(*)
 <span class="tk">FROM</span> fake_apps
 <span class="tk">GROUP</span> <span class="tk">BY</span> price;</code></pre></div>
-<div class="pager"><a class="prev" href="12-warm-up-4-aggregate-functions.html" rel="prev"><small>← Previous</small>Warm-up 4: Aggregate Functions</a><a class="next" href="14-project-5-startups.html" rel="next"><small>Next →</small>Project 5: Startups</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Which statement adds a new row to a table, and which edits an existing row?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>CREATE TABLE</code> adds a row; <code>ALTER TABLE</code> edits it</button>
+    <button type="button" class="quiz-opt"><code>SELECT</code> adds; <code>DELETE FROM</code> edits</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>INSERT INTO</code> adds a row; <code>UPDATE</code> edits a row</button>
+    <button type="button" class="quiz-opt"><code>UPDATE</code> adds; <code>INSERT INTO</code> edits</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> CREATE TABLE makes the table, ALTER TABLE changes its structure, DELETE FROM removes rows.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does <code>SELECT DISTINCT genre FROM movies;</code> return?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">All rows, sorted by genre</button>
+    <button type="button" class="quiz-opt">Only movies whose genre is distinct</button>
+    <button type="button" class="quiz-opt" data-correct="true">Each genre once — duplicate values are filtered out</button>
+    <button type="button" class="quiz-opt">The number of genres</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> DISTINCT returns unique values; AS renames a column or table in the result.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Which condition matches names starting with A, like Ana and Ali?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>WHERE name LIKE 'A_'</code></button>
+    <button type="button" class="quiz-opt"><code>WHERE name = 'A%'</code></button>
+    <button type="button" class="quiz-opt"><code>WHERE name LIKE '%A'</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>WHERE name LIKE 'A%'</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> % matches any number of characters; _ matches exactly one, as in 'Se_en'.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> <code>WHERE year BETWEEN 1990 AND 1999</code> — is a movie from 1999 included?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">No — the upper limit is excluded, like range()</button>
+    <button type="button" class="quiz-opt" data-correct="true">Yes — BETWEEN includes both limits</button>
+    <button type="button" class="quiz-opt">Only if you add OR year = 1999</button>
+    <button type="button" class="quiz-opt">BETWEEN works only on text</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Combine conditions with AND and OR; ORDER BY sorts and LIMIT caps how many rows return.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> What is the difference between <code>COUNT()</code> and <code>SUM(price)</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">COUNT counts rows; SUM adds up the values in the price column</button>
+    <button type="button" class="quiz-opt">COUNT adds values; SUM counts rows</button>
+    <button type="button" class="quiz-opt">Both count rows, SUM also sorts them</button>
+    <button type="button" class="quiz-opt">SUM works only with GROUP BY</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Aggregate functions combine many rows into one value: COUNT, SUM, MAX, MIN, AVG, ROUND.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> You want the average price per category, keeping only categories averaging over 10. Which clauses?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>WHERE AVG(price) &gt; 10</code> with <code>ORDER BY category</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>GROUP BY category</code> with <code>HAVING AVG(price) &gt; 10</code></button>
+    <button type="button" class="quiz-opt"><code>DISTINCT category</code> with <code>LIMIT 10</code></button>
+    <button type="button" class="quiz-opt"><code>CASE</code> with <code>BETWEEN</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> GROUP BY combines rows per category; HAVING filters on the aggregate result, WHERE filters rows before grouping.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="12-warm-up-4-aggregate-functions.html" rel="prev"><small>← Previous</small>Warm-up 4: Aggregate Functions</a><a class="next" href="14-project-5-startups.html" rel="next"><small>Next →</small>Project 5: Startups</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

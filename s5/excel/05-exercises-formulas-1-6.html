@@ -15,4 +15,63 @@
 <p>A meal costs 96.40 for 4 people, plus a 10% tip stored in its own cell. Calculate the total with tip and the amount per person. <em>Check: 26.51 per person.</em></p>
 <h2 id="exercise-6">Exercise 6 — Find the mistake</h2>
 <p>A classmate typed <code>=B2+B3+B4/3</code> to average three grades and got a strange result. Write the correct formula with brackets, and one sentence explaining the mistake.</p>
-<div class="pager"><a class="prev" href="04-warm-up-2-formulas.html" rel="prev"><small>← Previous</small>Warm-up 2: Formulas</a><a class="next" href="06-3-functions.html" rel="next"><small>Next →</small>3. Functions</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A cell shows the number 42 aligned to the left. What does that tell you?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Excel is treating it as text, so it will not calculate — retype it without spaces or symbols</button>
+    <button type="button" class="quiz-opt">It is a formula result</button>
+    <button type="button" class="quiz-opt">The column is too narrow</button>
+    <button type="button" class="quiz-opt">It is a date stored as a number</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Text aligns left, numbers align right. Dates are stored as numbers, so you can calculate with them.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does <code>=2+3*4</code> give, and what does <code>=(2+3)*4</code> give?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">20 and 14</button>
+    <button type="button" class="quiz-opt">14 and 14</button>
+    <button type="button" class="quiz-opt">24 and 20</button>
+    <button type="button" class="quiz-opt" data-correct="true">14 and 20 — multiplication before addition, brackets change the order</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Powers first, then multiplication and division, then addition and subtraction.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Formula <code>=B2*C2</code> in D2 is copied down to D3. What does it become, and why?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It stays <code>=B2*C2</code> — references never move</button>
+    <button type="button" class="quiz-opt"><code>=C2*D2</code> — references move sideways</button>
+    <button type="button" class="quiz-opt">An error: formulas cannot be copied</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>=B3*C3</code> — relative references move with the formula</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> That is why you write a formula once and fill it down a whole column with the fill handle.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> The VAT rate lives in B6 and every row must use it. Which formula copies down correctly?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>=B2*(1+B6)</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>=B2*(1+$B$6)</code> — the $ signs fix the column and row</button>
+    <button type="button" class="quiz-opt"><code>=B2*(1+B$6)</code> only fixes the column, which is enough</button>
+    <button type="button" class="quiz-opt"><code>=$B$2*(1+B6)</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Press F4 while writing a reference to add the dollar signs. Values shared by every row live in one labelled cell.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A cell shows <code>#####</code>. What is wrong?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Division by zero</button>
+    <button type="button" class="quiz-opt">The formula points to a deleted cell</button>
+    <button type="button" class="quiz-opt" data-correct="true">Nothing is broken: the column is too narrow to show the number</button>
+    <button type="button" class="quiz-opt">Text was used where a number was expected</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> #DIV/0! is division by zero, #VALUE! is text in a calculation, #REF! is a deleted reference.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="04-warm-up-2-formulas.html" rel="prev"><small>← Previous</small>Warm-up 2: Formulas</a><a class="next" href="06-3-functions.html" rel="next"><small>Next →</small>3. Functions</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

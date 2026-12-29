@@ -58,11 +58,59 @@
 <div class="tasks"><strong>Your turn</strong><ol><li>Take the page of the previous exercise and make the images flexible with <code>max-width: 100%</code>.</li><li>Add a media query: when the window is <strong>at most 700px wide</strong>, <code>main</code> becomes a column and the <code>aside</code> takes the whole width.</li></ol></div>
 <h2 id="exercise-5-a-badge">Exercise 5: a badge</h2>
 <div class="tasks"><strong>Your turn</strong><ol><li>Put a red round label <em>New!</em> in the <strong>top-right corner</strong> of one of your cards (use <code>position: relative</code> on the card and <code>position: absolute</code> on the label).</li></ol></div>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A box has <code>width: 200px; padding: 20px; border: 4px solid black;</code> with default box-sizing. How wide is it really?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">200 px exactly</button>
+    <button type="button" class="quiz-opt">224 px</button>
+    <button type="button" class="quiz-opt">240 px</button>
+    <button type="button" class="quiz-opt" data-correct="true">248 px — width is only the content; padding and border add on both sides</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> 200 + 20 + 20 + 4 + 4 = 248. With <code>box-sizing: border-box</code> the width includes padding and border.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What do <code>padding</code> and <code>margin</code> each control?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Padding is space inside the box, margin is space outside, between neighbours</button>
+    <button type="button" class="quiz-opt">Padding is outside, margin is inside</button>
+    <button type="button" class="quiz-opt">Both control the same space; margin is the newer name</button>
+    <button type="button" class="quiz-opt">Padding moves the box, margin resizes it</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Content → padding → border → margin, from inside out. <code>margin: 0 auto</code> centres a block that has a width.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Your flex items refuse to line up in a row. What is the most common cause?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The items need <code>float: left</code></button>
+    <button type="button" class="quiz-opt">Flexbox only works on lists</button>
+    <button type="button" class="quiz-opt">The container needs a fixed height in pixels</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>display: flex</code> was put on the items instead of on the container</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Apply <code>display: flex</code> to the container; its direct children become flex items.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> In a flex row, which property spreads items to opposite ends, and which centres them vertically?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>justify-content: space-between</code> along the row; <code>align-items: center</code> across it</button>
+    <button type="button" class="quiz-opt"><code>align-items: space-between</code>; <code>justify-content: center</code></button>
+    <button type="button" class="quiz-opt"><code>flex-direction: space-between</code>; <code>gap: center</code></button>
+    <button type="button" class="quiz-opt"><code>text-align: justify</code>; <code>vertical-align: middle</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> justify-content works along the main axis, align-items on the other axis; gap spaces the items.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="08-css-layout-with-flexbox.html" rel="prev"><small>← Previous</small>Layout with Flexbox</a><a class="next" href="10-css-styling-forms.html" rel="next"><small>Next →</small>Styling Forms</a></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

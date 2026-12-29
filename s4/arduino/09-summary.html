@@ -13,4 +13,74 @@
 <li><code>setup()</code> runs once, <code>loop()</code> runs forever: sense → decide → act.</li>
 <li>Print raw sensor values before trusting thresholds — calibrate in your own room.</li>
 <li>Change one thing, test, repeat. Long <code>delay()</code> means deaf and blind; prefer <code>millis()</code> when the board must stay responsive.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-distance-alarm.html" rel="prev"><small>← Previous</small>Project 2: Distance Meter with Warning Alarm</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Your LDR night-light switches on at the wrong moment in your classroom. What is the course's advice?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Copy the threshold 400 from the example exactly</button>
+    <button type="button" class="quiz-opt">Remove the 10 kΩ resistor from the divider</button>
+    <button type="button" class="quiz-opt">Use <code>digitalRead</code> instead of <code>analogRead</code></button>
+    <button type="button" class="quiz-opt" data-correct="true">Print the raw values in your room, note bright and covered readings, and choose a threshold halfway between them</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> That is calibration: thresholds depend on your room's light, so measure first and pick halfway.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A TMP36 gives <code>volts = 0.75</code>. Using <code>celsius = (volts - 0.5) * 100</code>, what is the temperature?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">25 °C</button>
+    <button type="button" class="quiz-opt">75 °C</button>
+    <button type="button" class="quiz-opt">7.5 °C</button>
+    <button type="button" class="quiz-opt">125 °C</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> (0.75 − 0.5) × 100 = 25 °C. The TMP36 outputs 0.5 V at 0 °C and rises 10 mV per degree.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Why does the HC-SR04 distance formula divide the echo time by 2?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Because the sensor has two pins, Trig and Echo</button>
+    <button type="button" class="quiz-opt" data-correct="true">The ping travels to the object and back, so the time covers twice the distance</button>
+    <button type="button" class="quiz-opt">To convert centimetres into metres</button>
+    <button type="button" class="quiz-opt">Because sound slows down on the way back</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Distance = time × 0.0343 ÷ 2: the round trip is twice the distance you want.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> What does <code>tone(8, 440, 300)</code> do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Sets pin 8 to 440 V for 300 seconds</button>
+    <button type="button" class="quiz-opt">Reads a 440 Hz sound from pin 8</button>
+    <button type="button" class="quiz-opt">Blinks pin 8 exactly 440 times</button>
+    <button type="button" class="quiz-opt" data-correct="true">Plays a 440 Hz note (the musical note A) on pin 8 for 300 ms</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>tone(pin, frequency, duration)</code> sings at that frequency; 880 Hz would be A one octave higher.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Your project must react to a button while an LED pattern runs. Why is a long <code>delay(4000)</code> a problem?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It uses up the board's memory</button>
+    <button type="button" class="quiz-opt" data-correct="true">It freezes the whole board: no button reading or sensor checks for 4 seconds</button>
+    <button type="button" class="quiz-opt">It switches all pins to INPUT</button>
+    <button type="button" class="quiz-opt">It makes the Serial Monitor print gibberish</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>delay()</code> is closing your eyes and counting; <code>millis()</code> lets you glance at the clock and keep working.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Which pins should you leave free while learning, and why?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Pins 3, 5 and 6, because they are PWM pins</button>
+    <button type="button" class="quiz-opt">Pins A0–A5, because they are only for power</button>
+    <button type="button" class="quiz-opt" data-correct="true">Pins 0 and 1, because USB communication uses them</button>
+    <button type="button" class="quiz-opt">Pin 13, because it has no LED</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Pins 0 and 1 carry the USB traffic for uploading and the Serial Monitor, so leave them free.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="08-project-2-distance-alarm.html" rel="prev"><small>← Previous</small>Project 2: Distance Meter with Warning Alarm</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

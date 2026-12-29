@@ -15,4 +15,74 @@
 <p>Match the port to the activity: 443, 53, 22, 80 — (a) looking up a domain name, (b) an encrypted web page, (c) an old unencrypted web page, (d) secure remote login. Then: why does your browser not need you to type the port?</p>
 <h2 id="exercise-6">Exercise 6 — The journey of a packet</h2>
 <p>Put these steps in order and write one sentence for each: the server replies in packets · your browser asks DNS for the address · packets cross several routers · you type a web address · your device sends packets to the gateway · the browser reassembles and displays the page.</p>
-<div class="pager"><a class="prev" href="05-3-how-data-travels.html" rel="prev"><small>← Previous</small>3. How Data Travels</a><a class="next" href="07-4-dns-and-the-web.html" rel="next"><small>Next →</small>4. DNS and the Web</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Your home Wi-Fi and the links between cities are examples of what?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Both are LANs</button>
+    <button type="button" class="quiz-opt">A WAN at home and a LAN between cities</button>
+    <button type="button" class="quiz-opt">Neither: networks need cables</button>
+    <button type="button" class="quiz-opt" data-correct="true">A LAN (local, yours) and a WAN (wide-area, the providers') — the internet connects LANs</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The internet is a network of networks, all speaking the same protocols; no single company owns it.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which device connects your LAN to the internet, and which connects many wired devices inside the LAN?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The router connects to the internet; a switch connects wired devices inside</button>
+    <button type="button" class="quiz-opt">The switch connects to the internet; the router is for Wi-Fi only</button>
+    <button type="button" class="quiz-opt">The modem does both jobs alone</button>
+    <button type="button" class="quiz-opt">An access point routes between networks</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> At home one box often combines modem + router + access point, with a small switch for cable ports.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Thousands of homes all use 192.168.1.42 at the same time without clashing. Why?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">It is a private address inside the LAN; the router translates (NAT) to the home's one public address</button>
+    <button type="button" class="quiz-opt">IP addresses do not need to be unique</button>
+    <button type="button" class="quiz-opt">Each home has its own internet</button>
+    <button type="button" class="quiz-opt">192.168.1.42 is a public address reserved for homes</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Private ranges include 192.168.x.x and 10.x.x.x; your provider assigns the public address.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> When your phone joins the Wi-Fi, what does DHCP give it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">An IP address automatically, plus the default gateway and the DNS server</button>
+    <button type="button" class="quiz-opt">A new MAC address</button>
+    <button type="button" class="quiz-opt">A public IP address of its own</button>
+    <button type="button" class="quiz-opt">The Wi-Fi password</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The gateway is the door out of the LAN. The mask 255.255.255.0 (/24) means the last number identifies the device.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A photo is sent across the internet. How does it travel?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">As one single block along one fixed route</button>
+    <button type="button" class="quiz-opt" data-correct="true">Chopped into packets, each labelled with addresses and a sequence number, reassembled on arrival</button>
+    <button type="button" class="quiz-opt">Printed, scanned and re-sent by each router</button>
+    <button type="button" class="quiz-opt">Only after the whole route is reserved</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Packet switching is why the internet is robust: if one route fails, packets go another way.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Why does a video call use UDP while a web page uses TCP?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">UDP is more reliable than TCP</button>
+    <button type="button" class="quiz-opt">TCP cannot carry video at all</button>
+    <button type="button" class="quiz-opt" data-correct="true">UDP is fast and drops a frame rather than pausing; TCP guarantees everything arrives, in order</button>
+    <button type="button" class="quiz-opt">Web pages are smaller, so they need the careful protocol</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> TCP is registered mail with tracking; UDP is shouting across a field. Ports find the app: 443 HTTPS, 53 DNS.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="05-3-how-data-travels.html" rel="prev"><small>← Previous</small>3. How Data Travels</a><a class="next" href="07-4-dns-and-the-web.html" rel="next"><small>Next →</small>4. DNS and the Web</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

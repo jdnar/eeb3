@@ -76,11 +76,59 @@
 <p>Define a function <code>divisible(a, b)</code> that returns <code>True</code> if <code>a</code> is divisible by <code>b</code>, <code>False</code> otherwise. Then write a program that reads two integers <code>x</code>, <code>y</code> and shows the result of <code>divisible(x, y)</code>.</p>
 <div class="callout tip"><strong>Tip:</strong> Use the modulus operator <code>%</code>, which gives the remainder of a division. If there is no remainder, the number is divisible: <code>if a % b == 0:</code>.</div>
 <div class="callout tip"><strong>Tip:</strong> Want more practice with functions? The next section, <a href="04-functions-practice.html">Functions Practice</a>, has 46 graded exercises and 5 mini-projects that also review the content of S4.</div>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does <code>print(area(3, 4))</code> show for <code>def area(w, h): return w * h</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>7</code></button>
+    <button type="button" class="quiz-opt"><code>area(3, 4)</code></button>
+    <button type="button" class="quiz-opt">Nothing: functions cannot be printed</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>12</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Calling the function replaces the call with the returned value.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A function prints a result but has no <code>return</code>. What does the caller receive?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>None</code> — printing shows a value, return hands it back</button>
+    <button type="button" class="quiz-opt">The printed text as a string</button>
+    <button type="button" class="quiz-opt">The last variable created inside</button>
+    <button type="button" class="quiz-opt">An error</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Without return you cannot do <code>total = f() + g()</code>; the value is shown but not usable.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Inside a function you create <code>result = a + b</code>. Can the main program use <code>result</code> afterwards?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Yes, all variables are shared everywhere</button>
+    <button type="button" class="quiz-opt">Only if the function is called twice</button>
+    <button type="button" class="quiz-opt" data-correct="true">No — variables created inside a function are local to it</button>
+    <button type="button" class="quiz-opt">Only if result is a number</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A function is a black box: parameters go in, a value comes back with return.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> How does a function return two values, and how do you read them?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Two separate <code>return</code> lines, read in order</button>
+    <button type="button" class="quiz-opt"><code>print(a, b)</code>, read from the screen</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>return (a, b)</code>, then read them with <code>result[0]</code> and <code>result[1]</code></button>
+    <button type="button" class="quiz-opt">It is impossible; functions return one value only</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Return a tuple and index into it.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
 <div class="pager"><a class="prev" href="02-warm-up-1-functions.html" rel="prev"><small>← Previous</small>Warm-up 1: Functions</a><a class="next" href="04-functions-practice.html" rel="next"><small>Next →</small>Functions Practice</a></div>
 
 </article>
 </main>
 </div>
-<script src="../../assets/app.js"></script>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
 </body>
 </html>

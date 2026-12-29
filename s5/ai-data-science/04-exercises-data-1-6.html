@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Spot the dirty data</h2>
 <p>A dataset of ages contains <code>[12, 13, 12, -3, 14, 250, 13, None]</code>. Write code that keeps only plausible ages (say 5 to 20, and not <code>None</code>), prints how many values were removed, and computes the mean of the clean data. Why is reporting the removed count part of honest data science?</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>All six exercises run without errors.</li><li>You can explain mean vs median and one cleaning decision you made.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-data-datasets-and-exploring.html" rel="prev"><small>← Previous</small>2. Data, Datasets and Exploring with Python</a><a class="next" href="05-3-training-a-simple-classifier.html" rel="next"><small>Next →</small>3. Training a Simple Classifier</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s4s5 -->
+<h2>Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is the difference between a hand-written rule and machine learning?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Rules run on computers, ML runs on paper</button>
+    <button type="button" class="quiz-opt" data-correct="true">A person chooses the rule's numbers; ML learns the pattern from examples</button>
+    <button type="button" class="quiz-opt">ML never makes mistakes, rules always do</button>
+    <button type="button" class="quiz-opt">Rules need data, ML needs no data at all</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Instead of writing every rule, you show the computer many examples and it learns the boundary itself.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A spam filter is trained on millions of emails labelled “spam” or “not spam”. What kind of learning is this?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Unsupervised learning — it finds groups by itself</button>
+    <button type="button" class="quiz-opt">Reinforcement learning — it learns from rewards</button>
+    <button type="button" class="quiz-opt">No learning: spam filters are hand-written rules</button>
+    <button type="button" class="quiz-opt" data-correct="true">Supervised learning — the examples come with correct answers (labels)</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Photo → “cat”, email → “spam”: labelled examples teach the model to predict the label for new cases.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> In a dataset table, what are the rows and columns?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Each row is one example; each column is a feature, and one column may be the label to predict</button>
+    <button type="button" class="quiz-opt">Rows are features and columns are examples</button>
+    <button type="button" class="quiz-opt">Rows are labels and columns are predictions</button>
+    <button type="button" class="quiz-opt">It does not matter; tables have no structure</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> One student per row, sleep and score as features, and the answer you want to predict as the label.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Your data has <code>" ana "</code>, <code>"7.5"</code> as text, and a missing value <code>None</code>. What must you do before calculating a mean?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Nothing: Python ignores messy data automatically</button>
+    <button type="button" class="quiz-opt" data-correct="true">Clean it: strip and fix capitals, convert text to numbers, and decide what to do with missing rows</button>
+    <button type="button" class="quiz-opt">Delete the whole dataset and start again</button>
+    <button type="button" class="quiz-opt">Replace every value with the mean</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Otherwise your mean is quietly wrong. Write down your cleaning decisions — hiding them is the real mistake.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> One student slept 25 hours (a data error) among values around 7. Which summary resists this extreme value?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The mean — sum divided by count</button>
+    <button type="button" class="quiz-opt" data-correct="true">The median — the middle value when sorted</button>
+    <button type="button" class="quiz-opt">The range — max minus min</button>
+    <button type="button" class="quiz-opt">The count of students</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The mean is sensitive to extremes; the median is robust when one value is huge.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> What does this print? <code>counts = {}</code> then for each subject in <code>["Maths", "Art", "Maths"]</code>: <code>counts[s] = counts.get(s, 0) + 1</code>, then <code>print(counts)</code></p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>{"Maths": 1, "Art": 1}</code></button>
+    <button type="button" class="quiz-opt"><code>["Maths", "Art", "Maths"]</code></button>
+    <button type="button" class="quiz-opt"><code>3</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>{"Maths": 2, "Art": 1}</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Counting categories with a dictionary is the basis of most charts — and of the text bar chart with # characters.</div>
+</div>
+<!-- /ict-quiz-s4s5 -->
+<div class="pager"><a class="prev" href="03-2-data-datasets-and-exploring.html" rel="prev"><small>← Previous</small>2. Data, Datasets and Exploring with Python</a><a class="next" href="05-3-training-a-simple-classifier.html" rel="next"><small>Next →</small>3. Training a Simple Classifier</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>
