@@ -1840,6 +1840,176 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "You have been playing for a long time. Your eyes sting and you feel irritable. What is the best next step?",
+  "options": [
+   "Take a pause: look far away, stretch and drink some water",
+   "Turn the volume up and keep playing",
+   "Skip dinner so you can finish the level",
+   "Rub your eyes hard and sit closer to the screen"
+  ],
+  "correct": 0,
+  "explanation": "Stinging eyes and irritability are signals to pause. Looking far away, moving and drinking water help your body and mood recover.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Which is a sign that your body may need a screen pause?",
+  "options": [
+   "Your homework is finished",
+   "Your neck hurts and you keep yawning",
+   "You remember a funny video",
+   "Your battery is fully charged"
+  ],
+  "correct": 1,
+  "explanation": "A sore neck, tired eyes, headaches or yawning can mean your body needs movement and rest, not more screen time.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "How can you notice the effect screens have on your mood?",
+  "options": [
+   "Never think about how you feel",
+   "Only ask whether you won the game",
+   "Pause and name your feeling: calm, excited, annoyed or tired",
+   "Compare your followers with everyone else&#x27;s"
+  ],
+  "correct": 2,
+  "explanation": "Naming your feeling helps you see whether an app leaves you calm and happy, or tense, annoyed or tired.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "A friend messages late at night, but you need to sleep. What is a kind and healthy reply?",
+  "options": [
+   "Stay awake all night chatting",
+   "Ignore your friend forever",
+   "Send an angry message",
+   "Say goodnight, put the device away and reply tomorrow"
+  ],
+  "correct": 3,
+  "explanation": "Sleep helps you learn and feel well. A friendly goodnight protects your rest without harming the friendship.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Which pause helps your brain reset best?",
+  "options": [
+   "Walk around, stretch and look out of the window for a few minutes",
+   "Switch from a game to fast videos",
+   "Scroll while eating as quickly as possible",
+   "Play another level while standing up"
+  ],
+  "correct": 0,
+  "explanation": "A real pause changes what your eyes and body are doing. Switching to another screen is usually not a rest.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Before homework, your phone keeps buzzing. What will help you concentrate?",
+  "options": [
+   "Keep it in your hand just in case",
+   "Put it on silent, face down or in another room until your break",
+   "Check every buzz immediately",
+   "Hide your homework"
+  ],
+  "correct": 1,
+  "explanation": "Removing the buzz removes the temptation. You can check messages calmly during a planned break.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "You feel left out after seeing photos of friends having fun. What is a helpful way to think?",
+  "options": [
+   "Everyone else&#x27;s life is perfect",
+   "You must post something better immediately",
+   "Photos show selected moments; talk to someone or do something you enjoy",
+   "You should delete all your friends"
+  ],
+  "correct": 2,
+  "explanation": "Photos rarely show the whole story. Talking to someone and doing something you enjoy can lift the feeling of being left out.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Which evening routine is healthiest?",
+  "options": [
+   "Use a bright screen in bed until you fall asleep",
+   "Drink an energy drink and game until midnight",
+   "Do homework in bed with videos playing",
+   "Stop screens before bed, read or prepare your bag, and keep a regular sleep time"
+  ],
+  "correct": 3,
+  "explanation": "A calm routine without screens before bed makes it easier to fall asleep and wake up refreshed.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "What does a balanced day look like?",
+  "options": [
+   "No screens ever again",
+   "A mix of screens, movement, friends or family, rest and offline hobbies",
+   "Screens only if nobody can see them",
+   "All your free time in one single app"
+  ],
+  "correct": 1,
+  "explanation": "Balance does not mean banning screens. It means technology is one part of the day, not the whole day.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "A video leaves you feeling angry or anxious. What should you do?",
+  "options": [
+   "Share it angrily with everyone",
+   "Keep watching similar videos for hours",
+   "Stop, breathe, and tell a trusted person if you are worried",
+   "Pretend your feelings do not matter"
+  ],
+  "correct": 2,
+  "explanation": "Stopping breaks the spiral. A trusted adult can help if something online worries or upsets you.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Word est un programme pour…",
   "options": [
    "Envoyer des e-mails",
@@ -3674,6 +3844,176 @@ window.EEB3_EXAM_BANK = [
   "lang": "fr",
   "page": "s1/fr/internet-research/09-summary.html",
   "index": 5
+ },
+ {
+  "question": "Tu joues depuis longtemps. Tes yeux piquent et tu te sens irritable. Que vaut-il mieux faire ?",
+  "options": [
+   "Faire une pause : regarder au loin, t&#x27;étirer et boire de l&#x27;eau",
+   "Monter le volume et continuer à jouer",
+   "Sauter le dîner pour finir le niveau",
+   "Te frotter fort les yeux et t&#x27;asseoir plus près de l&#x27;écran"
+  ],
+  "correct": 0,
+  "explanation": "Des yeux qui piquent et de l&#x27;irritabilité sont des signaux pour faire une pause. Regarder au loin, bouger et boire aident ton corps et ton humeur à récupérer.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Quel signe montre que ton corps a peut-être besoin d&#x27;une pause d&#x27;écran ?",
+  "options": [
+   "Tes devoirs sont terminés",
+   "Ton cou te fait mal et tu bâilles sans arrêt",
+   "Tu te souviens d&#x27;une vidéo drôle",
+   "Ta batterie est complètement chargée"
+  ],
+  "correct": 1,
+  "explanation": "Un cou douloureux, des yeux fatigués, un mal de tête ou des bâillements peuvent signifier que ton corps a besoin de mouvement et de repos.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Comment peux-tu remarquer l&#x27;effet des écrans sur ton humeur ?",
+  "options": [
+   "Ne jamais penser à ce que tu ressens",
+   "Te demander seulement si tu as gagné la partie",
+   "Faire une pause et nommer ton émotion : calme, excité, agacé ou fatigué",
+   "Comparer tes abonnés à ceux des autres"
+  ],
+  "correct": 2,
+  "explanation": "Nommer ton émotion t&#x27;aide à voir si une application te laisse calme et content, ou tendu, agacé ou fatigué.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Un ami t&#x27;écrit tard le soir, mais tu dois dormir. Quelle réponse est à la fois gentille et saine ?",
+  "options": [
+   "Rester éveillé toute la nuit à discuter",
+   "Ignorer ton ami pour toujours",
+   "Envoyer un message en colère",
+   "Dire bonne nuit, ranger l&#x27;appareil et répondre demain"
+  ],
+  "correct": 3,
+  "explanation": "Le sommeil t&#x27;aide à apprendre et à te sentir bien. Un bonne nuit amical protège ton repos sans abîmer l&#x27;amitié.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Quelle pause aide le mieux ton cerveau à repartir ?",
+  "options": [
+   "Marcher, t&#x27;étirer et regarder par la fenêtre quelques minutes",
+   "Passer d&#x27;un jeu à des vidéos rapides",
+   "Faire défiler ton écran en mangeant le plus vite possible",
+   "Jouer un niveau de plus debout"
+  ],
+  "correct": 0,
+  "explanation": "Une vraie pause change ce que font tes yeux et ton corps. Passer à un autre écran n&#x27;est généralement pas du repos.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Avant les devoirs, ton téléphone vibre sans arrêt. Qu&#x27;est-ce qui t&#x27;aidera à te concentrer ?",
+  "options": [
+   "Le garder dans ta main au cas où",
+   "Le mettre en silencieux, écran vers le bas ou dans une autre pièce jusqu&#x27;à ta pause",
+   "Regarder chaque vibration immédiatement",
+   "Cacher tes devoirs"
+  ],
+  "correct": 1,
+  "explanation": "Supprimer les vibrations supprime la tentation. Tu pourras regarder tes messages calmement pendant une pause prévue.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Tu te sens exclu après avoir vu des photos d&#x27;amis qui s&#x27;amusent. Quelle pensée peut t&#x27;aider ?",
+  "options": [
+   "La vie de tous les autres est parfaite",
+   "Tu dois publier tout de suite quelque chose de mieux",
+   "Les photos montrent des moments choisis ; parle à quelqu&#x27;un ou fais quelque chose que tu aimes",
+   "Tu devrais supprimer tous tes amis"
+  ],
+  "correct": 2,
+  "explanation": "Les photos montrent rarement toute l&#x27;histoire. Parler à quelqu&#x27;un et faire quelque chose que tu aimes peut atténuer le sentiment d&#x27;exclusion.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Quelle routine du soir est la plus saine ?",
+  "options": [
+   "Utiliser un écran lumineux au lit jusqu&#x27;à t&#x27;endormir",
+   "Boire une boisson énergisante et jouer jusqu&#x27;à minuit",
+   "Faire tes devoirs au lit avec des vidéos",
+   "Arrêter les écrans avant le coucher, lire ou préparer ton sac, et garder une heure de sommeil régulière"
+  ],
+  "correct": 3,
+  "explanation": "Une routine calme sans écran avant le coucher aide à s&#x27;endormir et à se réveiller en forme.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "À quoi ressemble une journée équilibrée ?",
+  "options": [
+   "Plus jamais d&#x27;écrans",
+   "Un mélange d&#x27;écrans, de mouvement, d&#x27;amis ou de famille, de repos et de loisirs hors ligne",
+   "Des écrans seulement si personne ne peut les voir",
+   "Tout ton temps libre dans une seule application"
+  ],
+  "correct": 1,
+  "explanation": "L&#x27;équilibre ne signifie pas interdire les écrans. La technologie est une partie de la journée, pas toute la journée.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Une vidéo te laisse en colère ou anxieux. Que devrais-tu faire ?",
+  "options": [
+   "La partager en colère avec tout le monde",
+   "Continuer à regarder des vidéos semblables pendant des heures",
+   "T&#x27;arrêter, respirer, et en parler à une personne de confiance si tu es inquiet",
+   "Faire comme si tes émotions ne comptaient pas"
+  ],
+  "correct": 2,
+  "explanation": "T&#x27;arrêter brise la spirale. Un adulte de confiance peut t&#x27;aider si quelque chose en ligne t&#x27;inquiète ou te bouleverse.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/fr/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 9
  },
  {
   "question": "Word es un programa para…",
@@ -5512,6 +5852,176 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "Llevas mucho tiempo jugando. Te pican los ojos y te sientes irritable. ¿Qué es lo mejor que puedes hacer?",
+  "options": [
+   "Hacer una pausa: mirar a lo lejos, estirarte y beber agua",
+   "Subir el volumen y seguir jugando",
+   "Saltarte la cena para terminar el nivel",
+   "Frotarte fuerte los ojos y sentarte más cerca de la pantalla"
+  ],
+  "correct": 0,
+  "explanation": "Los ojos que pican y la irritabilidad son señales para parar. Mirar a lo lejos, moverte y beber agua ayudan a tu cuerpo y a tu ánimo a recuperarse.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "¿Cuál es una señal de que tu cuerpo puede necesitar una pausa de pantallas?",
+  "options": [
+   "Has terminado los deberes",
+   "Te duele el cuello y no paras de bostezar",
+   "Recuerdas un vídeo divertido",
+   "Tu batería está totalmente cargada"
+  ],
+  "correct": 1,
+  "explanation": "El cuello dolorido, los ojos cansados, el dolor de cabeza o los bostezos pueden indicar que tu cuerpo necesita movimiento y descanso.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "¿Cómo puedes darte cuenta del efecto de las pantallas en tu estado de ánimo?",
+  "options": [
+   "No pensar nunca en cómo te sientes",
+   "Preguntarte solo si has ganado la partida",
+   "Parar y poner nombre a tu emoción: calma, emoción, enfado o cansancio",
+   "Comparar tus seguidores con los de los demás"
+  ],
+  "correct": 2,
+  "explanation": "Poner nombre a tu emoción te ayuda a ver si una aplicación te deja tranquilo y contento, o tenso, enfadado o cansado.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Un amigo te escribe tarde por la noche, pero necesitas dormir. ¿Cuál es una respuesta amable y sana?",
+  "options": [
+   "Quedarte despierto toda la noche chateando",
+   "Ignorar a tu amigo para siempre",
+   "Enviar un mensaje enfadado",
+   "Dar las buenas noches, guardar el dispositivo y responder mañana"
+  ],
+  "correct": 3,
+  "explanation": "Dormir te ayuda a aprender y a sentirte bien. Un buenas noches amistoso protege tu descanso sin dañar la amistad.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "¿Qué pausa ayuda mejor a que tu cerebro se reinicie?",
+  "options": [
+   "Caminar, estirarte y mirar por la ventana unos minutos",
+   "Pasar de un juego a vídeos rápidos",
+   "Desplazar la pantalla mientras comes lo más rápido posible",
+   "Jugar otro nivel de pie"
+  ],
+  "correct": 0,
+  "explanation": "Una pausa de verdad cambia lo que hacen tus ojos y tu cuerpo. Pasar a otra pantalla normalmente no es descansar.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Antes de los deberes, tu teléfono no para de vibrar. ¿Qué te ayudará a concentrarte?",
+  "options": [
+   "Tenerlo en la mano por si acaso",
+   "Ponerlo en silencio, boca abajo o en otra habitación hasta tu pausa",
+   "Mirar cada vibración inmediatamente",
+   "Esconder los deberes"
+  ],
+  "correct": 1,
+  "explanation": "Quitar las vibraciones quita la tentación. Podrás mirar los mensajes con calma en una pausa prevista.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Te sientes excluido después de ver fotos de amigos divirtiéndose. ¿Qué pensamiento puede ayudarte?",
+  "options": [
+   "La vida de todos los demás es perfecta",
+   "Debes publicar enseguida algo mejor",
+   "Las fotos muestran momentos elegidos; habla con alguien o haz algo que te guste",
+   "Deberías borrar a todos tus amigos"
+  ],
+  "correct": 2,
+  "explanation": "Las fotos rara vez muestran toda la historia. Hablar con alguien y hacer algo que te gusta puede aliviar la sensación de exclusión.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "¿Qué rutina nocturna es la más sana?",
+  "options": [
+   "Usar una pantalla brillante en la cama hasta dormirte",
+   "Tomar una bebida energética y jugar hasta medianoche",
+   "Hacer los deberes en la cama con vídeos",
+   "Dejar las pantallas antes de acostarte, leer o preparar la mochila y mantener un horario de sueño regular"
+  ],
+  "correct": 3,
+  "explanation": "Una rutina tranquila sin pantallas antes de dormir facilita dormirse y despertarse descansado.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "¿Cómo es un día equilibrado?",
+  "options": [
+   "Nunca más pantallas",
+   "Una mezcla de pantallas, movimiento, amigos o familia, descanso y aficiones sin conexión",
+   "Pantallas solo si nadie puede verlas",
+   "Todo tu tiempo libre en una sola aplicación"
+  ],
+  "correct": 1,
+  "explanation": "El equilibrio no significa prohibir las pantallas. La tecnología es una parte del día, no todo el día.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Un vídeo te deja enfadado o ansioso. ¿Qué deberías hacer?",
+  "options": [
+   "Compartirlo enfadado con todo el mundo",
+   "Seguir viendo vídeos parecidos durante horas",
+   "Parar, respirar y contárselo a una persona de confianza si estás preocupado",
+   "Hacer como si tus emociones no importaran"
+  ],
+  "correct": 2,
+  "explanation": "Parar rompe la espiral. Un adulto de confianza puede ayudarte si algo en línea te preocupa o te altera.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s1/es/safer-internet-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Using styles (Title, Heading 1, Normal) means…",
   "options": [
    "The document prints faster",
@@ -7142,6 +7652,176 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s2/audio-podcast/09-summary.html",
   "index": 5
+ },
+ {
+  "question": "What is the main job of most notifications?",
+  "options": [
+   "To bring you back to the app, even when nothing is urgent",
+   "To do your homework for you",
+   "To protect your sleep",
+   "To make your battery last longer"
+  ],
+  "correct": 0,
+  "explanation": "Many notifications are designed to pull your attention back. Ask yourself: is this urgent, or does the app just want me back?",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Your phone buzzes while you are talking with a friend face to face. What is the most respectful choice?",
+  "options": [
+   "Check it instantly every time",
+   "Let it wait, give your friend your attention and check later",
+   "Put the call on speaker",
+   "Leave the room without saying anything"
+  ],
+  "correct": 1,
+  "explanation": "The person in front of you deserves your attention. Most messages can wait a few minutes.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Which notification is worth keeping instant?",
+  "options": [
+   "Every single like",
+   "A game reward that is about to expire",
+   "A message from your family about being picked up, or an important school change",
+   "A suggested video you might enjoy"
+  ],
+  "correct": 2,
+  "explanation": "Keep instant alerts for people and information that really matter. The rest can arrive quietly or not at all.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "What does a screen-time number alone tell you?",
+  "options": [
+   "Exactly how happy you are",
+   "That all screen time is bad",
+   "Nothing, ever",
+   "How long you used it, but not whether it was useful, social, creative or draining"
+  ],
+  "correct": 3,
+  "explanation": "Time matters, but so does what you were doing and how it left you feeling. Creating, learning and chatting with friends are different from endless scrolling.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "What is a good way to reduce unwanted screen time?",
+  "options": [
+   "Turn off non-essential notifications and remove distracting apps from your home screen",
+   "Buy a brighter phone",
+   "Keep every red badge visible",
+   "Charge your phone next to your pillow"
+  ],
+  "correct": 0,
+  "explanation": "Fewer triggers means fewer automatic checks. Make the apps you value easy to reach and the distracting ones harder.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "An online friend expects instant replies at all hours and you feel under pressure. What is healthy?",
+  "options": [
+   "You must reply within seconds, day and night",
+   "It is fine to set boundaries: reply when you are free and explain your offline times",
+   "Send lots of messages until they answer",
+   "Share your password to prove your trust"
+  ],
+  "correct": 1,
+  "explanation": "Real friends respect boundaries. Nobody should have to be available all the time, and passwords stay private.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A group chat is making jokes about a classmate and everyone adds laughing emojis. What is best?",
+  "options": [
+   "Add an even funnier joke",
+   "Forward a screenshot to other groups",
+   "Do not join in; support your classmate privately and tell a trusted adult if it continues",
+   "Stay silent because things online do not count"
+  ],
+  "correct": 2,
+  "explanation": "Joining in or forwarding makes it worse. Supporting the person and telling an adult can stop the harm.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Which is a sign of a healthy online friendship?",
+  "options": [
+   "They demand to know your location at all times",
+   "They get angry when you spend time with other friends",
+   "They ask you to keep secrets from all adults",
+   "They respect your no, your boundaries and never pressure you to share private things"
+  ],
+  "correct": 3,
+  "explanation": "Healthy friendships respect boundaries, other friends and your privacy. Pressure and secrecy are warning signs.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "You check your phone first thing in the morning and last thing at night, and you sleep badly. What experiment could help for a week?",
+  "options": [
+   "Keep the phone under your pillow with notifications on",
+   "Charge it outside your bedroom or use a Do Not Disturb schedule, and use an alarm clock",
+   "Scroll faster so you finish sooner",
+   "Only check your phone in bed"
+  ],
+  "correct": 1,
+  "explanation": "Charging the phone outside the bedroom removes late-night and early-morning scrolling and usually improves sleep.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "After scrolling, you feel worse because you compared yourself with others. What is the best reflection question?",
+  "options": [
+   "How can I get more followers today?",
+   "Why is everyone better than me?",
+   "What was I looking for, how do I feel now, and what would help next?",
+   "Which app can hide this feeling fastest?"
+  ],
+  "correct": 2,
+  "explanation": "Reflecting on why you opened the app and how you feel now helps you choose what to do next, instead of scrolling on automatically.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 9
  },
  {
   "question": "Utiliser les styles (Titre, Titre 1, Normal) signifie…",
@@ -8776,6 +9456,176 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "Quel est le rôle principal de la plupart des notifications ?",
+  "options": [
+   "Te faire revenir dans l&#x27;application, même quand rien n&#x27;est urgent",
+   "Faire tes devoirs à ta place",
+   "Protéger ton sommeil",
+   "Faire durer ta batterie plus longtemps"
+  ],
+  "correct": 0,
+  "explanation": "Beaucoup de notifications sont conçues pour attirer ton attention. Demande-toi : est-ce urgent, ou l&#x27;application veut-elle simplement que je revienne ?",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ton téléphone vibre pendant que tu parles avec un ami en face à face. Quel est le choix le plus respectueux ?",
+  "options": [
+   "Le regarder immédiatement à chaque fois",
+   "Le laisser attendre, accorder ton attention à ton ami et regarder plus tard",
+   "Mettre l&#x27;appel sur haut-parleur",
+   "Quitter la pièce sans rien dire"
+  ],
+  "correct": 1,
+  "explanation": "La personne devant toi mérite ton attention. La plupart des messages peuvent attendre quelques minutes.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Quelle notification vaut la peine de rester immédiate ?",
+  "options": [
+   "Chaque mention j&#x27;aime",
+   "Une récompense de jeu sur le point d&#x27;expirer",
+   "Un message de ta famille sur l&#x27;heure où on vient te chercher, ou un changement important à l&#x27;école",
+   "Une vidéo suggérée qui pourrait te plaire"
+  ],
+  "correct": 2,
+  "explanation": "Garde les alertes immédiates pour les personnes et les informations vraiment importantes. Le reste peut arriver en silence, ou pas du tout.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Que te dit à lui seul le chiffre du temps d&#x27;écran ?",
+  "options": [
+   "Exactement à quel point tu es heureux",
+   "Que tout temps d&#x27;écran est mauvais",
+   "Rien, jamais",
+   "Combien de temps tu l&#x27;as utilisé, mais pas si c&#x27;était utile, social, créatif ou épuisant"
+  ],
+  "correct": 3,
+  "explanation": "Le temps compte, mais aussi ce que tu faisais et comment tu te sens après. Créer, apprendre et discuter avec des amis diffèrent du défilement sans fin.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Quelle est une bonne façon de réduire le temps d&#x27;écran non souhaité ?",
+  "options": [
+   "Désactiver les notifications non essentielles et retirer les applications distrayantes de ton écran d&#x27;accueil",
+   "Acheter un téléphone plus lumineux",
+   "Garder chaque badge rouge visible",
+   "Charger ton téléphone à côté de ton oreiller"
+  ],
+  "correct": 0,
+  "explanation": "Moins de déclencheurs signifie moins de vérifications automatiques. Rends les applications que tu apprécies faciles d&#x27;accès et les distrayantes plus difficiles.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Un ami en ligne attend des réponses immédiates à toute heure et tu te sens sous pression. Qu&#x27;est-ce qui est sain ?",
+  "options": [
+   "Tu dois répondre en quelques secondes, jour et nuit",
+   "C&#x27;est normal de poser des limites : réponds quand tu es libre et explique tes moments hors ligne",
+   "Envoyer plein de messages jusqu&#x27;à ce qu&#x27;il réponde",
+   "Partager ton mot de passe pour prouver ta confiance"
+  ],
+  "correct": 1,
+  "explanation": "Les vrais amis respectent les limites. Personne ne devrait devoir être disponible tout le temps, et les mots de passe restent privés.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Une discussion de groupe se moque d&#x27;un camarade et tout le monde ajoute des émojis qui rient. Que vaut-il mieux faire ?",
+  "options": [
+   "Ajouter une blague encore plus drôle",
+   "Transférer une capture d&#x27;écran à d&#x27;autres groupes",
+   "Ne pas participer ; soutenir ton camarade en privé et prévenir un adulte de confiance si cela continue",
+   "Rester silencieux parce que ce qui se passe en ligne ne compte pas"
+  ],
+  "correct": 2,
+  "explanation": "Participer ou transférer aggrave la situation. Soutenir la personne et prévenir un adulte peut arrêter le mal.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Quel est le signe d&#x27;une amitié en ligne saine ?",
+  "options": [
+   "Elle exige de connaître ta position à tout moment",
+   "Elle se fâche quand tu passes du temps avec d&#x27;autres amis",
+   "Elle te demande de garder des secrets vis-à-vis de tous les adultes",
+   "Elle respecte ton non, tes limites et ne te pousse jamais à partager des choses privées"
+  ],
+  "correct": 3,
+  "explanation": "Les amitiés saines respectent les limites, les autres amis et ta vie privée. La pression et les secrets sont des signes d&#x27;alerte.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Tu regardes ton téléphone dès le réveil et juste avant de dormir, et tu dors mal. Quelle expérience pourrait aider pendant une semaine ?",
+  "options": [
+   "Garder le téléphone sous ton oreiller avec les notifications activées",
+   "Le charger hors de ta chambre ou utiliser un horaire Ne pas déranger, et utiliser un réveil",
+   "Faire défiler plus vite pour finir plus tôt",
+   "Regarder ton téléphone seulement au lit"
+  ],
+  "correct": 1,
+  "explanation": "Charger le téléphone hors de la chambre supprime le défilement tard le soir et tôt le matin et améliore généralement le sommeil.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Après avoir fait défiler ton écran, tu te sens plus mal parce que tu t&#x27;es comparé aux autres. Quelle est la meilleure question de réflexion ?",
+  "options": [
+   "Comment obtenir plus d&#x27;abonnés aujourd&#x27;hui ?",
+   "Pourquoi tout le monde est-il meilleur que moi ?",
+   "Qu&#x27;est-ce que je cherchais, comment je me sens maintenant, et qu&#x27;est-ce qui m&#x27;aiderait ensuite ?",
+   "Quelle application peut cacher ce sentiment le plus vite ?"
+  ],
+  "correct": 2,
+  "explanation": "Réfléchir à la raison pour laquelle tu as ouvert l&#x27;application et à ce que tu ressens maintenant t&#x27;aide à choisir la suite, au lieu de continuer à défiler automatiquement.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/fr/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Usar estilos (Título, Título 1, Normal) significa…",
   "options": [
    "El documento se imprime más rápido",
@@ -10406,6 +11256,176 @@ window.EEB3_EXAM_BANK = [
   "lang": "es",
   "page": "s2/es/audio-podcast/09-summary.html",
   "index": 5
+ },
+ {
+  "question": "¿Cuál es la función principal de la mayoría de las notificaciones?",
+  "options": [
+   "Hacerte volver a la aplicación, aunque no haya nada urgente",
+   "Hacer tus deberes por ti",
+   "Proteger tu sueño",
+   "Hacer que tu batería dure más"
+  ],
+  "correct": 0,
+  "explanation": "Muchas notificaciones están diseñadas para atraer tu atención. Pregúntate: ¿es urgente o la aplicación solo quiere que vuelva?",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Tu teléfono vibra mientras hablas con un amigo cara a cara. ¿Cuál es la opción más respetuosa?",
+  "options": [
+   "Mirarlo al instante cada vez",
+   "Dejarlo esperar, prestar atención a tu amigo y mirarlo después",
+   "Poner la llamada en altavoz",
+   "Salir de la habitación sin decir nada"
+  ],
+  "correct": 1,
+  "explanation": "La persona que tienes delante merece tu atención. La mayoría de los mensajes pueden esperar unos minutos.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "¿Qué notificación merece seguir siendo inmediata?",
+  "options": [
+   "Cada me gusta",
+   "Una recompensa de un juego a punto de caducar",
+   "Un mensaje de tu familia sobre la hora de recogida, o un cambio importante en el colegio",
+   "Un vídeo sugerido que podría gustarte"
+  ],
+  "correct": 2,
+  "explanation": "Deja las alertas inmediatas para las personas y la información realmente importantes. El resto puede llegar en silencio o no llegar.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "¿Qué te dice por sí sola la cifra de tiempo de pantalla?",
+  "options": [
+   "Exactamente lo feliz que eres",
+   "Que todo el tiempo de pantalla es malo",
+   "Nada, nunca",
+   "Cuánto tiempo lo usaste, pero no si fue útil, social, creativo o agotador"
+  ],
+  "correct": 3,
+  "explanation": "El tiempo importa, pero también lo que hacías y cómo te sientes después. Crear, aprender y hablar con amigos es distinto de desplazar sin parar.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "¿Cuál es una buena forma de reducir el tiempo de pantalla no deseado?",
+  "options": [
+   "Desactivar las notificaciones no esenciales y quitar las aplicaciones que distraen de tu pantalla de inicio",
+   "Comprar un teléfono más brillante",
+   "Mantener visible cada insignia roja",
+   "Cargar el teléfono junto a tu almohada"
+  ],
+  "correct": 0,
+  "explanation": "Menos estímulos significa menos comprobaciones automáticas. Haz fáciles de alcanzar las aplicaciones que valoras y más difíciles las que distraen.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Un amigo en línea espera respuestas inmediatas a todas horas y te sientes presionado. ¿Qué es sano?",
+  "options": [
+   "Debes responder en segundos, día y noche",
+   "Está bien poner límites: responde cuando estés libre y explica tus momentos sin conexión",
+   "Enviar muchos mensajes hasta que responda",
+   "Compartir tu contraseña para demostrar tu confianza"
+  ],
+  "correct": 1,
+  "explanation": "Los amigos de verdad respetan los límites. Nadie debería tener que estar disponible siempre, y las contraseñas son privadas.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Un chat de grupo se burla de un compañero y todos añaden emojis de risa. ¿Qué es lo mejor?",
+  "options": [
+   "Añadir una broma aún más graciosa",
+   "Reenviar una captura de pantalla a otros grupos",
+   "No participar; apoyar a tu compañero en privado y avisar a un adulto de confianza si continúa",
+   "Quedarte callado porque lo que pasa en línea no cuenta"
+  ],
+  "correct": 2,
+  "explanation": "Participar o reenviar lo empeora. Apoyar a la persona y avisar a un adulto puede detener el daño.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "¿Cuál es una señal de una amistad en línea sana?",
+  "options": [
+   "Exige saber tu ubicación en todo momento",
+   "Se enfada cuando pasas tiempo con otros amigos",
+   "Te pide que guardes secretos frente a todos los adultos",
+   "Respeta tu no, tus límites y nunca te presiona para compartir cosas privadas"
+  ],
+  "correct": 3,
+  "explanation": "Las amistades sanas respetan los límites, a los demás amigos y tu privacidad. La presión y los secretos son señales de alerta.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Miras el teléfono nada más despertarte y justo antes de dormir, y duermes mal. ¿Qué experimento podría ayudar durante una semana?",
+  "options": [
+   "Mantener el teléfono bajo la almohada con las notificaciones activadas",
+   "Cargarlo fuera de tu habitación o usar un horario de No molestar, y usar un despertador",
+   "Desplazar más rápido para terminar antes",
+   "Mirar el teléfono solo en la cama"
+  ],
+  "correct": 1,
+  "explanation": "Cargar el teléfono fuera de la habitación elimina el desplazamiento a última hora y a primera hora, y suele mejorar el sueño.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Después de desplazar la pantalla, te sientes peor porque te has comparado con otros. ¿Cuál es la mejor pregunta para reflexionar?",
+  "options": [
+   "¿Cómo puedo conseguir más seguidores hoy?",
+   "¿Por qué todos son mejores que yo?",
+   "¿Qué estaba buscando, cómo me siento ahora y qué me ayudaría después?",
+   "¿Qué aplicación puede esconder este sentimiento más rápido?"
+  ],
+  "correct": 2,
+  "explanation": "Reflexionar sobre por qué abriste la aplicación y cómo te sientes ahora te ayuda a elegir qué hacer después, en lugar de seguir desplazando automáticamente.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s2/es/safer-internet-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 9
  },
  {
   "question": "Where is the centre of the Scratch stage, and which way do x and y grow?",
@@ -12652,6 +13672,176 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "Why is comparing yourself with people in your feed often unfair?",
+  "options": [
+   "Because everyone in a feed is older than you",
+   "Because feeds only show people you do not know",
+   "Because posts are selected, edited highlights, not complete real days",
+   "Because photos on social media are always fake"
+  ],
+  "correct": 2,
+  "explanation": "People usually post their best, edited moments. Comparing your ordinary day with a highlight reel is not a fair comparison.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "What is persuasive design?",
+  "options": [
+   "Design features built to influence your behaviour and keep you using an app",
+   "Design that makes an app easier to read for everyone",
+   "Design that protects your password from hackers",
+   "Design used only in adverts for expensive products"
+  ],
+  "correct": 0,
+  "explanation": "Persuasive design uses features such as infinite scroll and notifications to hold your attention for longer.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Which feature removes the natural stopping point in a feed?",
+  "options": [
+   "A profile picture",
+   "Infinite scroll",
+   "A search bar",
+   "A dark mode setting"
+  ],
+  "correct": 1,
+  "explanation": "Infinite scroll keeps loading new content, so there is never a clear moment that tells you that you have finished.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Why do many free apps try to keep you scrolling for as long as possible?",
+  "options": [
+   "To make your phone battery last longer",
+   "To help you finish your homework faster",
+   "Because the law requires long sessions",
+   "Because more time in the app means more adverts shown and more income"
+  ],
+  "correct": 3,
+  "explanation": "Many free apps earn money from advertising, so your attention and time are valuable to them.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "You watch several videos about skateboarding to the end. What will the algorithm probably do?",
+  "options": [
+   "Delete your account for watching too much",
+   "Show you fewer videos of every kind",
+   "Show you more skateboarding and similar content",
+   "Send your videos to your teachers"
+  ],
+  "correct": 2,
+  "explanation": "Watching to the end is a signal of interest, so the algorithm ranks similar content higher in your feed.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "What does FOMO mean, and how do apps use it?",
+  "options": [
+   "Fear of missing out; disappearing stories and alerts push you to check now",
+   "Fear of making mistakes; apps correct your spelling",
+   "Fun of meeting online; apps organise parties",
+   "Focus on my objectives; apps set your homework goals"
+  ],
+  "correct": 0,
+  "explanation": "FOMO is the fear of missing out. Expiring stories and urgent notifications use it to make you check immediately.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Which change would most directly reduce unhealthy social comparison in a redesigned feed?",
+  "options": [
+   "Adding more adverts between posts",
+   "Making videos autoplay with sound",
+   "Sending a notification for every new follower",
+   "Hiding like counts and follower numbers"
+  ],
+  "correct": 3,
+  "explanation": "Visible like and follower counts turn popularity into a score. Hiding them removes one strong source of comparison.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "You notice that one account always leaves you feeling bad about yourself. What is a good wellbeing response?",
+  "options": [
+   "Check the account more often to get used to it",
+   "Mute or unfollow the account and follow accounts that make you feel good",
+   "Create a second account to watch it secretly",
+   "Compare yourself with the account every morning"
+  ],
+  "correct": 1,
+  "explanation": "Curating your feed is taking back control: mute or unfollow accounts that trigger unhealthy comparison.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Which statement about emotional content in feeds is correct?",
+  "options": [
+   "Calm, boring content always spreads furthest",
+   "Algorithms remove every post that causes emotions",
+   "Content that triggers strong emotions often holds attention and spreads further",
+   "Emotions have no effect on what algorithms show"
+  ],
+  "correct": 2,
+  "explanation": "Anger, envy or surprise hold attention, so such content is often ranked higher and shared more.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "What is the best example of using an app with intention?",
+  "options": [
+   "Opening the app to message a friend, then stopping when you have finished",
+   "Opening the app every time a red badge appears",
+   "Scrolling until the feed runs out of new posts",
+   "Keeping notifications on during homework so you miss nothing"
+  ],
+  "correct": 0,
+  "explanation": "Intention means opening an app for a reason and stopping when you planned to, instead of letting design decide.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s3/safer-internet-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Where does the text inside <code>&lt;title&gt;</code> appear?",
   "options": [
    "In the browser tab (and in search results), not in the page itself",
@@ -13874,6 +15064,176 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s4/word-advanced/09-summary.html",
   "index": 5
+ },
+ {
+  "question": "What is a recommendation algorithm mainly trying to predict on most social media platforms?",
+  "options": [
+   "Which posts were published most recently",
+   "Which posts are the most educational for you",
+   "Which content is most likely to keep you watching and interacting",
+   "Which content your teachers would approve of"
+  ],
+  "correct": 2,
+  "explanation": "Most feeds are ranked to maximise engagement — watch time, clicks, likes and replies — not to show the newest or most educational content first.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "You watch one video about skateboarding tricks and stay to the end. What is the algorithm most likely to do next?",
+  "options": [
+   "Show you more skateboarding content, because your watch time is a signal of interest",
+   "Hide all skateboarding content to give you variety",
+   "Show only videos published in the last hour",
+   "Ask your permission before recommending anything else"
+  ],
+  "correct": 0,
+  "explanation": "Watch time is a strong signal. Staying to the end teaches the system that this topic holds your attention, so it offers more of it.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Why do autoplay and infinite scroll make it harder to stop?",
+  "options": [
+   "They make the screen brighter",
+   "They use more battery than other features",
+   "They only work late at night",
+   "They remove natural stopping points, so continuing requires no decision"
+  ],
+  "correct": 3,
+  "explanation": "When the next video starts by itself and the feed never ends, stopping becomes the active choice and continuing becomes the default.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "What is “attention residue”?",
+  "options": [
+   "The marks left on a screen by your fingers",
+   "Part of your mind staying with an interruption after you return to your task",
+   "Remembering everything you read on a feed",
+   "The feeling of being tired after sport"
+  ],
+  "correct": 1,
+  "explanation": "After an interruption, part of your attention stays with the message or video, so returning to homework takes longer and feels harder.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Which study setup is most likely to protect your concentration?",
+  "options": [
+   "Phone face up beside your book, with notifications on",
+   "Music videos playing in a second tab while you revise",
+   "Phone in another room, notifications silenced, messages checked at planned breaks",
+   "Replying to every message immediately so they do not pile up"
+  ],
+  "correct": 2,
+  "explanation": "Removing the phone and silencing alerts removes interruptions at the source. Planned breaks still let you check messages, but on your schedule.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Why does late-night scrolling harm sleep in two ways?",
+  "options": [
+   "It uses data and battery",
+   "It makes the room warmer and noisier",
+   "It deletes your alarms and reminders",
+   "It delays putting the device down, and stimulating content keeps your mind active afterwards"
+  ],
+  "correct": 3,
+  "explanation": "Scrolling pushes bedtime later, and exciting, funny or upsetting content can keep your brain racing even after the screen is off.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Which statement about screen time is most accurate?",
+  "options": [
+   "What the activity is, what it replaces and how you feel afterwards matter, not only the number of hours",
+   "All screen time is equally harmful",
+   "Screen time only matters if it is gaming",
+   "Under two hours is always healthy and over two hours is always harmful"
+  ],
+  "correct": 0,
+  "explanation": "Creating, learning and talking with family differ from passive scrolling. Judging by purpose, displacement and after-effects is more useful than hours alone.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "A post makes you angry and you comment on it. How does the platform usually interpret this?",
+  "options": [
+   "As a sign the post should be removed immediately",
+   "As engagement, which may lead it to show you more similar content",
+   "As proof that you dislike the topic, so it shows less of it",
+   "It ignores comments and only counts likes"
+  ],
+  "correct": 1,
+  "explanation": "Comments count as engagement even when they are negative. Emotional content often spreads precisely because it provokes reactions.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "In a debate, what is the fairest way to answer the other side?",
+  "options": [
+   "Repeat your own points more loudly",
+   "Attack the weakest version of their argument",
+   "Ignore their points and talk about something else",
+   "State their strongest argument accurately, then explain why your side still wins"
+  ],
+  "correct": 3,
+  "explanation": "Answering the strongest version of the opposing case — not a caricature — is both more honest and more persuasive.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Which personal change best matches the idea of “choose before you scroll”?",
+  "options": [
+   "Saying why you are opening an app and setting a stopping point before you start",
+   "Deleting every app on your phone forever",
+   "Only using your phone when a friend tells you to",
+   "Opening apps faster so you finish sooner"
+  ],
+  "correct": 0,
+  "explanation": "The goal is deliberate choice, not total abstinence: a purpose and a stopping point turn drifting into deciding.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s4/safer-internet-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 9
  },
  {
   "question": "A field has <code>id=\"firstname\"</code> but no <code>name</code>. What happens when the form is sent?",
@@ -16118,6 +17478,176 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s5/apis-web-data/09-summary.html",
   "index": 5
+ },
+ {
+  "question": "Which of these is part of your passive digital footprint?",
+  "options": [
+   "A photo you deliberately post",
+   "Location and viewing data collected in the background by apps",
+   "A comment you write under a video",
+   "Your username on a school project"
+  ],
+  "correct": 1,
+  "explanation": "Passive footprint is data collected about you without deliberate publishing — location, device details, viewing habits and inferences drawn from them.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Why can an old post become a problem years later?",
+  "options": [
+   "Old posts always become more popular over time",
+   "Platforms email old posts to employers automatically",
+   "Screenshots are illegal, so they never spread",
+   "Content is copied and kept, so it can resurface for a wider audience than intended"
+  ],
+  "correct": 3,
+  "explanation": "Digital content is easily copied and stored. A post meant for friends can resurface later, in front of people it was never meant for.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "What is the safest assumption when posting a photo of a friend?",
+  "options": [
+   "Ask their permission, because their footprint is theirs to control",
+   "Post it if it is funny; friends never mind",
+   "Post it if your account is private, whatever they think",
+   "Tag them so they can delete it from your account"
+  ],
+  "correct": 0,
+  "explanation": "Posting someone else&#x27;s image affects their footprint and reputation. Their consent matters, even on a private account, because content can be copied.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "An AI chatbot gives a confident, well-written answer about a health question. What should you do?",
+  "options": [
+   "Trust it, because fluent writing means it is accurate",
+   "Share it with friends before checking it",
+   "Verify it with a reliable source, because AI can sound confident while being wrong",
+   "Ask the chatbot to repeat it more slowly"
+  ],
+  "correct": 2,
+  "explanation": "AI systems generate plausible text, not guaranteed truth. Important claims — especially about health — need checking against reliable sources.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Why is confiding secrets in an AI chatbot different from confiding in a friend?",
+  "options": [
+   "Chatbots always tell your school what you write",
+   "The chatbot has no feelings or responsibility for you, and your words are data held by a company",
+   "Friends are legally required to keep secrets",
+   "Chatbots forget everything instantly, so it is completely private"
+  ],
+  "correct": 1,
+  "explanation": "A chatbot imitates understanding without having feelings or responsibility, and what you type is processed as data. For real distress, a trusted person can actually help.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Which AI use is most likely to support your wellbeing and learning?",
+  "options": [
+   "Asking AI to write your whole essay the night before",
+   "Comparing your appearance with generated images every evening",
+   "Using AI explanations to understand a topic, then writing the answer yourself",
+   "Chatting with AI instead of sleeping"
+  ],
+  "correct": 2,
+  "explanation": "Using AI as a tutor and then doing the work yourself builds understanding. Replacing your work, comparing yourself with generated images or losing sleep undermines wellbeing.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "What is a dark pattern?",
+  "options": [
+   "A design that tricks or pressures you into a choice, such as hiding the “no” option",
+   "Using an app in dark mode",
+   "A pattern of posting only at night",
+   "A security feature that locks your account"
+  ],
+  "correct": 0,
+  "explanation": "Dark patterns exploit design to steer you: hidden decline buttons, shaming language or confusing cancellation flows that benefit the company, not you.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Why do platforms rely so heavily on default settings?",
+  "options": [
+   "Defaults are required by law to be the healthiest option",
+   "Users always check and change every setting",
+   "Defaults cannot be changed once an account is created",
+   "Most people accept defaults, so the default effectively decides for them"
+  ],
+  "correct": 3,
+  "explanation": "Because most users never change settings, whoever chooses the default — notifications on, autoplay on, sharing on — largely chooses the behaviour.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Which of these is a plan rather than a wish?",
+  "options": [
+   "“I should use my phone less somehow.”",
+   "“Phones are bad for everyone.”",
+   "“No feeds before school, homework phone in the kitchen, review on Sunday.”",
+   "“I will be perfect from now on.”"
+  ],
+  "correct": 2,
+  "explanation": "A plan names specific behaviours, specific moments and a review point. Vague wishes and perfection promises give you nothing observable to follow.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "You break one of your plan&#x27;s rules on day three. What is the most useful response?",
+  "options": [
+   "Abandon the whole plan, since it has failed",
+   "Hide it from your log so the week looks perfect",
+   "Double every rule the next day as a punishment",
+   "Log it honestly, note what got in the way, and adjust the plan if needed"
+  ],
+  "correct": 3,
+  "explanation": "A plan is an experiment, not a test of character. Honest logging turns a slip into data you can use to make the plan more realistic.",
+  "subject": "Safer Internet Day 2027",
+  "subjectKey": "s5/safer-internet-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/safer-internet-day-2027/02-exercises.html",
+  "index": 9
  },
  {
   "question": "A school wants the fastest, most stable connection for 30 fixed classroom PCs, and a wireless link for the teacher's headset. Best pairing?",

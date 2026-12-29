@@ -1,6 +1,8 @@
 # EEB3 ICT — Courses by year
 
-Beginner-friendly courses as a static website (plain HTML, CSS and a little JavaScript — no build step, no dependencies). The site is organized by **year** (S1 to S7) and, inside each year, by **subject**. **S1 and S2 are trilingual**: opening `s1/` or `s2/` shows a language selector (English · Français · Español) and every S1/S2 subject is available in all three languages. English subjects keep their original folders (`s1/word/`, …) with the English subject index at `s1/en/`; French and Spanish live in `s1/fr/<subject>/` and `s1/es/<subject>/` (same for `s2/`). S3, S4, S5, S6 and S7 are in English. **S6 and S7** follow the European Schools ICT Complementary syllabus for S6–S7 (ref. 2019-05-D-24-en-2, 60 periods per year; the teacher chooses at least four topics from the cycle): networks, object-oriented programming, algorithms, advanced web design, advanced databases, cybersecurity, multimedia, advanced word processing and spreadsheets, 3D computer graphics, AI & data and a final project. Exercise pages in **every year S1–S7** are **interactive** (12 questions per subject in S1–S5, in English, French and Spanish for S1/S2): each question has 4 options, a wrong choice can be retried, and the correct choice shows an explanation (`assets/quiz.js`). Saved progress and an exam mode (`exam.html`) cover all years.
+Beginner-friendly courses as a static website (plain HTML, CSS and a little JavaScript — no build step, no dependencies). The site is organized by **year** (S1 to S7) and, inside each year, by **subject**. **S1 and S2 are trilingual**: opening `s1/` or `s2/` shows a language selector (English · Français · Español) and every S1/S2 subject is available in all three languages. English subjects keep their original folders (`s1/word/`, …) with the English subject index at `s1/en/`; French and Spanish live in `s1/fr/<subject>/` and `s1/es/<subject>/` (same for `s2/`). S3, S4, S5, S6 and S7 are in English. **S6 and S7** follow the European Schools ICT Complementary syllabus for S6–S7 (ref. 2019-05-D-24-en-2, 60 periods per year; the teacher chooses at least four topics from the cycle): networks, object-oriented programming, algorithms, advanced web design, advanced databases, cybersecurity, multimedia, advanced word processing and spreadsheets, 3D computer graphics, AI & data and a final project. Exercise pages in **every year S1–S7** are **interactive** (12 questions per subject in S1–S5, plus a short Safer Internet Day 2027 unit in each of S1–S5, in English, French and Spanish for S1/S2): each question has 4 options, a wrong choice can be retried, and the correct choice shows an explanation (`assets/quiz.js`). Saved progress and an exam mode (`exam.html`) cover all years.
+
+**Safer Internet Day 2027** (9 February 2027, “Reflect on tech”) is a short digital-wellbeing unit in each of S1–S5: S1/S2 in English, French and Spanish, S3–S5 in English. The site now has 62 subject cards in English (57 year subjects plus the five Safer Internet Day units).
 
 | Year | Subject | Folder | Pages |
 |---|---|---|---|
@@ -10,6 +12,7 @@ Beginner-friendly courses as a static website (plain HTML, CSS and a little Java
 | S4 | Cybersecurity & Encryption | [`s4/cybersecurity/`](s4/cybersecurity/index.html) | 10 |
 | S4 | Vector Graphics | [`s4/vector-graphics/`](s4/vector-graphics/index.html) | 10 |
 | S4 | Word Advanced | [`s4/word-advanced/`](s4/word-advanced/index.html) | 10 |
+| S4 | Safer Internet Day 2027 | [`s4/safer-internet-day-2027/`](s4/safer-internet-day-2027/index.html) | 5 |
 | S5 | Python S5 | [`s5/python/`](s5/python/index.html) | 29 |
 | S5 | SQL | [`s5/sql/`](s5/sql/index.html) | 20 |
 | S5 | HTML & CSS S5 | [`s5/html-css/`](s5/html-css/index.html) | 14 |
@@ -21,6 +24,7 @@ Beginner-friendly courses as a static website (plain HTML, CSS and a little Java
 | S5 | Git & GitHub | [`s5/git-github/`](s5/git-github/index.html) | 10 |
 | S5 | UX/UI Design | [`s5/ux-ui-design/`](s5/ux-ui-design/index.html) | 10 |
 | S5 | APIs & Web Data | [`s5/apis-web-data/`](s5/apis-web-data/index.html) | 10 |
+| S5 | Safer Internet Day 2027 | [`s5/safer-internet-day-2027/`](s5/safer-internet-day-2027/index.html) | 5 |
 | S1 | Word | [`s1/word/`](s1/word/index.html) | 10 |
 | S1 | Excel | [`s1/excel/`](s1/excel/index.html) | 10 |
 | S1 | PowerPoint | [`s1/powerpoint/`](s1/powerpoint/index.html) | 10 |
@@ -30,6 +34,7 @@ Beginner-friendly courses as a static website (plain HTML, CSS and a little Java
 | S1 | Files, Folders & Cloud | [`s1/files-cloud/`](s1/files-cloud/index.html) | 10 |
 | S1 | Computer Basics | [`s1/computer-basics/`](s1/computer-basics/index.html) | 10 |
 | S1 | Internet Research | [`s1/internet-research/`](s1/internet-research/index.html) | 10 |
+| S1 | Safer Internet Day 2027 | [`s1/safer-internet-day-2027/`](s1/safer-internet-day-2027/index.html) | 5 |
 | S2 | Word | [`s2/word/`](s2/word/index.html) | 10 |
 | S2 | Excel | [`s2/excel/`](s2/excel/index.html) | 10 |
 | S2 | PowerPoint | [`s2/powerpoint/`](s2/powerpoint/index.html) | 10 |
@@ -38,6 +43,7 @@ Beginner-friendly courses as a static website (plain HTML, CSS and a little Java
 | S2 | Video Editing | [`s2/video-editing/`](s2/video-editing/index.html) | 10 |
 | S2 | Cybersecurity Basics | [`s2/cybersecurity/`](s2/cybersecurity/index.html) | 10 |
 | S2 | Audio & Podcast | [`s2/audio-podcast/`](s2/audio-podcast/index.html) | 10 |
+| S2 | Safer Internet Day 2027 | [`s2/safer-internet-day-2027/`](s2/safer-internet-day-2027/index.html) | 5 |
 | S3 | Scratch | [`s3/scratch/`](s3/scratch/index.html) | 10 |
 | S3 | Tinkercad | [`s3/tinkercad/`](s3/tinkercad/index.html) | 10 |
 | S3 | LEGO Education SPIKE | [`s3/lego-spike/`](s3/lego-spike/index.html) | 10 |
@@ -49,6 +55,7 @@ Beginner-friendly courses as a static website (plain HTML, CSS and a little Java
 | S3 | micro:bit | [`s3/microbit/`](s3/microbit/index.html) | 10 |
 | S3 | App Inventor | [`s3/app-inventor/`](s3/app-inventor/index.html) | 10 |
 | S3 | Game Design | [`s3/game-design/`](s3/game-design/index.html) | 10 |
+| S3 | Safer Internet Day 2027 | [`s3/safer-internet-day-2027/`](s3/safer-internet-day-2027/index.html) | 5 |
 | S6 | Networks | [`s6/networks/`](s6/networks/index.html) | 10 |
 | S6 | Object-Oriented Programming | [`s6/oop/`](s6/oop/index.html) | 10 |
 | S6 | Algorithms & Data Structures | [`s6/algorithms/`](s6/algorithms/index.html) | 10 |

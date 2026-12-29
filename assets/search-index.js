@@ -57,6 +57,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s1/internet-research/index.html"
  },
  {
+  "name": "Safer Internet Day 2027",
+  "year": "S1",
+  "lang": "en",
+  "path": "s1/safer-internet-day-2027/index.html"
+ },
+ {
   "name": "Word",
   "year": "S1",
   "lang": "fr",
@@ -109,6 +115,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S1",
   "lang": "fr",
   "path": "s1/fr/internet-research/index.html"
+ },
+ {
+  "name": "Safer Internet Day 2027",
+  "year": "S1",
+  "lang": "fr",
+  "path": "s1/fr/safer-internet-day-2027/index.html"
  },
  {
   "name": "Word",
@@ -165,6 +177,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s1/es/internet-research/index.html"
  },
  {
+  "name": "Safer Internet Day 2027",
+  "year": "S1",
+  "lang": "es",
+  "path": "s1/es/safer-internet-day-2027/index.html"
+ },
+ {
   "name": "Word",
   "year": "S2",
   "lang": "en",
@@ -211,6 +229,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S2",
   "lang": "en",
   "path": "s2/audio-podcast/index.html"
+ },
+ {
+  "name": "Safer Internet Day 2027",
+  "year": "S2",
+  "lang": "en",
+  "path": "s2/safer-internet-day-2027/index.html"
  },
  {
   "name": "Word",
@@ -261,6 +285,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s2/fr/audio-podcast/index.html"
  },
  {
+  "name": "Safer Internet Day 2027",
+  "year": "S2",
+  "lang": "fr",
+  "path": "s2/fr/safer-internet-day-2027/index.html"
+ },
+ {
   "name": "Word",
   "year": "S2",
   "lang": "es",
@@ -307,6 +337,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S2",
   "lang": "es",
   "path": "s2/es/audio-podcast/index.html"
+ },
+ {
+  "name": "Safer Internet Day 2027",
+  "year": "S2",
+  "lang": "es",
+  "path": "s2/es/safer-internet-day-2027/index.html"
  },
  {
   "name": "Scratch",
@@ -375,6 +411,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s3/game-design/index.html"
  },
  {
+  "name": "Safer Internet Day 2027",
+  "year": "S3",
+  "lang": "en",
+  "path": "s3/safer-internet-day-2027/index.html"
+ },
+ {
   "name": "HTML & CSS",
   "year": "S4",
   "lang": "en",
@@ -409,6 +451,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S4",
   "lang": "en",
   "path": "s4/word-advanced/index.html"
+ },
+ {
+  "name": "Safer Internet Day 2027",
+  "year": "S4",
+  "lang": "en",
+  "path": "s4/safer-internet-day-2027/index.html"
  },
  {
   "name": "HTML & CSS",
@@ -475,6 +523,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S5",
   "lang": "en",
   "path": "s5/apis-web-data/index.html"
+ },
+ {
+  "name": "Safer Internet Day 2027",
+  "year": "S5",
+  "lang": "en",
+  "path": "s5/safer-internet-day-2027/index.html"
  },
  {
   "name": "Networks",
