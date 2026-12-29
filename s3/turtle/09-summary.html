@@ -11,4 +11,74 @@
 <li>Closed shape = 360° of total turning.</li>
 <li>Read errors calmly: last line first, then the line number.</li>
 <li>Repeated code wants a loop; reused code wants a function.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-geometric-art-mandala.html" rel="prev"><small>← Previous</small>Project 2: Geometric Art — Mandala</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> You must move the turtle to a new corner without drawing a line across the picture. Which sequence?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>t.penup()</code>, then <code>t.goto(x, y)</code>, then <code>t.pendown()</code></button>
+    <button type="button" class="quiz-opt"><code>t.pendown()</code>, goto, <code>t.penup()</code></button>
+    <button type="button" class="quiz-opt"><code>t.hideturtle()</code>, goto, <code>t.write()</code></button>
+    <button type="button" class="quiz-opt">Just goto; turtle never draws while moving</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Pen up lifts the pen so movement leaves no trace; pen down resumes drawing. Forgetting pendown is why “my second shape is invisible”.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which order fills a square with gold?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Draw the square, then <code>begin_fill()</code> and <code>end_fill()</code> afterwards</button>
+    <button type="button" class="quiz-opt"><code>t.pencolor("gold")</code> alone fills the inside</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>t.fillcolor("gold")</code>, <code>t.begin_fill()</code>, draw the square, <code>t.end_fill()</code></button>
+    <button type="button" class="quiz-opt"><code>end_fill()</code> first, then draw</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> begin_fill starts recording the outline and end_fill colours inside it. pencolor only changes the border line, not the fill.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What do <code>t.pencolor("red")</code>, <code>t.pensize(5)</code> and <code>turtle.bgcolor("black")</code> control?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Line colour, line thickness, and the window's background colour</button>
+    <button type="button" class="quiz-opt">Fill colour, turtle speed, and window size</button>
+    <button type="button" class="quiz-opt">The turtle's name, age and home</button>
+    <button type="button" class="quiz-opt">All three change the line colour</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Pen colour and size belong to the turtle (t.); the background belongs to the window (turtle.). A black background makes bright patterns glow.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> After <code>def polygon(sides, size): …</code>, what does <code>polygon(5, 60)</code> draw?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Five separate lines of length 60 in a row</button>
+    <button type="button" class="quiz-opt">A polygon with 60 sides of length 5</button>
+    <button type="button" class="quiz-opt" data-correct="true">A pentagon with sides of length 60 — the parameters carry the values into the function</button>
+    <button type="button" class="quiz-opt">Nothing until you also write def again</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Parameters make one function draw many shapes: polygon(3, 80) is a triangle, polygon(8, 40) an octagon. Order matters: sides first, then size.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> What does <code>t.circle(60, 90)</code> draw?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A full circle, then a 90-degree turn</button>
+    <button type="button" class="quiz-opt" data-correct="true">A quarter arc of a circle with radius 60 — the second number is how many degrees of the circle to draw</button>
+    <button type="button" class="quiz-opt">Ninety circles of radius 60</button>
+    <button type="button" class="quiz-opt">A circle 90 units wide and 60 tall</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> circle(radius) draws the whole circle; circle(radius, angle) draws part of it. Two quarter arcs make the petal in the mandala project.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> <code>t.speed(0)</code> looks like “stopped”, but actually means…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The turtle does not move at all</button>
+    <button type="button" class="quiz-opt">The program pauses for 0 seconds</button>
+    <button type="button" class="quiz-opt">The pen size becomes 0</button>
+    <button type="button" class="quiz-opt" data-correct="true">Fastest — speed(1) is the slowest, and 0 switches animation off for instant drawing</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> It is the famous turtle trick: 1 is slowest, 10 is fast, 0 is instant. Use speed(0) for big patterns like spirals and mandalas.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="08-project-2-geometric-art-mandala.html" rel="prev"><small>← Previous</small>Project 2: Geometric Art — Mandala</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

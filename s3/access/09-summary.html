@@ -12,4 +12,74 @@
 <li>Phone numbers and codes are text — you never calculate with them.</li>
 <li>Name queries as the question they answer.</li></ul>
 <p>Next step, in S5: SQL, where you type these same questions as commands. You already know the thinking — tables, criteria, joins.</p>
-<div class="pager"><a class="prev" href="08-project-2-club-database.html" rel="prev"><small>← Previous</small>Project 2: Club Database with Two Tables</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> In a query, you put <code>"Dahl"</code> under Author and <code>Yes</code> under Available, both on the same criteria row. What do you get?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">All Dahl books plus all available books (OR)</button>
+    <button type="button" class="quiz-opt">Dahl books that are NOT available</button>
+    <button type="button" class="quiz-opt">Every book, sorted by author</button>
+    <button type="button" class="quiz-opt" data-correct="true">Only Dahl books that are available — criteria on one row must ALL be true (AND)</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Same row = AND: a record must match every criterion on that row. Criteria on different rows mean OR — matching any row is enough.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> The <code>Books</code> table contains an <code>AuthorID</code> copied from the <code>Authors</code> table. In <code>Books</code>, that field is…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A second primary key for the Books table</button>
+    <button type="button" class="quiz-opt" data-correct="true">A foreign key — a copied primary key that links each book to its author</button>
+    <button type="button" class="quiz-opt">A validation rule</button>
+    <button type="button" class="quiz-opt">A query criterion</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The primary key lives in Authors; copying it into Books as a foreign key is how the two tables talk without repeating the author's details.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> One author writes many books. In this one-to-many relationship, where does the foreign key go?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">In Authors, the “one” side — each author lists all their books</button>
+    <button type="button" class="quiz-opt">In both tables, so they match</button>
+    <button type="button" class="quiz-opt">In a report, not in a table</button>
+    <button type="button" class="quiz-opt" data-correct="true">In Books, the “many” side — each book points back to its one author</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The key sits on the “one” side (Authors) and the foreign key on the “many” side (Books), because each book has exactly one author to point to.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> With referential integrity switched on, you try to add a book with <code>AuthorID</code> 99, but no author 99 exists. What happens?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Access quietly creates author 99 for you</button>
+    <button type="button" class="quiz-opt" data-correct="true">Access refuses: a foreign key must point to a record that really exists</button>
+    <button type="button" class="quiz-opt">The book is saved but hidden from queries</button>
+    <button type="button" class="quiz-opt">Nothing — Access never checks links</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Referential integrity protects the links between tables: no orphan books pointing at authors who do not exist.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> You need a friendly screen for typing one new member at a time, and later a tidy printed list of members. Which objects?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A report for typing, a form for printing</button>
+    <button type="button" class="quiz-opt">A query for typing, a table for printing</button>
+    <button type="button" class="quiz-opt" data-correct="true">A form for typing, a report for printing</button>
+    <button type="button" class="quiz-opt">Two tables, one for each job</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Forms are for viewing and entering one record at a time; reports are printable layouts, often built from a query. Tables store the data underneath both.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Which criterion finds every author whose surname starts with D?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>"D*"</code> — the star is a wildcard meaning “anything after this”</button>
+    <button type="button" class="quiz-opt"><code>&gt;"D"</code> — greater than the letter D</button>
+    <button type="button" class="quiz-opt"><code>"D?"</code> typed without quotes</button>
+    <button type="button" class="quiz-opt"><code>=D</code> — equals the letter D</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> In Access criteria, <code>*</code> matches any characters, so <code>"D*"</code> matches Dahl, Dickens and Doyle. Text criteria go in quotes.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="08-project-2-club-database.html" rel="prev"><small>← Previous</small>Project 2: Club Database with Two Tables</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

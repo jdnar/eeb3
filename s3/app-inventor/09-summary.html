@@ -12,4 +12,74 @@
 <li>Only use media and permissions you can justify; apps stay in class unless approved.</li>
 <li>Keep the .aia recipe, not just the .apk cake.</li></ul>
 <p>Next steps: Game Design (S3) teaches you to make games worth building; in S4 and S5, Python and JavaScript show you the text code behind the blocks.</p>
-<div class="pager"><a class="prev" href="08-project-2-tap-the-target.html" rel="prev"><small>← Previous</small>Project 2: Tap the Target</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A tap counter uses <code>set global score to get global score + 1</code>. Why read the score before setting it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The new value is built from the old one: take the current score, add 1, store it back</button>
+    <button type="button" class="quiz-opt">It is a typing mistake; score should just be set to 1</button>
+    <button type="button" class="quiz-opt">get deletes the variable so it can be recreated</button>
+    <button type="button" class="quiz-opt">It makes the label update twice as fast</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> That is the counter pattern. Forgetting the <code>get … + 1</code> part and setting score to 1 every tap is the classic counter bug — it never passes 1.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Where should <code>initialize global score to 0</code> live, and why?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Inside the Click event, so it resets on every tap</button>
+    <button type="button" class="quiz-opt">In the Designer, as a property of the Label</button>
+    <button type="button" class="quiz-opt" data-correct="true">At the top level of the Blocks view: it creates the variable once, before any event uses it</button>
+    <button type="button" class="quiz-opt">It is not needed; variables create themselves</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Initializing inside Click would reset the score to 0 on every tap. Create the named box once, then <code>set</code> and <code>get</code> it inside events.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Your dice app must show a whole number from 1 to 6, different each shake. Which block?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>pick a random integer from 1 to 6</code></button>
+    <button type="button" class="quiz-opt"><code>pick a random item from list</code> with an empty list</button>
+    <button type="button" class="quiz-opt"><code>join("1", "6")</code></button>
+    <button type="button" class="quiz-opt"><code>get global score + 1</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Random integer gives an unpredictable whole number in the range. Picking a random item is the twin block for lists, such as choosing a random word.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Your app reacts to <code>when AccelerometerSensor1.Shaking</code>. What should you add, and why?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A second accelerometer, in case the first one is busy</button>
+    <button type="button" class="quiz-opt">Nothing; shaking works on every screen including the emulator</button>
+    <button type="button" class="quiz-opt" data-correct="true">A button that does the same thing — a “button twin” so the app still works on devices without the sensor, and for testing</button>
+    <button type="button" class="quiz-opt">A louder sound, so users shake harder</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Sensors are not available everywhere (the emulator, some tablets). Every shake action gets a button twin so the app works for everyone.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A <code>Clock</code> with <code>TimerInterval</code> 1000 fires <code>when Clock1.Timer</code>…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Once, 1000 seconds after the app starts</button>
+    <button type="button" class="quiz-opt" data-correct="true">Every 1000 milliseconds — once per second</button>
+    <button type="button" class="quiz-opt">1000 times per second</button>
+    <button type="button" class="quiz-opt">Only when the user taps the clock</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> TimerInterval is measured in milliseconds. 1000 ms = 1 second, which is how countdowns and moving sprites get their regular heartbeat.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> You finished your app. What is the difference between the <code>.apk</code> and the <code>.aia</code> file?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The .apk is the project, the .aia is the installer</button>
+    <button type="button" class="quiz-opt">They are identical; keep whichever is smaller</button>
+    <button type="button" class="quiz-opt">The .aia only works on the teacher's computer</button>
+    <button type="button" class="quiz-opt" data-correct="true">The .apk installs and runs the app; the .aia is the editable project you can reopen and change — keep both</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Keep the .aia recipe, not just the .apk cake: without the project file you cannot fix or improve the app later.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="08-project-2-tap-the-target.html" rel="prev"><small>← Previous</small>Project 2: Tap the Target</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

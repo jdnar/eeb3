@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Light and sound signals</h2>
 <p>Add feedback: display an arrow image while driving, beep before turning, show a heart when parked. Good robots communicate.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Save your best program in the app with a clear name.</li><li>Note your wheel circumference and calibrated 90° turn value in your notebook.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-program-with-blocks.html" rel="prev"><small>← Previous</small>2. Program With Blocks</a><a class="next" href="05-3-reacting-to-sensors.html" rel="next"><small>Next →</small>3. Reacting to Sensors</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Your program drives the wrong motor and the robot spins instead of going forward. What did you probably skip?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Charging the battery</button>
+    <button type="button" class="quiz-opt" data-correct="true">Noting which ports (A–F) each motor and sensor is plugged into before coding</button>
+    <button type="button" class="quiz-opt">Naming the program</button>
+    <button type="button" class="quiz-opt">Turning the hub's light matrix on</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The hub only knows ports. If the code says port A but the left motor is in port B, the “broken” robot is really a port mix-up.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A wheel rolls forward exactly one full rotation. How far has the robot travelled?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">One centimetre</button>
+    <button type="button" class="quiz-opt">Exactly one metre</button>
+    <button type="button" class="quiz-opt">It depends on the colour of the wheel</button>
+    <button type="button" class="quiz-opt" data-correct="true">One wheel circumference — the distance around the wheel's edge</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> That is why <code>move forward for … rotations</code> is measurable: rotations × circumference = distance, whatever the wheel size.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Why set <code>movement speed</code> to 40% instead of 100% for a precise driving task?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Slower movement is more accurate: less overshoot when stopping and turning</button>
+    <button type="button" class="quiz-opt">The hub cannot run motors at 100%</button>
+    <button type="button" class="quiz-opt">Speed changes the port the motor uses</button>
+    <button type="button" class="quiz-opt">Slow robots use no battery</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Full speed looks exciting but skids past targets. For measured distances and turns, slower = more accurate.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Your robot turns 80° on the classroom floor although the program says 90°. What is the fix?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Rewrite the whole program in a different app</button>
+    <button type="button" class="quiz-opt">Swap the two motors over</button>
+    <button type="button" class="quiz-opt" data-correct="true">Calibrate: test turns on the real floor and adjust, because grip and surface change the result</button>
+    <button type="button" class="quiz-opt">Add a colour sensor</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Programs meet physics: floor surface, battery and wheel grip all matter. Calibrate turns and thresholds where the robot will really run.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Which part of the SPIKE set is the “brain” that runs your program?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The largest motor</button>
+    <button type="button" class="quiz-opt">The distance sensor</button>
+    <button type="button" class="quiz-opt" data-correct="true">The hub — motors are the muscles and sensors are the senses</button>
+    <button type="button" class="quiz-opt">The charging cable</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> You download the program to the hub; it reads the sensors and commands the motors through ports A–F.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> How can you start a downloaded program without the app?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Press the centre button on the hub</button>
+    <button type="button" class="quiz-opt">Shake the robot twice</button>
+    <button type="button" class="quiz-opt">Press the force sensor</button>
+    <button type="button" class="quiz-opt">Unplug and replug a motor</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Programs start with <code>when program starts</code>; you run them from the app or with the hub's centre button once downloaded.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="03-2-program-with-blocks.html" rel="prev"><small>← Previous</small>2. Program With Blocks</a><a class="next" href="05-3-reacting-to-sensors.html" rel="next"><small>Next →</small>3. Reacting to Sensors</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

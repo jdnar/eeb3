@@ -11,4 +11,74 @@
 <li>Change one thing, test, write it down.</li>
 <li>Charged battery, tidy cables, sturdy build — then code.</li>
 <li>Safety: teacher-approved charging only, parts off the floor, never force connectors.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-line-follower-or-sorter.html" rel="prev"><small>← Previous</small>Project 2: Line Follower or Colour Sorter</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Which blocks make the robot stop before a wall?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>move forward for 10 rotations</code> and hope the wall is far away</button>
+    <button type="button" class="quiz-opt"><code>forever</code> + <code>play beep</code></button>
+    <button type="button" class="quiz-opt"><code>wait until colour = red</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>start moving forward</code>, then <code>wait until distance sensor &lt; 15 cm</code>, then <code>stop moving</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The distance sensor measures the gap continuously; <code>wait until</code> pauses the program until the condition is true, then stops the motors.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What is the difference between <code>wait until …</code> and <code>forever + if … then … else …</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">They are identical blocks with different colours</button>
+    <button type="button" class="quiz-opt" data-correct="true">Wait-until reacts once and moves on; forever+if keeps checking and reacting continuously</button>
+    <button type="button" class="quiz-opt">Forever+if only works with the colour sensor</button>
+    <button type="button" class="quiz-opt">Wait-until repeats the whole program</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Stopping at one wall suits wait-until. Following a line or patrolling needs the react pattern: forever, sensing and deciding again and again.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Your line follower worked in the morning but fails under afternoon sunlight. What needs redoing?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The whole robot must be rebuilt</button>
+    <button type="button" class="quiz-opt">The motors must swap ports</button>
+    <button type="button" class="quiz-opt">The program must be renamed</button>
+    <button type="button" class="quiz-opt" data-correct="true">Calibration of the reflected-light threshold, in the real light on the real floor</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Thresholds are measurements, not magic numbers: black line versus white floor readings shift with the light, so measure again where you run.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> How does a good line follower steer?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">One big turn whenever it sees black</button>
+    <button type="button" class="quiz-opt" data-correct="true">Colour sensor pointing down, calibrated threshold, and many small steering corrections</button>
+    <button type="button" class="quiz-opt">Driving fast so it crosses the line before noticing</button>
+    <button type="button" class="quiz-opt">Stopping at every point of the line to think</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Small, frequent corrections keep the robot hugging the line's edge. Big swings make it zigzag off course.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A bumper robot should reverse when it bumps into something. Which sensor and test?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The colour sensor: <code>if colour = red</code></button>
+    <button type="button" class="quiz-opt">The distance sensor set to 0 cm</button>
+    <button type="button" class="quiz-opt" data-correct="true">The force sensor: <code>if force sensor is pressed? then</code> reverse</button>
+    <button type="button" class="quiz-opt">The light matrix showing an arrow</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Force sensors feel presses and bumps. Colour and distance sensors see; the bumper needs to feel contact.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Your sorter sometimes drops red bricks in the wrong box. What is the engineer's debugging method?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Change one thing, test, and write down what happened — then repeat</button>
+    <button type="button" class="quiz-opt">Change the speed, threshold and arm angle all at once</button>
+    <button type="button" class="quiz-opt">Rebuild the robot from scratch immediately</button>
+    <button type="button" class="quiz-opt">Run it ten times and hope it improves</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> One change at a time tells you what actually helped. Changing everything at once leaves you guessing which fix worked.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="08-project-2-line-follower-or-sorter.html" rel="prev"><small>← Previous</small>Project 2: Line Follower or Colour Sorter</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -11,4 +11,74 @@
 <li>An <code>if</code> that must keep watching belongs inside a <code>forever</code> loop.</li>
 <li>Name sprites, variables and broadcasts so future-you understands them.</li>
 <li>One touch = one point: add a small <code>wait</code> after scoring.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-interactive-story.html" rel="prev"><small>← Previous</small>Project 2: An Interactive Story</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> When should you use <code>repeat 10</code> instead of <code>forever</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Repeat is for movement, forever is for looks</button>
+    <button type="button" class="quiz-opt" data-correct="true">When you know how many times: repeat runs a counted number of times, forever never stops on its own</button>
+    <button type="button" class="quiz-opt">Forever is faster, so always prefer it</button>
+    <button type="button" class="quiz-opt">Repeat only works with variables</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Counted jobs (walk a square: repeat 4) want repeat. Watching jobs (keys, collisions) want forever with an if inside.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> In Catch the Star, why <code>set score to 0</code> under the green flag, and a small <code>wait</code> after <code>change score by 1</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Setting score to 0 makes the star fall faster</button>
+    <button type="button" class="quiz-opt">The wait gives the player time to read the score</button>
+    <button type="button" class="quiz-opt">Both are decoration; the game works the same without them</button>
+    <button type="button" class="quiz-opt" data-correct="true">Reset everything on the green flag so each game starts fairly; the wait makes one touch count as one point</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Without the reset, the old score carries into the next game. Without the wait, one long touch adds points every instant the sprites overlap.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> The Cat must tell the Star to appear when the game starts. Which pair of blocks?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Cat: <code>ask StartGame and wait</code>. Star: <code>answer</code></button>
+    <button type="button" class="quiz-opt">Both sprites: <code>when green flag clicked</code> and hope the timing matches</button>
+    <button type="button" class="quiz-opt" data-correct="true">Cat: <code>broadcast StartGame</code>. Star: <code>when I receive StartGame</code> then show and start falling</button>
+    <button type="button" class="quiz-opt">Cat: <code>create clone of myself</code>. Star: <code>delete this clone</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Broadcasts are messages between sprites. Naming them clearly (StartGame, GameOver) keeps a growing project understandable.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> After <code>ask What is your name? and wait</code>, where is the player's reply?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">In the <code>answer</code> block, ready to use — for example <code>say (join Hello, (answer))</code></button>
+    <button type="button" class="quiz-opt">In the backdrop name</button>
+    <button type="button" class="quiz-opt">It is lost unless you write it on paper</button>
+    <button type="button" class="quiz-opt">In the score variable automatically</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Ask pauses the script until the player types; the reply waits in <code>answer</code> until the next question replaces it.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Rain needs fifty drops from one sprite. Which blocks make and remove the copies?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>broadcast rain</code> fifty times</button>
+    <button type="button" class="quiz-opt"><code>next costume</code> fifty times</button>
+    <button type="button" class="quiz-opt">Copy the sprite fifty times in the sprite list</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>create clone of myself</code> to make each drop; <code>delete this clone</code> when it reaches the bottom</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Clones are temporary copies that run <code>when I start as a clone</code>. Deleting them at the bottom stops the stage filling with dead drops.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> A clicked star should jump somewhere unpredictable. Which block supplies the surprise?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>change x by 10</code> repeated</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>pick random -200 to 200</code> inside <code>go to x: … y: …</code>, from Operators</button>
+    <button type="button" class="quiz-opt"><code>glide 1 secs to x: 0 y: 0</code></button>
+    <button type="button" class="quiz-opt"><code>if on edge, bounce</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Pick random gives a different number each run, within the stage limits. Fixed numbers would send the star to the same place every click.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="08-project-2-interactive-story.html" rel="prev"><small>← Previous</small>Project 2: An Interactive Story</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

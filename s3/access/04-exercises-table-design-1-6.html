@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Design on paper</h2>
 <p>Design a <code>Games</code> table for a games club on paper: at least 5 fields with types, one primary key, one required field and one validation rule. Swap with a partner and check each other’s design.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Save the design with <strong>Ctrl + S</strong> after each change.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-design-a-good-table.html" rel="prev"><small>← Previous</small>2. Design a Good Table</a><a class="next" href="05-3-forms-queries-reports.html" rel="next"><small>Next →</small>3. Forms, Queries and Reports</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> In a <code>Books</code> table, the column <code>Title</code> is…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A record — all the facts about one book</button>
+    <button type="button" class="quiz-opt" data-correct="true">A field — one kind of fact, stored for every book</button>
+    <button type="button" class="quiz-opt">A value — one single fact in one cell</button>
+    <button type="button" class="quiz-opt">A primary key — the unique ID of each book</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Columns are fields: <code>Title</code> holds the same kind of fact for every row. A record is a whole row, and a value is one cell, such as <em>Matilda</em>.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Two different books can have exactly the same title. Why does that matter?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Access will refuse to save the second book with that title</button>
+    <button type="button" class="quiz-opt">The two books must be merged into one record</button>
+    <button type="button" class="quiz-opt">Titles must be stored as numbers instead of text</button>
+    <button type="button" class="quiz-opt" data-correct="true">The title cannot identify a record, so the table needs a primary key that is different for every record</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A primary key must never repeat and never be empty. Names and titles can repeat, so Access usually counts 1, 2, 3… with an AutoNumber key behind the scenes.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A member's phone number starts with 0, like 0475…. Which field type should store it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Short Text — you never calculate with phone numbers, and text keeps the leading 0</button>
+    <button type="button" class="quiz-opt">Number — phone numbers are made of digits</button>
+    <button type="button" class="quiz-opt">Currency — it is a long number with a fixed format</button>
+    <button type="button" class="quiz-opt">AutoNumber — Access will count the members for you</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Only use Number for values you calculate with. As a number, 0475… would lose its first 0; as text it stays exactly as typed.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> You leave <code>BookID</code> empty when typing a new book, yet it fills itself in. Why?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Access copies the value from the record above</button>
+    <button type="button" class="quiz-opt">The field is broken and inventing data</button>
+    <button type="button" class="quiz-opt" data-correct="true">It is an AutoNumber primary key: Access counts up 1, 2, 3… for you</button>
+    <button type="button" class="quiz-opt">You typed it earlier and forgot</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> AutoNumber is made for primary keys: every new record gets the next number, never repeated, so you never type it yourself.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Why is storing <code>Dahl, Roald</code> in one <code>Author</code> field a design mistake?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Access cannot store commas in a text field</button>
+    <button type="button" class="quiz-opt">Author names are too long for Short Text</button>
+    <button type="button" class="quiz-opt" data-correct="true">One field should hold one fact; split into first and last name so you can sort and search by surname</button>
+    <button type="button" class="quiz-opt">It makes the primary key repeat</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> “One fact per field” keeps data usable: with separate surname and first-name fields you can sort A→Z by surname and search for Dahl alone.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> <code>Pages</code> must never be negative or empty. What stops bad data getting in?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Field properties: Required = Yes plus a validation rule such as <code>&gt;0</code></button>
+    <button type="button" class="quiz-opt">Sorting the table by Pages after typing</button>
+    <button type="button" class="quiz-opt">Making Pages the primary key</button>
+    <button type="button" class="quiz-opt">Renaming the field to <code>PagesMustBePositive</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Design View lets you set rules per field. Required stops empty values and a validation rule like <code>&gt;0</code> rejects impossible page counts as they are typed.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="03-2-design-a-good-table.html" rel="prev"><small>← Previous</small>2. Design a Good Table</a><a class="next" href="05-3-forms-queries-reports.html" rel="next"><small>Next →</small>3. Forms, Queries and Reports</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Circle from steps</h2>
 <p>Approximate a circle with 36 tiny steps: <code>for i in range(36): t.forward(10); t.right(10)</code>. Then try Python’s built-in <code>t.circle(60)</code>. Which is smoother? When is the step version more useful?</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Keep your favourite spiral file — you will colour it in Chapter 3.</li><li>Write one sentence: what does the turn angle control in a spiral?</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-loops-polygons-and-spirals.html" rel="prev"><small>← Previous</small>2. Loops: Polygons and Spirals</a><a class="next" href="05-3-colours-and-the-pen.html" rel="next"><small>Next →</small>3. Colours and the Pen</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Which two lines start almost every turtle program?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>start turtle</code> then <code>draw()</code></button>
+    <button type="button" class="quiz-opt"><code>t = Turtle</code> with no import</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>import turtle</code> then <code>t = turtle.Turtle()</code> — load the library, then create your turtle</button>
+    <button type="button" class="quiz-opt"><code>import drawing</code> then <code>t.forward()</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Without the import, Python does not know what a turtle is. The second line creates the turtle you command as <code>t</code>.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> The turtle starts facing right (east). After <code>t.right(90)</code> and <code>t.forward(100)</code>, where does it draw?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Downwards: turning right from east points the turtle south, towards the bottom of the window</button>
+    <button type="button" class="quiz-opt">Upwards, towards the top</button>
+    <button type="button" class="quiz-opt">Left, back over its own line</button>
+    <button type="button" class="quiz-opt">It does not move; right(90) only rotates the picture</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> right and left turn relative to the turtle's current heading. From east, a right turn faces south — that is how the square's second side goes down.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does <code>t.goto(0, 0)</code> do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Moves it 0 steps forward and 0 steps right, so nothing happens</button>
+    <button type="button" class="quiz-opt">Deletes the drawing</button>
+    <button type="button" class="quiz-opt">Turns the turtle to face north</button>
+    <button type="button" class="quiz-opt" data-correct="true">Moves the turtle to the centre of the window, the origin (0, 0)</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Coordinates work like a graph with the centre at (0, 0). Negative x goes left, negative y goes down.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> In <code>for i in range(4):</code> followed by two indented lines, why does the indentation matter?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It is only decoration to make code pretty</button>
+    <button type="button" class="quiz-opt" data-correct="true">Indentation is grammar: the indented lines are the loop body and repeat 4 times; unindented lines run once, after</button>
+    <button type="button" class="quiz-opt">Indented lines run faster</button>
+    <button type="button" class="quiz-opt">Python ignores spaces completely</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Four spaces inside loops and functions tell Python what belongs inside. Wrong indentation is the classic IndentationError.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A hexagon has 6 sides. Which turn inside the loop draws it closed?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>t.right(90)</code>, like a square</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>t.right(360 / 6)</code> — 60 degrees each corner, 360 degrees of turning in total</button>
+    <button type="button" class="quiz-opt"><code>t.right(6)</code></button>
+    <button type="button" class="quiz-opt"><code>t.right(360)</code> at every corner</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Every polygon uses the same pattern: forward, turn 360/sides, repeat. A closed shape always totals 360° of turning.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> A spiral program runs <code>for i in range(60): t.forward(i * 3); t.right(90)</code>. Why does it spiral outwards?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The turtle speeds up, stretching the lines</button>
+    <button type="button" class="quiz-opt">right(90) gets bigger each time</button>
+    <button type="button" class="quiz-opt">range(60) moves the window</button>
+    <button type="button" class="quiz-opt" data-correct="true">i grows each loop, so each side is longer than the last while the turn stays 90°</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Using the loop counter i in the distance makes growing steps. Fixed forward(100) with right(90) would just retrace a square.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="03-2-loops-polygons-and-spirals.html" rel="prev"><small>← Previous</small>2. Loops: Polygons and Spirals</a><a class="next" href="05-3-colours-and-the-pen.html" rel="next"><small>Next →</small>3. Colours and the Pen</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

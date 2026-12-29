@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Compass points</h2>
 <p>Show <code>compass heading</code> in <code>forever</code> with a pause. The first run may ask you to tilt the board to fill the circle — that is calibration. Turn slowly: find north (near 0), east (near 90), south (near 180) and west (near 270) in your classroom.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Save each project with a clear name (<code>ex1-faces</code>, <code>ex4-night-light</code>…).</li><li>Write one sentence: what is the difference between an event and a sensor reading?</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-inputs-and-events.html" rel="prev"><small>← Previous</small>2. Inputs and Events</a><a class="next" href="05-3-variables-score-and-random.html" rel="next"><small>Next →</small>3. Variables, Score and Random</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What is the difference between <code>on start</code> and <code>forever</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>on start</code> repeats; <code>forever</code> runs once</button>
+    <button type="button" class="quiz-opt">They are the same block in two categories</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>on start</code> runs once at switch-on; <code>forever</code> repeats its blocks again and again</button>
+    <button type="button" class="quiz-opt"><code>forever</code> only runs when a button is pressed</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Set up variables and show a welcome icon in <code>on start</code>; keep checking sensors inside <code>forever</code>.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> You want the board to display the word HELLO. Which block, and what happens?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>show string "HELLO"</code> — the text scrolls across the 5×5 LED display</button>
+    <button type="button" class="quiz-opt"><code>show number</code> — it converts letters to numbers</button>
+    <button type="button" class="quiz-opt"><code>show leds</code> — you must draw each letter by hand</button>
+    <button type="button" class="quiz-opt"><code>clear screen</code> — the word appears in the empty space</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Show icon, show number and show string are the three display blocks; long text scrolls because only five columns of LEDs fit at once.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A program has <code>on button A pressed → show icon ♥</code> and nothing else. When does the heart appear?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Immediately at switch-on</button>
+    <button type="button" class="quiz-opt">Every second, forever</button>
+    <button type="button" class="quiz-opt">Never; buttons cannot start blocks</button>
+    <button type="button" class="quiz-opt" data-correct="true">Only when someone presses button A — the event block waits for the world</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Event blocks wait quietly until their event happens. That is different from <code>forever</code>, which polls the world again and again.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> You want a night-light that reacts as the room gets darker. Where does the <code>light level</code> check belong?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Inside <code>on start</code>, checked once at switch-on</button>
+    <button type="button" class="quiz-opt" data-correct="true">Inside a <code>forever</code> loop with an <code>if</code>, so the board keeps sensing the light</button>
+    <button type="button" class="quiz-opt">Inside <code>on button A pressed</code></button>
+    <button type="button" class="quiz-opt">In the radio group setting</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Sensor readings change over time, so poll them in <code>forever</code> (with a small pause) and decide with <code>if … then … else</code>.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Your program works in the simulator. How does it get onto the real board?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Email it to the board</button>
+    <button type="button" class="quiz-opt" data-correct="true">Download the .hex file and copy it to the MICROBIT drive that appears when the board is plugged in</button>
+    <button type="button" class="quiz-opt">Print it and hold it near the LEDs</button>
+    <button type="button" class="quiz-opt">It transfers automatically when you close MakeCode</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Simulator first, real board second. The .hex file is the program in the form the micro:bit understands.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> In JavaScript, <code>input.onButtonPressed(Button.A, function () { basic.showIcon(IconNames.Happy) })</code> is the same idea as…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A radio message to another board</button>
+    <button type="button" class="quiz-opt">A forever loop that never waits</button>
+    <button type="button" class="quiz-opt">Downloading the .hex file</button>
+    <button type="button" class="quiz-opt" data-correct="true">The blocks <code>on button A pressed → show icon</code> — MakeCode blocks and JavaScript describe the same program</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> MakeCode lets you flip between blocks and JavaScript. The event waits for button A, then shows the icon — same thinking, two writings.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="03-2-inputs-and-events.html" rel="prev"><small>← Previous</small>2. Inputs and Events</a><a class="next" href="05-3-variables-score-and-random.html" rel="next"><small>Next →</small>3. Variables, Score and Random</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

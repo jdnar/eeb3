@@ -12,4 +12,74 @@
 <li>Clear filters before printing or handing in.</li>
 <li>Choose the chart that matches the question.</li></ul>
 <p>Later, in S5, you will meet lookup functions that fetch values from other tables. Everything here — tables, validation, clean categories — is what makes those lookups work.</p>
-<div class="pager"><a class="prev" href="08-project-2-school-shop.html" rel="prev"><small>← Previous</small>Project 2: School Shop Budget</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Marks below 5 turn red by themselves, even after you change a mark. What makes that happen?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">You painted the cells red and Excel remembers</button>
+    <button type="button" class="quiz-opt">The ROUND function colours low results</button>
+    <button type="button" class="quiz-opt" data-correct="true">A conditional formatting rule: colour follows the value automatically, and you edit rules via Manage Rules</button>
+    <button type="button" class="quiz-opt">A filter is hiding the passing marks</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Set the rule once (Home → Conditional Formatting) and it keeps working as values change. Colour must have meaning, and never replace the number itself.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What does pressing <code>Ctrl + T</code> in your data give you?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">A real Table: filter arrows in the title row, banded rows, and room for an automatic Total Row</button>
+    <button type="button" class="quiz-opt">A chart of the selected cells</button>
+    <button type="button" class="quiz-opt">A copy of the sheet in a new workbook</button>
+    <button type="button" class="quiz-opt">Text rotated 90 degrees</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A Table treats your data as one organised list. New rows join automatically, and Table Design → Total Row adds totals that follow filters.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> You filtered the register to show one class, then printed it for the whole year group. What went wrong?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The printer cannot print Tables</button>
+    <button type="button" class="quiz-opt" data-correct="true">The filter was still on, hiding the other rows — clear filters before printing or handing in</button>
+    <button type="button" class="quiz-opt">Filtered rows are deleted permanently</button>
+    <button type="button" class="quiz-opt">Printing always shows only the first class</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Filtering hides rows; it does not delete them. The golden rule: clear filters after use, especially before printing.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> In the school shop sheet, Category must be Paper, Writing or Drawing — nothing else. How do you enforce it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Conditional formatting that turns wrong words red afterwards</button>
+    <button type="button" class="quiz-opt">A note in the cell asking people to be careful</button>
+    <button type="button" class="quiz-opt">Sorting the column so wrong words stand out</button>
+    <button type="button" class="quiz-opt" data-correct="true">Data Validation → Allow: List, with the choices typed as <code>Paper,Writing,Drawing</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A drop-down list stops typos at the door: everyone picks from the same clean categories, which is what later lookups and totals depend on.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> You want monthly sales as bars and the running total as a line on the same chart. Which chart?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">A combo chart — bars plus line together (Insert → Combo Chart)</button>
+    <button type="button" class="quiz-opt">A scatter chart — it plots two number columns</button>
+    <button type="button" class="quiz-opt">A pie chart with two pies</button>
+    <button type="button" class="quiz-opt">Two separate bar charts printed on top of each other</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Combo charts combine two chart types for two related series. Scatter charts answer a different question: is there a pattern between two numbers?</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Does more revision time go with higher marks? Each student gives two numbers. Which chart shows the pattern?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A bar chart with one bar per student</button>
+    <button type="button" class="quiz-opt">A combo chart with bars and a line</button>
+    <button type="button" class="quiz-opt" data-correct="true">A scatter chart — one dot per student, revision time against mark</button>
+    <button type="button" class="quiz-opt">A pie chart of total revision time</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Scatter charts plot pairs of numbers to reveal a relationship. Bars compare categories; they cannot show whether two quantities move together.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="08-project-2-school-shop.html" rel="prev"><small>← Previous</small>Project 2: School Shop Budget</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

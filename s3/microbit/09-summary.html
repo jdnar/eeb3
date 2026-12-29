@@ -11,4 +11,74 @@
 <li>Set every variable in <code>on start</code>; name projects and versions clearly.</li>
 <li>Radio needs the same group on both boards — and carries no secrets.</li>
 <li>Sense, decide, act: that loop is physical computing, from night-lights to robots.</li></ul>
-<div class="pager"><a class="prev" href="08-project-2-radio-messenger.html" rel="prev"><small>← Previous</small>Project 2: Radio Messenger</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A reaction game needs <code>score</code> to start at 0 and grow by 1 per catch. Which blocks, where?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>set score to 0</code> in <code>on start</code>; <code>change score by 1</code> when the catch happens</button>
+    <button type="button" class="quiz-opt"><code>change score by 1</code> in <code>on start</code>; <code>set score to 0</code> on every catch</button>
+    <button type="button" class="quiz-opt"><code>set score to 0</code> inside <code>forever</code></button>
+    <button type="button" class="quiz-opt">No blocks: score resets itself</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Set every variable in <code>on start</code> so each run begins cleanly. Setting score to 0 inside forever would wipe it constantly.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which blocks make an electronic dice that rolls when shaken?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>forever → show number 6</code></button>
+    <button type="button" class="quiz-opt"><code>on button A pressed → change roll by 1</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>on shake → set roll to pick random 1 to 6 → show number roll</code></button>
+    <button type="button" class="quiz-opt"><code>on start → pick random 1 to 100</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> <code>pick random 1 to 6</code> (JavaScript: <code>randint(1, 6)</code>) gives an unpredictable dice value; the shake event triggers each roll.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> The game should celebrate when the player reaches 10 points. Which decision block fits?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true"><code>if score ≥ 10 then show icon</code> — a comparison inside an if</button>
+    <button type="button" class="quiz-opt"><code>if score = 0 then</code> celebrate</button>
+    <button type="button" class="quiz-opt"><code>forever → show number score</code> with no test</button>
+    <button type="button" class="quiz-opt"><code>radio send number 10</code></button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Logic blocks compare with = &lt; &gt;. Testing ≥ 10 catches 10 and anything above, so the win cannot be skipped over.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Two boards should chat, but a third board nearby must not join in. What must the two chatting boards share?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The same battery level</button>
+    <button type="button" class="quiz-opt">The same program name</button>
+    <button type="button" class="quiz-opt" data-correct="true">The same radio group, set with <code>radio set group</code> on both boards</button>
+    <button type="button" class="quiz-opt">A cable between them</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Radio groups are channels: boards only hear their own group. Remember radio carries no secrets — anyone in the group can listen.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Board 1 runs <code>radio send string "GO"</code>. What must board 2 have to react?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>on button A pressed</code></button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>on radio received receivedString</code>, then check the text and act</button>
+    <button type="button" class="quiz-opt"><code>show string "GO"</code> in <code>on start</code></button>
+    <button type="button" class="quiz-opt">A bigger battery</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Sending and receiving are a pair: <code>radio send string/number</code> on one board, <code>on radio received…</code> on the other, in the same group.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Why put a <code>pause (ms)</code> inside a <code>forever</code> loop that checks sensors?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Pause makes the sensors more accurate by heating them</button>
+    <button type="button" class="quiz-opt">Forever loops stop after one run without a pause</button>
+    <button type="button" class="quiz-opt">Pause downloads the program again</button>
+    <button type="button" class="quiz-opt" data-correct="true">Without a pause the loop spins frantically, wasting power and flickering the display; a short pause keeps it calm</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Events wait for the world; forever polls it. A small pause between polls is enough for human-speed changes and keeps the board responsive.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="08-project-2-radio-messenger.html" rel="prev"><small>← Previous</small>Project 2: Radio Messenger</a><span class="gap"></span></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Bounce ball</h2>
 <p>Turn the star into a bouncing ball: point in direction 45, then <code>forever: move 6 steps, if on edge, bounce</code>. Add <code>next costume</code> or a colour change each bounce if you can.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Save or download <code>Movement Lab</code>.</li><li>Show a partner Exercise 5 or 6 working.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-movement-and-events.html" rel="prev"><small>← Previous</small>2. Movement and Events</a><a class="next" href="05-3-loops-conditions-and-score.html" rel="next"><small>Next →</small>3. Loops, Conditions and Score</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Where is the centre of the Scratch stage, and which way do x and y grow?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Centre is x: 240, y: 180; x grows downwards</button>
+    <button type="button" class="quiz-opt">Centre is x: 0, y: 0; y grows downwards like reading a page</button>
+    <button type="button" class="quiz-opt">There are no coordinates; sprites only move in steps</button>
+    <button type="button" class="quiz-opt" data-correct="true">Centre is x: 0, y: 0; x grows to the right and y grows upwards (top-right corner is about x: 240, y: 180)</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Scratch coordinates work like a maths graph: right and up are positive. That is why <code>change y by 10</code> moves a sprite up, not down.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> What is the difference between <code>go to x: 100 y: 50</code> and <code>glide 1 secs to x: 100 y: 50</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Glide teleports; go to slides</button>
+    <button type="button" class="quiz-opt" data-correct="true">Go to teleports instantly; glide slides smoothly to the same place over one second</button>
+    <button type="button" class="quiz-opt">Go to only works with the mouse pointer</button>
+    <button type="button" class="quiz-opt">They are identical; glide just has a longer name</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Teleport for respawns and scene changes; glide when the audience should see the journey, as in a story.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A script starts with <code>when green flag clicked</code>. What does that block do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It paints the sprite green</button>
+    <button type="button" class="quiz-opt">It runs the script once when the project is saved</button>
+    <button type="button" class="quiz-opt" data-correct="true">It is an event: the script runs when the green flag is clicked to start the project</button>
+    <button type="button" class="quiz-opt">It waits until the sprite touches something green</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Events start scripts: green flag, key pressed, sprite clicked, backdrop switches. Without a hat block on top, a script never runs by itself.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Arrow-key control uses <code>forever</code> with <code>if key right arrow pressed? then change x by 5</code> inside. Why must the if be inside forever?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The check must keep watching: forever asks again and again, so the sprite responds whenever the key is held</button>
+    <button type="button" class="quiz-opt">Forever makes the sprite move five times faster</button>
+    <button type="button" class="quiz-opt">If blocks only work inside forever in Scratch</button>
+    <button type="button" class="quiz-opt">It stops the green flag from being clicked twice</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> An if that must keep watching belongs inside a forever loop. Checked only once at the start, it would miss every later key press.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> <code>point in direction 90</code> makes a sprite face…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Right — 90 is east in Scratch directions; 0 is up and -90 is left</button>
+    <button type="button" class="quiz-opt">Up, towards the top of the stage</button>
+    <button type="button" class="quiz-opt">Down, towards the bottom</button>
+    <button type="button" class="quiz-opt">Left, towards x: -240</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Scratch directions are compass-like but rotated: 0 up, 90 right, 180 down, -90 left. The bounce-ball exercise starts at 45, up and to the right.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> How do you animate a dancing sprite?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>switch backdrop</code> inside a loop</button>
+    <button type="button" class="quiz-opt"><code>say</code> the word “dance” for 2 secs</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>next costume</code> inside a loop with a small <code>wait</code>, so each costume shows briefly</button>
+    <button type="button" class="quiz-opt">Drag the sprite quickly with the mouse while it runs</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Costumes are the frames of the animation. Without the wait, they flash past too fast to see; with it, the sprite dances.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="03-2-movement-and-events.html" rel="prev"><small>← Previous</small>2. Movement and Events</a><a class="next" href="05-3-loops-conditions-and-score.html" rel="next"><small>Next →</small>3. Loops, Conditions and Score</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

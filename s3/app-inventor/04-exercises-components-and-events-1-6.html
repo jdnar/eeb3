@@ -16,4 +16,74 @@
 <h2 id="exercise-6">Exercise 6 — Two buttons, one label</h2>
 <p>Buttons “+1” and “−1” in a HorizontalArrangement, with a Label between them showing 0. Each button updates the label. Then add rules: the number may not go below 0 or above 10 — when a limit is hit, the label shows a message instead. Which blocks did you need: <code>if</code>, comparison (<code>&lt;</code>, <code>&gt;</code>), or both?</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>For one exercise, write down the event blocks you used and what fires each one.</li><li>Rename every component in that app to a meaningful name. Did any blocks break? (They should not.)</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-components-and-events.html" rel="prev"><small>← Previous</small>2. Components and Events</a><a class="next" href="05-3-variables-score-and-sensors.html" rel="next"><small>Next →</small>3. Variables, Score and Sensors</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> In MIT App Inventor, what is the difference between the Designer view and the Blocks view?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Designer: you write the code. Blocks: you draw the pictures</button>
+    <button type="button" class="quiz-opt">Designer is for Android, Blocks is for iPhone</button>
+    <button type="button" class="quiz-opt" data-correct="true">Designer: you place components and set properties. Blocks: you snap blocks together to say how the app behaves</button>
+    <button type="button" class="quiz-opt">There is no difference; they are two names for the same screen</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Think of Designer as building the stage and Blocks as writing the script: what it looks like versus what it does.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> You add a <code>Sound</code> component but cannot see it on the phone screen in the Viewer. Why?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Sound is a non-visible component — it works from the tray below the screen, not on it</button>
+    <button type="button" class="quiz-opt">The component failed to load and must be deleted</button>
+    <button type="button" class="quiz-opt">You must set its Text property before it appears</button>
+    <button type="button" class="quiz-opt">Sounds only appear after you build the .apk</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Buttons and Labels are visible; Sound, Clock and sensors are non-visible helpers. They sit in the tray and still work in your blocks.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What does the block <code>when TapButton.Click do</code> mean?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It runs once, immediately, when the app starts</button>
+    <button type="button" class="quiz-opt">It checks whether the button exists</button>
+    <button type="button" class="quiz-opt">It renames the button to Click</button>
+    <button type="button" class="quiz-opt" data-correct="true">It is an event: the app waits, and runs the blocks inside each time the button is tapped</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Events are how apps react: nothing happens until the tap, then the blocks inside the event run. <code>when Screen1.Initialize</code> is the one that runs at start.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Your label still says “Label1” after you tap the button. Which block fixes it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>when MessageLabel.Click do</code> on its own</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>set MessageLabel.Text to "Hello!"</code> inside the Click event</button>
+    <button type="button" class="quiz-opt"><code>call Sound1.Play</code></button>
+    <button type="button" class="quiz-opt">Dragging a second Label onto the screen</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Properties like <code>Text</code> and <code>BackgroundColor</code> can be set in the Designer or changed while the app runs with a <code>set … to …</code> block.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Why rename <code>Button1</code> to <code>TapButton</code> the moment you add it?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">App Inventor deletes components with numbers in their names</button>
+    <button type="button" class="quiz-opt" data-correct="true">Blocks mention components by name, so clear names keep your program readable as it grows</button>
+    <button type="button" class="quiz-opt">Renaming makes the app run faster on the phone</button>
+    <button type="button" class="quiz-opt">The .apk cannot be built until every component is renamed</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> With Button1, Button2 and Label3, nobody can tell which block does what. Rename immediately, while you still remember each part's job.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> You want a welcome message and a score of 0 ready before the user touches anything. Where do those blocks go?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Inside <code>when TapButton.Click do</code></button>
+    <button type="button" class="quiz-opt">In the Designer's Palette</button>
+    <button type="button" class="quiz-opt">In a Clock's Timer event</button>
+    <button type="button" class="quiz-opt" data-correct="true">Inside <code>when Screen1.Initialize do</code>, which runs once when the screen opens</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Initialize is the app's “on start”: set up labels and variables there so the first screen the user sees is already correct.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="03-2-components-and-events.html" rel="prev"><small>← Previous</small>2. Components and Events</a><a class="next" href="05-3-variables-score-and-sensors.html" rel="next"><small>Next →</small>3. Variables, Score and Sensors</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

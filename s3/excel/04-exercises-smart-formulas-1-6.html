@@ -17,4 +17,74 @@
 <h2 id="exercise-6">Exercise 6 — Fix the lock</h2>
 <p>A classmate wrote <code>=B2/B9</code> in C2 and copied it down. Explain in one sentence what goes wrong in C3, and fix the formula with F4.</p>
 <div class="tasks"><strong>Finish</strong><ul class="checklist"><li>Save with <strong>Ctrl + S</strong>.</li><li>Show your teacher the traffic light reacting to a changed mark.</li></ul></div>
-<div class="pager"><a class="prev" href="03-2-conditional-formatting.html" rel="prev"><small>← Previous</small>2. Conditional Formatting: Colours That React</a><a class="next" href="05-3-tables-filters-drop-downs.html" rel="next"><small>Next →</small>3. Real Tables, Filters and Drop-down Lists</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s3 -->
+<h2 id="check-yourself">Check yourself</h2>
+<p>Answer each question, then read the explanation — it teaches the idea even when you were right.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does <code>=SUM(B2:B9)</code> add up?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Every cell in the range from B2 down to B9 — the colon means “through”</button>
+    <button type="button" class="quiz-opt">Only cells B2 and B9</button>
+    <button type="button" class="quiz-opt">B2 divided by B9</button>
+    <button type="button" class="quiz-opt">The text “B2:B9”</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A colon makes a range: B2:B9 is all eight cells. Writing =B2+B9 would add only the two end cells — a very common slip.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A student scores 18 out of 20. Which formula gives the percentage correctly?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>=18*20</code> formatted as %</button>
+    <button type="button" class="quiz-opt"><code>=20/18</code> formatted as %</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>=18/20</code> formatted as % — divide part by whole, then let formatting show 90%</button>
+    <button type="button" class="quiz-opt">Type <code>90%</code> as text so it looks right</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Percentage = part ÷ whole. 18/20 = 0.9, and the % format displays it as 90% while the real value stays usable in other formulas.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Marks should show one decimal, money two. Which pair is right?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>=ROUND(AVERAGE(B2:B9),2)</code> for the mark, <code>=ROUND(B2*C2,1)</code> for the money</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>=ROUND(AVERAGE(B2:B9),1)</code> for the mark, <code>=ROUND(B2*C2,2)</code> for the money</button>
+    <button type="button" class="quiz-opt">ROUND is only for money; marks must be typed again by hand</button>
+    <button type="button" class="quiz-opt">Both should use ,0 so there are no decimals at all</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The second number in ROUND is how many decimal places to keep: 1 for marks (7.3), 2 for money (€12.50).</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> You copy <code>=B2/$B$10</code> down a column and every row still divides by B10. What did the $ signs do?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">They turn B10 into money</button>
+    <button type="button" class="quiz-opt">They hide cell B10 from printing</button>
+    <button type="button" class="quiz-opt">They make the formula calculate faster</button>
+    <button type="button" class="quiz-opt" data-correct="true">They lock the reference: B10 stays fixed while B2 moves to B3, B4… as the formula is copied</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Without the lock, =B2/B10 copied down becomes =B3/B11 — dividing by the wrong cell. Press F4 to add the $ lock quickly.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Cell B2 contains 4. What does <code>=IF(B2&gt;=5,"Pass","Retry")</code> show?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">"Pass" — IF always shows the first text</button>
+    <button type="button" class="quiz-opt">4 — IF returns the cell it tested</button>
+    <button type="button" class="quiz-opt">An error, because IF cannot compare numbers</button>
+    <button type="button" class="quiz-opt" data-correct="true">"Retry" — the test B2&gt;=5 is false, so IF returns its third part</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> IF(test, value if true, value if false). 4 is not ≥ 5, so the false branch wins. Text answers need quotes; numbers do not.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> You need how many marks were entered, not their total. Which function?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt"><code>=SUM(B2:B9)</code> — it adds them, which also tells you how many</button>
+    <button type="button" class="quiz-opt" data-correct="true"><code>=COUNT(B2:B9)</code> — it counts the numbers in the range</button>
+    <button type="button" class="quiz-opt"><code>=AVERAGE(B2:B9)</code> — the average reveals the count</button>
+    <button type="button" class="quiz-opt"><code>=MAX(B2:B9)</code> — the biggest mark is the count</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> COUNT answers “how many?”, SUM answers “how much in total?”. Mixing them up gives a total where a headcount was wanted.</div>
+</div>
+<!-- /ict-quiz-s3 -->
+<div class="pager"><a class="prev" href="03-2-conditional-formatting.html" rel="prev"><small>← Previous</small>2. Conditional Formatting: Colours That React</a><a class="next" href="05-3-tables-filters-drop-downs.html" rel="next"><small>Next →</small>3. Real Tables, Filters and Drop-down Lists</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>
