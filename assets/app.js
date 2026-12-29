@@ -291,8 +291,8 @@ window.EEB3Progress = (function () {
 
 (function () {
   'use strict';
-  var SUBJECT_TOTALS = {"s6/networks": 12, "s6/oop": 12, "s6/algorithms": 12, "s6/advanced-web": 12, "s6/advanced-databases": 12, "s6/cybersecurity-society": 12, "s7/multimedia": 12, "s7/advanced-word": 12, "s7/advanced-spreadsheets": 12, "s7/computer-graphics": 12, "s7/ai-data": 12, "s7/final-project": 12};
-  var TOTAL = 144;
+  var SUBJECT_TOTALS = {"s6/networks": 13, "s6/oop": 13, "s6/algorithms": 12, "s6/advanced-web": 13, "s6/advanced-databases": 13, "s6/cybersecurity-society": 12, "s7/multimedia": 13, "s7/advanced-word": 12, "s7/advanced-spreadsheets": 13, "s7/computer-graphics": 12, "s7/ai-data": 12, "s7/final-project": 12};
+  var TOTAL = 150;
   var progress = window.EEB3Progress;
 
   // Path of this page relative to the site root (works in the /eeb3/

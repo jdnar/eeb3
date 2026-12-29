@@ -53,4 +53,28 @@ novel.read(62)
 print(novel.progress(), &quot;% read&quot;)   # 20 % read</code></pre></div>
 <p>Notice how <code>read</code> protects the data: you can never read past the last page, because the method enforces the rule in one place.</p>
 
-<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-classes-and-objects.html" rel="next"><small>Next →</small>Exercises: Classes and Objects</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-check:start -->
+<h2>More paradigms, data types, scope and flow charts</h2>
+<p>Procedural, event-driven and object-oriented are not the only styles of organising code. Two more paradigms complete the map:</p>
+<figure class="diagram"><img src="images/paradigms-scope.svg" alt="Functional and logical paradigms, data types, variable scope and flow charts"><figcaption>Know the paradigms, the types, the scope — and draw the plan.</figcaption></figure>
+<ul>
+<li><strong>Functional programming</strong> builds programs from functions that transform data without changing it (no side effects); languages such as Haskell are purely functional, and Python borrows ideas like <code>map</code> and lambda functions.</li>
+<li><strong>Logical programming</strong> states facts and rules and lets the system search for answers, as in Prolog: you describe <em>what</em> is true, not the steps to find it.</li>
+<li>Most real languages are <strong>multi-paradigm</strong>: Python mixes procedural, object-oriented, functional and event-driven code in one program. Choosing a paradigm is a design decision, not a religion.</li>
+</ul>
+<p>Whatever the paradigm, you must know and use <strong>data types</strong> — integers, floats, strings, booleans, lists/arrays and your own classes — because the type decides which operations make sense: <code>"3" + "4"</code> is <code>"34"</code>, while <code>3 + 4</code> is <code>7</code>. And every variable has a <strong>scope</strong>: its <em>visibility</em> — where in the program it can be seen. A variable created inside a method is <strong>local</strong> to that method; an attribute belongs to the object; a <strong>global</strong> variable is visible everywhere, which is precisely why globals are used sparingly: anything can change them, so bugs can come from anywhere.</p>
+<p>Before coding, draw the plan. A <strong>flow chart</strong> shows the steps and decisions of an algorithm (start, process, decision diamond, loop back); a <strong>UML</strong> class diagram, which you meet later in this subject, shows the classes and how they relate. Different diagrams answer different questions — pick the one that matches yours. Implementing and analysing algorithms themselves (searching, sorting, recursion, trees) is the companion Algorithms subject.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A variable <code>total</code> is created inside a method and the program crashes when another method tries to read it. What is the most likely explanation?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Its data type is wrong, so other methods cannot see it</button>
+    <button type="button" class="quiz-opt">It needs to be declared with a flow chart first</button>
+    <button type="button" class="quiz-opt" data-correct="true">Its scope is local to the first method, so it is not visible elsewhere</button>
+    <button type="button" class="quiz-opt">Local variables only work in functional programming</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Scope is visibility: a local variable exists only inside the method (or block) that created it. To share a value between methods, store it as an attribute of the object or pass it as a parameter — not as a global by default.</div>
+</div>
+<!-- ict-syllabus-check:end -->
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-classes-and-objects.html" rel="next"><small>Next →</small>Exercises: Classes and Objects</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

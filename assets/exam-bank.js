@@ -4,6 +4,22 @@
 // Do not edit by hand; re-run the generator instead.
 window.EEB3_EXAM_BANK = [
  {
+  "question": "A school wants the fastest, most stable connection for 30 fixed classroom PCs, and a wireless link for the teacher's headset. Best pairing?",
+  "options": [
+   "WLAN for the PCs, Ethernet RJ45 for the headset",
+   "Infrared for both, because it needs no cables",
+   "Ethernet with RJ45 plugs for the PCs, Bluetooth for the headset",
+   "Mobile internet for both, because it works everywhere"
+  ],
+  "correct": 2,
+  "explanation": "Fixed machines belong on wired Ethernet (RJ45): fast, stable, no shared airtime. A headset is a short-range, low-power device — exactly what Bluetooth is for. WLAN would work for the PCs but is shared and weaker through walls; infrared needs line of sight.",
+  "subject": "Networks",
+  "subjectKey": "s6/networks",
+  "year": "S6",
+  "page": "s6/networks/01-network-hardware-and-topologies.html",
+  "index": 0
+ },
+ {
   "question": "A classroom of 30 PCs all cable back to one switch in the cabinet. Which topology is this?",
   "options": [
    "Bus",
@@ -194,6 +210,22 @@ window.EEB3_EXAM_BANK = [
   "year": "S6",
   "page": "s6/networks/04-more-exercises-protocols-and-layers.html",
   "index": 5
+ },
+ {
+  "question": "A variable <code>total</code> is created inside a method and the program crashes when another method tries to read it. What is the most likely explanation?",
+  "options": [
+   "Its data type is wrong, so other methods cannot see it",
+   "It needs to be declared with a flow chart first",
+   "Its scope is local to the first method, so it is not visible elsewhere",
+   "Local variables only work in functional programming"
+  ],
+  "correct": 2,
+  "explanation": "Scope is visibility: a local variable exists only inside the method (or block) that created it. To share a value between methods, store it as an attribute of the object or pass it as a parameter — not as a global by default.",
+  "subject": "Object-Oriented Programming",
+  "subjectKey": "s6/oop",
+  "year": "S6",
+  "page": "s6/oop/01-programming-paradigms-classes-and-objects.html",
+  "index": 0
  },
  {
   "question": "What is the difference between a class and an object?",
@@ -772,6 +804,38 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "A class website runs on a CMS. Students write articles, the teacher approves them, and only the teacher may install plugins. Which role setup is correct?",
+  "options": [
+   "Everyone is administrator, so nobody is blocked",
+   "Students share one author account; the teacher is a subscriber",
+   "Students are subscribers and e-mail articles to the teacher",
+   "Students are authors, the teacher is editor/administrator with the only admin account"
+  ],
+  "correct": 3,
+  "explanation": "Roles follow least privilege: authors can write but not publish or install, editors publish, and administration stays with the teacher. Shared accounts and everyone-as-admin destroy accountability and security.",
+  "subject": "Advanced Web Design",
+  "subjectKey": "s6/advanced-web",
+  "year": "S6",
+  "page": "s6/advanced-web/05-cms-and-publishing.html",
+  "index": 0
+ },
+ {
+  "question": "Which column type is correct for a phone number such as <code>+32 0475 12 34 56</code>?",
+  "options": [
+   "INTEGER, because it is made of digits",
+   "TEXT / VARCHAR, because leading zeros and the + sign must survive and no arithmetic is done on it",
+   "REAL, because it contains spaces",
+   "DATE, because it contains a country code"
+  ],
+  "correct": 1,
+  "explanation": "Phone numbers are identifiers, not quantities: nobody adds two phone numbers. TEXT preserves the +, spaces and leading zeros that INTEGER would destroy.",
+  "subject": "Advanced Databases",
+  "subjectKey": "s6/advanced-databases",
+  "year": "S6",
+  "page": "s6/advanced-databases/01-modelling-with-er-diagrams.html",
+  "index": 0
+ },
+ {
   "question": "Students take many courses, and each course has many students. This relationship is…",
   "options": [
    "One-to-many",
@@ -1154,6 +1218,22 @@ window.EEB3_EXAM_BANK = [
   "year": "S6",
   "page": "s6/cybersecurity-society/04-more-exercises-encryption-and-authentication.html",
   "index": 5
+ },
+ {
+  "question": "A museum wants a story visitors hear through headphones while looking at exhibits; no screens are allowed. Which format fits the brief best?",
+  "options": [
+   "A poster, because it is readable from three metres",
+   "A video documentary, because it shows the exhibits",
+   "An audio story, planned as script, voices, effects and music on a timeline",
+   "A podcast with an intro, segments and an outro for subscribers"
+  ],
+  "correct": 2,
+  "explanation": "The brief forbids screens and asks for a story in sound: that is an audio story. A podcast is a recurring show format, and a poster or video needs eyes on a surface or screen.",
+  "subject": "Multimedia Projects",
+  "subjectKey": "s7/multimedia",
+  "year": "S7",
+  "page": "s7/multimedia/01-planning-a-multimedia-production.html",
+  "index": 0
  },
  {
   "question": "A brief says: “Make a video about our school.” What is the biggest problem with it?",
@@ -1730,6 +1810,22 @@ window.EEB3_EXAM_BANK = [
   "year": "S7",
   "page": "s7/advanced-spreadsheets/04-more-exercises-functions.html",
   "index": 5
+ },
+ {
+  "question": "In a ticket model, the user must pick exactly one ticket type — child, adult or senior — and the price must update. Which control fits?",
+  "options": [
+   "Three independent checkboxes",
+   "A scrollbar from 1 to 3 with no labels",
+   "A list box showing every price ever charged",
+   "Radio buttons in one group, linked to a cell the price formula reads"
+  ],
+  "correct": 3,
+  "explanation": "Mutually exclusive choices are what radio buttons are for: selecting one deselects the others, and the linked cell tells the formula which price applies. Independent checkboxes would allow child + adult + senior at once.",
+  "subject": "Advanced Spreadsheets",
+  "subjectKey": "s7/advanced-spreadsheets",
+  "year": "S7",
+  "page": "s7/advanced-spreadsheets/05-modelling-and-what-if.html",
+  "index": 0
  },
  {
   "question": "Why do modellers prefer quads on curved, deforming surfaces?",

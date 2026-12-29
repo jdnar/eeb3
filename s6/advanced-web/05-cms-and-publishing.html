@@ -20,4 +20,24 @@
 <h2>3.4 Domains, HTTPS and trust</h2>
 <p>A <strong>domain name</strong> is the human address; <strong>DNS</strong> points it at the host. <strong>HTTPS</strong> (the padlock) encrypts traffic and proves the site is who it claims to be — essential anywhere logins or forms exist, and expected everywhere now. Browsers warn loudly about sites without it, and visitors rightly leave.</p>
 
-<div class="pager"><a class="prev" href="04-more-exercises-forms-and-validation.html" rel="prev"><small>← Previous</small>More exercises: Forms and Validation</a><a class="next" href="06-project-1-interactive-web-app.html" rel="next"><small>Next →</small>Project 1: Build an Interactive Web App</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-check:start -->
+<h2>Running a CMS: install, users, web applications, publishing</h2>
+<p>Using a content management system means more than writing pages in it. You must be able to <strong>install and set up</strong> a CMS (for example WordPress on a school server or a hosted account), choose a theme, and keep it updated — an unpatched CMS is one of the most common ways websites get hacked.</p>
+<figure class="diagram"><img src="images/cms-users.svg" alt="Install and set up the CMS, add content, manage users and roles, publish with teacher control"><figcaption>Install it, fill it, manage who may do what, publish it safely.</figcaption></figure>
+<p><strong>Managing users</strong> is the heart of safe publishing. A CMS gives each account a <strong>role</strong> — administrator, editor, author, subscriber — and each role may do only what it needs: authors write, editors publish, only administrators install plugins or change settings. Give every person their own account, never share the admin password, and remove accounts when people leave.</p>
+<p>Behind many dynamic sites sits a <strong>web application</strong>: server-side code such as <strong>PHP</strong> reads and writes a <strong>SQL</strong> database and builds each page on request — that is how a CMS itself works, and how shops, forums and booking systems work. Client-side JavaScript then makes the delivered page interactive in the browser. Knowing which side runs where tells you where data can be trusted (never only in the browser) and where secrets must stay (only on the server).</p>
+<p><strong>Publishing on the www</strong> from school is done <strong>under teacher control</strong>: the teacher checks the content, the licences of images, and that no personal data of students is exposed, before anything becomes public. Treat “publish” as a deliberate, reviewed step — not as the save button.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A class website runs on a CMS. Students write articles, the teacher approves them, and only the teacher may install plugins. Which role setup is correct?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Everyone is administrator, so nobody is blocked</button>
+    <button type="button" class="quiz-opt">Students share one author account; the teacher is a subscriber</button>
+    <button type="button" class="quiz-opt">Students are subscribers and e-mail articles to the teacher</button>
+    <button type="button" class="quiz-opt" data-correct="true">Students are authors, the teacher is editor/administrator with the only admin account</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Roles follow least privilege: authors can write but not publish or install, editors publish, and administration stays with the teacher. Shared accounts and everyone-as-admin destroy accountability and security.</div>
+</div>
+<!-- ict-syllabus-check:end -->
+<div class="pager"><a class="prev" href="04-more-exercises-forms-and-validation.html" rel="prev"><small>← Previous</small>More exercises: Forms and Validation</a><a class="next" href="06-project-1-interactive-web-app.html" rel="next"><small>Next →</small>Project 1: Build an Interactive Web App</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

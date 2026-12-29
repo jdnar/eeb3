@@ -18,4 +18,15 @@
 
 <h2 id="4-4-data-validation">4.4 Data validation</h2>
 <p><strong>Data validation</strong> (Data tab) restricts what can be typed: a whole number between 0 and 10 for a grade, or a drop-down list such as <code>Yes,No</code>. It prevents the most common typing mistakes before they happen.</p>
+<!-- ict-syllabus-check:start -->
+<h2>Data types, protecting cells and named ranges</h2>
+<p>Formatting is not only about looks. A reliable sheet also stores the right <strong>data type</strong> in every cell, protects what must not change, and gives important ranges names.</p>
+<figure class="diagram"><img src="images/protect-named.svg" alt="Data types, protect cells, named ranges and locked formulas"><figcaption>Right type, protected formulas, named ranges: a sheet other people can use safely.</figcaption></figure>
+<ul>
+<li><strong>Data types:</strong> numbers calculate, text does not — a “number” stored as text silently breaks SUM and sorting. Dates and times are numbers in disguise, currency and percentages are numbers with a display format, and TRUE/FALSE are logical values. If a formula returns a strange result, check the type first.</li>
+<li><strong>Protect cells:</strong> by default every cell is <em>locked</em>, but locking only bites when you switch on <strong>Review → Protect Sheet</strong>. So: unlock the input cells (Format Cells → Protection), then protect the sheet. Users can type their data but cannot overwrite your formulas.</li>
+<li><strong>Named ranges:</strong> select a range and give it a name in the Name Box (for example <code>VAT_rate</code> or <code>ClassMarks</code>). Formulas then read <code>=Price*VAT_rate</code> instead of <code>=Price*$B$2</code> — clearer, and the name still works if you insert rows.</li>
+</ul>
+<p><strong>Your task:</strong> in your budget or grades sheet, name one important range and use the name in a formula, then unlock only the input cells and protect the sheet. Try to overwrite a formula: Excel should refuse.</p>
+<!-- ict-syllabus-check:end -->
 <div class="pager"><a class="prev" href="08-project-1-class-grades.html" rel="prev"><small>← Previous</small>Project 1: Class Grades</a><a class="next" href="10-5-sorting-filtering-charts.html" rel="next"><small>Next →</small>5. Sorting, Filtering and Charts</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

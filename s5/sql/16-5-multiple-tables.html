@@ -100,4 +100,22 @@
    <span class="tk">COUNT</span>(subscription_id) <span class="tk">AS</span> <span class="ts">&#x27;subscriptions&#x27;</span>
 <span class="tk">FROM</span> orders
 <span class="tk">GROUP</span> <span class="tk">BY</span> customer_id</code></pre></div>
+<!-- ict-syllabus-check:start -->
+<h2>Forms, reports, import/export and data types</h2>
+<p>A database is more than tables and queries. In a complete database application you also meet:</p>
+<figure class="diagram"><img src="images/forms-reports.svg" alt="Forms for input, reports for output, import and export CSV, data types in tables"><figcaption>In through forms, out through reports, exchanged as CSV, stored with the right type.</figcaption></figure>
+<ul>
+<li><strong>Forms</strong> — friendly input screens (you built them in Access in S3) that let users add and edit records without writing SQL, with validation that rejects nonsense before it reaches the table.</li>
+<li><strong>Reports</strong> — formatted output built from a query: grouped, sorted, with totals and a title, ready to print or save as PDF. A query answers the question; a report presents the answer.</li>
+<li><strong>Import and export</strong> — moving data between systems, most often as <strong>CSV</strong> (comma-separated values): export a table to CSV to open it in Excel, import a CSV to fill a new table. Check the header row, the separator and the character encoding, or accents and dates will break.</li>
+<li><strong>Data types</strong> — every column in <code>CREATE TABLE</code> declares a type: <code>INTEGER</code> for whole numbers, <code>REAL</code> for decimals, <code>TEXT</code> for strings, <code>DATE</code> for dates, <code>BOOLEAN</code> for true/false. The type is a promise the database enforces: it stops text landing in a price column and makes sorting and calculations behave.</li>
+</ul>
+<div class="codeblock"><pre><code>CREATE TABLE products (
+  id INTEGER PRIMARY KEY,
+  name TEXT,
+  price REAL,
+  in_stock BOOLEAN
+);</code></pre></div>
+<p><strong>Your task:</strong> export one of your tables to CSV, open it in a spreadsheet, change one value, and import it back into a copy of the table. Note what happened to dates, accents and empty fields.</p>
+<!-- ict-syllabus-check:end -->
 <div class="pager"><a class="prev" href="15-project-6-hacker-news.html" rel="prev"><small>← Previous</small>Project 6: Hacker News</a><a class="next" href="17-warm-up-5-multiple-tables.html" rel="next"><small>Next →</small>Warm-up 5: Multiple Tables</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>

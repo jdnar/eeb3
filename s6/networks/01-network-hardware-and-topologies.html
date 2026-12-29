@@ -16,4 +16,30 @@
 <p>A <strong>LAN</strong> (local area network) covers one site; a <strong>WAN</strong> (wide area network) links sites across distance — the internet is the largest WAN. In a typical school: classroom sockets → floor switch → core switch → router/firewall → internet, with servers and a NAS attached to the core. If the internet link fails, local logins and file access can still work, because the LAN is independent of the WAN.</p>
 <div class="callout tip"><strong>Tip: </strong>When something “has no internet”, ask which layer failed: cable/Wi-Fi, switch, router, or the provider? Testing a local resource (the file server) versus a website separates LAN faults from WAN faults instantly.</div>
 
-<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-hardware-and-topologies.html" rel="next"><small>Next →</small>Exercises: Hardware and Topologies</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-check:start -->
+<h2>Connection types, hubs, FTP and operating systems</h2>
+<p>“The network” reaches a device in several ways, and you should be able to name and compare them:</p>
+<figure class="diagram"><img src="images/connection-types.svg" alt="RJ45 Ethernet cable, WLAN Wi-Fi, Bluetooth and infrared, mobile internet"><figcaption>Wired or wireless, near or far: choose the connection for the job.</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Connection</strong></th><th scope="col"><strong>Typical use</strong></th><th scope="col"><strong>Trade-off</strong></th></tr></thead><tbody>
+<tr><td>Ethernet cable with <strong>RJ45</strong> plugs</td><td>Fixed PCs, servers, switches</td><td>Fast and stable, but the device stays where the cable is</td></tr>
+<tr><td><strong>WLAN</strong> (Wi-Fi)</td><td>Laptops, tablets, phones in a building</td><td>Flexible, but shared airtime and walls weaken it</td></tr>
+<tr><td><strong>Bluetooth</strong></td><td>Headphones, keyboards, mice nearby</td><td>Very low power, very short range</td></tr>
+<tr><td><strong>Infrared</strong></td><td>Remote controls, older device-to-device links</td><td>Needs line of sight; largely replaced by Bluetooth</td></tr>
+<tr><td><strong>Mobile internet</strong> (4G/5G)</td><td>Phones and laptops anywhere with coverage</td><td>Works almost everywhere, but data can be limited and slower indoors</td></tr>
+</tbody></table></div>
+<p>Two older ideas still appear in exams and in real cabinets. A <strong>hub</strong> repeats every frame to <em>all</em> ports, wasting bandwidth and leaking traffic; a <strong>switch</strong> learns which device is on which port and forwards only there — that is why hubs have disappeared. And among protocols, <strong>FTP</strong> (File Transfer Protocol) is the classic way to move files between a client and a server; because plain FTP sends passwords unencrypted, its secure successors SFTP/FTPS are used today.</p>
+<p>Finally, a network is not tied to one <strong>operating system</strong>: Windows, macOS, Linux, Android and iOS devices all speak the same protocols (TCP/IP, DHCP, DNS), which is exactly why they can share one LAN. The operating system changes the settings screens and the tools (<code>ipconfig</code> vs <code>ip a</code>), not the network itself.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A school wants the fastest, most stable connection for 30 fixed classroom PCs, and a wireless link for the teacher's headset. Best pairing?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">WLAN for the PCs, Ethernet RJ45 for the headset</button>
+    <button type="button" class="quiz-opt">Infrared for both, because it needs no cables</button>
+    <button type="button" class="quiz-opt" data-correct="true">Ethernet with RJ45 plugs for the PCs, Bluetooth for the headset</button>
+    <button type="button" class="quiz-opt">Mobile internet for both, because it works everywhere</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Fixed machines belong on wired Ethernet (RJ45): fast, stable, no shared airtime. A headset is a short-range, low-power device — exactly what Bluetooth is for. WLAN would work for the PCs but is shared and weaker through walls; infrared needs line of sight.</div>
+</div>
+<!-- ict-syllabus-check:end -->
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-hardware-and-topologies.html" rel="next"><small>Next →</small>Exercises: Hardware and Topologies</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

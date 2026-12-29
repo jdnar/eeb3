@@ -41,4 +41,29 @@ CREATE TABLE Enrolment (
 </ol>
 <div class="callout note"><strong>Note: </strong>Names are terrible keys: two students can share a name, and people change names. IDs are boring, unique and permanent — exactly what a key should be.</div>
 
-<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-modelling.html" rel="next"><small>Next →</small>Exercises: Data Modelling</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-check:start -->
+<h2>Choosing data types</h2>
+<p>Modelling decides <em>what</em> you store; <strong>data types</strong> decide <em>how</em> each value is stored and what the database will accept. Choosing the type is part of data modelling, not an afterthought:</p>
+<figure class="diagram"><img src="images/data-types.svg" alt="INTEGER and REAL numbers, TEXT and VARCHAR, DATE and BOOLEAN, keys and relationships"><figcaption>The right type protects the data before any query runs.</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Type</strong></th><th scope="col"><strong>Use for</strong></th><th scope="col"><strong>Example</strong></th></tr></thead><tbody>
+<tr><td><code>INTEGER</code></td><td>Whole numbers you count or calculate with</td><td>quantity, year, id</td></tr>
+<tr><td><code>REAL</code> / <code>DECIMAL</code></td><td>Numbers with fractions (money: prefer DECIMAL)</td><td>price, weight</td></tr>
+<tr><td><code>TEXT</code> / <code>VARCHAR(n)</code></td><td>Names, titles, codes — even codes that look numeric, like postcodes with leading zeros</td><td>name, ISBN, phone number</td></tr>
+<tr><td><code>DATE</code> / <code>DATETIME</code></td><td>Real dates the database can sort and compare</td><td>date of birth, loan date</td></tr>
+<tr><td><code>BOOLEAN</code></td><td>Exactly two states</td><td>in_stock, paid</td></tr>
+</tbody></table></div>
+<p>The classic traps: storing a phone number as INTEGER (leading zeros and “+” disappear), storing a date as TEXT (sorting becomes alphabetical nonsense), and storing money as REAL (0.1 + 0.2 rounding surprises). A type is a constraint the database enforces on every insert, which is why it belongs in the model next to entities, relationships and keys.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Which column type is correct for a phone number such as <code>+32 0475 12 34 56</code>?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">INTEGER, because it is made of digits</button>
+    <button type="button" class="quiz-opt" data-correct="true">TEXT / VARCHAR, because leading zeros and the + sign must survive and no arithmetic is done on it</button>
+    <button type="button" class="quiz-opt">REAL, because it contains spaces</button>
+    <button type="button" class="quiz-opt">DATE, because it contains a country code</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Phone numbers are identifiers, not quantities: nobody adds two phone numbers. TEXT preserves the +, spaces and leading zeros that INTEGER would destroy.</div>
+</div>
+<!-- ict-syllabus-check:end -->
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Previous</small>How to Use This Course</a><a class="next" href="02-exercises-modelling.html" rel="next"><small>Next →</small>Exercises: Data Modelling</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

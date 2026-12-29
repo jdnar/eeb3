@@ -7,4 +7,28 @@ Inputs:      Students = 42   Bus = 850   Ticket = 12.50
 Calculations: Income = Students * Ticket
               Profit = Income - Bus - Food
 Outputs:     Profit, break-even students, chart</code></pre></div><h2 id="validation">3.2 Data validation and form controls</h2><p><strong>Data validation</strong> restricts input cells: whole numbers between 1 and 200, dates within the school year, drop-down lists of classes. Add an input message (“Enter students attending, 1–200”) and a clear error alert. <strong>Form controls</strong> — sliders, spin buttons, check boxes, drop-downs — link to cells so users explore the model without typing into formulas. A slider for ticket price linked to the profit output turns a static table into a decision tool.</p><h2 id="goalseek">3.3 Goal Seek and Solver</h2><p><strong>Goal Seek</strong> (Data → What-If Analysis) works backwards: set Profit to 0 by changing Ticket price. One target, one variable, seconds to run — perfect for break-even questions.</p><p><strong>Solver</strong> generalises: maximise profit by changing several variables subject to constraints (price ≤ 20, students ≤ bus capacity 50, price ≥ 5). Define the objective cell, variable cells and constraints, then solve. Always sanity-check Solver's answer against reality — it optimises the model you wrote, not the world.</p><h2 id="scenarios">3.4 Scenarios and sensitivity</h2><p>Save named <strong>scenarios</strong> — Pessimistic / Expected / Optimistic — each a set of input values, and compare outputs side by side. A <strong>data table</strong> (What-If) shows profit for every combination of price and attendance at once; conditional formatting reveals the safe region at a glance.</p><div class="callout note"><strong>Note: </strong>A model is an argument, not a crystal ball. State assumptions beside outputs, and show how sensitive the answer is to the shakiest assumption.</div>
-<div class="pager"><a class="prev" href="04-more-exercises-functions.html" rel="prev"><small>← Previous</small>More exercises: Advanced Functions</a><a class="next" href="06-project-1-sales-analysis.html" rel="next"><small>Next →</small>Project 1: Analyse a Real Dataset</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-check:start -->
+<h2>The form controls, named</h2>
+<p>“Form controls” is a family, and each member suits a different kind of input. Know them by name and link each one to a cell so the model reacts:</p>
+<figure class="diagram"><img src="images/form-controls.svg" alt="List box, radio button, scrollbar and checkbox form controls"><figcaption>Four controls, four kinds of choice.</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th scope="col"><strong>Control</strong></th><th scope="col"><strong>Use when</strong></th><th scope="col"><strong>Linked cell holds</strong></th></tr></thead><tbody>
+<tr><td><strong>List box</strong></td><td>Choosing one item from a visible list (class, product, city)</td><td>The position (1st, 2nd…) of the chosen item</td></tr>
+<tr><td><strong>Radio button</strong> (option button)</td><td>Exactly one of a few mutually exclusive choices (ticket type: child / adult / senior)</td><td>The number of the selected option in its group</td></tr>
+<tr><td><strong>Scrollbar</strong> (and spin button)</td><td>Sweeping a numeric value through a range to explore a model (price from 1 to 50)</td><td>The current value</td></tr>
+<tr><td><strong>Checkbox</strong></td><td>An independent yes/no option (include insurance? add breakfast?)</td><td>TRUE or FALSE</td></tr>
+</tbody></table></div>
+<p>Design rule: the control writes to an <em>input</em> cell, formulas read that cell, and the user never types over a formula. Label every control, set sensible minimum/maximum/step values, and test the extremes — a model that breaks at scrollbar maximum is not finished.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> In a ticket model, the user must pick exactly one ticket type — child, adult or senior — and the price must update. Which control fits?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Three independent checkboxes</button>
+    <button type="button" class="quiz-opt">A scrollbar from 1 to 3 with no labels</button>
+    <button type="button" class="quiz-opt">A list box showing every price ever charged</button>
+    <button type="button" class="quiz-opt" data-correct="true">Radio buttons in one group, linked to a cell the price formula reads</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Mutually exclusive choices are what radio buttons are for: selecting one deselects the others, and the linked cell tells the formula which price applies. Independent checkboxes would allow child + adult + senior at once.</div>
+</div>
+<!-- ict-syllabus-check:end -->
+<div class="pager"><a class="prev" href="04-more-exercises-functions.html" rel="prev"><small>← Previous</small>More exercises: Advanced Functions</a><a class="next" href="06-project-1-sales-analysis.html" rel="next"><small>Next →</small>Project 1: Analyse a Real Dataset</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>
