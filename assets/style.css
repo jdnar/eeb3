@@ -260,3 +260,18 @@ body { font-size: 1.0625rem; }
   .home-exam, .subject-progress, .reset-progress, .exam-start, .exam-next, .exam-secondary { display: none !important; }
 }
 /* ict-progress-exam:end */
+
+/* ict-review:start */
+/* Review your mistakes: home entry + review page (reuses exam/quiz styles) */
+.home-review { max-width: 980px; margin: -48px auto 60px; padding: 0 24px; text-align: center; }
+.home-review-wrap { margin: 0; }
+.review-meta { color: var(--muted); font-weight: 600; font-size: .92rem; margin: 0 0 8px; }
+.review-options { display: grid; gap: 10px; margin: 0 0 6px; }
+.review-removed { color: #1a7f37; font-weight: 700; margin: 10px 0 0; }
+.review-card.solved .quiz-feedback { color: #1a7f37; }
+.review-card .review-subject { margin: 8px 0 0; font-size: .92rem; }
+.review-controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0 0 22px; }
+@media print {
+  .home-review, .review-controls { display: none !important; }
+}
+/* ict-review:end */

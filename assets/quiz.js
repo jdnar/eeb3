@@ -41,6 +41,7 @@
   }
   var rel = siteRelPath();
   var progress = window.EEB3Progress || null;
+  var mistakes = window.EEB3Mistakes || null;  // ict-review
 
   function showDoneBadge(quiz) {
     if (quiz.querySelector('.quiz-done-badge')) return;
@@ -79,9 +80,11 @@
             progress.markDone(key);
             showDoneBadge(quiz);
           }
+          if (key && mistakes) mistakes.clear(key);  // ict-review
         } else {
           btn.classList.add('incorrect');
           btn.disabled = true;
+          if (key && mistakes) mistakes.record(key);  // ict-review
           btn.setAttribute('aria-pressed', 'true');
           if (feedback) feedback.textContent = 'Not that one — try again.';
         }

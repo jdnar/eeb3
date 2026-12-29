@@ -149,11 +149,15 @@
     var elapsed = Date.now() - startedAt;
     var correct = 0;
     questions.forEach(function (item, i) {
+      var mistakeKey = item.entry.page + '#' + item.entry.index;  // ict-review
       if (answers[i] === item.correctPos) {
         correct++;
         if (window.EEB3Progress) {
-          window.EEB3Progress.markDone(item.entry.page + '#' + item.entry.index);
+          window.EEB3Progress.markDone(mistakeKey);
         }
+        if (window.EEB3Mistakes) window.EEB3Mistakes.clear(mistakeKey);  // ict-review
+      } else if (window.EEB3Mistakes) {
+        window.EEB3Mistakes.record(mistakeKey);  // ict-review
       }
     });
     var percent = questions.length

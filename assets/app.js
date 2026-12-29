@@ -409,3 +409,114 @@ window.EEB3Progress = (function () {
   render();
 })();
 // ict-progress-exam:end
+
+// ict-review:start
+// Review your mistakes: exercises answered wrongly (subject pages, exam
+// mode, review page) are remembered in localStorage only -- no accounts,
+// nothing is sent anywhere. Storage is a map from the same stable key the
+// saved progress uses ("<site-relative page path>#<quiz index>", so it
+// works under /eeb3/ and from file://) to {count, first, last}: how many
+// times it was missed and the first/last miss timestamps. Answering it
+// correctly anywhere removes it. See make_ict_review.py.
+window.EEB3Mistakes = (function () {
+  'use strict';
+  var KEY = 'eeb3-mistakes-v1';
+  function load() {
+    try {
+      var data = JSON.parse(localStorage.getItem(KEY) || '{}');
+      if (!data || typeof data !== 'object' || Array.isArray(data)) return {};
+      var clean = {};
+      Object.keys(data).forEach(function (key) {
+        var entry = data[key];
+        if (entry && typeof entry === 'object' &&
+            isFinite(entry.count) && entry.count > 0) {
+          clean[key] = {
+            count: Math.floor(entry.count),
+            first: isFinite(entry.first) ? entry.first : 0,
+            last: isFinite(entry.last) ? entry.last : 0
+          };
+        }
+      });
+      return clean;
+    } catch (e) { return {}; }
+  }
+  function save(data) {
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+  }
+  function announce(key, action) {
+    try {
+      document.dispatchEvent(new CustomEvent('eeb3-mistakes',
+        { detail: { key: key || '', action: action || '' } }));
+    } catch (e) {}
+  }
+  return {
+    // A wrong answer: remember it (or count one more miss).
+    record: function (key) {
+      if (!key) return;
+      var data = load(), now = Date.now();
+      if (data[key]) {
+        data[key].count += 1;
+        data[key].last = now;
+      } else {
+        data[key] = { count: 1, first: now, last: now };
+      }
+      save(data);
+      announce(key, 'record');
+    },
+    // A correct answer anywhere: it leaves the list.
+    clear: function (key) {
+      if (!key) return;
+      var data = load();
+      if (data[key]) { delete data[key]; save(data); }
+      announce(key, 'clear');
+    },
+    reset: function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      announce('', 'reset');
+    },
+    has: function (key) { return !!load()[key]; },
+    count: function () { return Object.keys(load()).length; },
+    // Most-missed first; ties go to the oldest first miss.
+    list: function () {
+      var data = load();
+      return Object.keys(data).map(function (key) {
+        return { key: key, count: data[key].count,
+                 first: data[key].first, last: data[key].last };
+      }).sort(function (a, b) {
+        return b.count - a.count || a.first - b.first ||
+          (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
+      });
+    }
+  };
+})();
+
+(function () {
+  'use strict';
+  var mistakes = window.EEB3Mistakes;
+
+  // Home page: discreet "Review your mistakes (N)", only when N > 0.
+  function render() {
+    var n = mistakes.count();
+    document.querySelectorAll('[data-review-wrap]').forEach(function (el) {
+      el.hidden = n === 0;
+    });
+    document.querySelectorAll('[data-review-link]').forEach(function (el) {
+      el.textContent = 'Review your mistakes (' + n + ') \u2192';
+    });
+  }
+
+  // "Clear mistakes" buttons (review page). Delegated, with confirmation.
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest
+      ? e.target.closest('[data-clear-mistakes]') : null;
+    if (!btn) return;
+    if (!window.confirm(
+        'Clear your list of mistakes? This cannot be undone.')) return;
+    mistakes.reset();
+    render();
+  });
+
+  document.addEventListener('eeb3-mistakes', render);
+  render();
+})();
+// ict-review:end
