@@ -17,4 +17,73 @@
 <p>Notes sur 10 pour six élèves. IF affiche <code>Excellent</code> pour 9 ou plus, sinon <code>Bien</code> pour 5 ou plus… mais un IF n’a que deux réponses. Imbrique un deuxième IF dans la partie fausse :</p>
 <div class="codeblock"><pre><code>=IF(B2&gt;=9, &quot;Excellent&quot;, IF(B2&gt;=5, &quot;Bien&quot;, &quot;Réessaie&quot;))</code></pre></div>
 <p>Fais-le fonctionner pour les six élèves et teste les limites : exactement 9, exactement 5 et 4.</p>
-<div class="pager"><a class="prev" href="03-2-if-and-copying-formulas.html" rel="prev"><small>← Précédent</small>2. Décisions avec IF et copie de formules</a><a class="next" href="05-3-sorting-and-filtering.html" rel="next"><small>Suivant →</small>3. Trier et filtrer</a></div></article></main></div><script src="../../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s1s2:start -->
+<h2 id="check-yourself">Vérifie tes connaissances</h2>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Que calcule =AVERAGE(B2:B9) ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">La moyenne des nombres de B2 à B9</button>
+    <button type="button" class="quiz-opt">Combien il y a de nombres</button>
+    <button type="button" class="quiz-opt">Le total</button>
+    <button type="button" class="quiz-opt">Le plus grand nombre</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication :</strong> AVERAGE est la moyenne ; SUM le total, MAX le plus grand, COUNT le nombre.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> B2:B9 signifie…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">La plage de B2 à B9</button>
+    <button type="button" class="quiz-opt">B2 divisé par B9</button>
+    <button type="button" class="quiz-opt">B2 moins B9</button>
+    <button type="button" class="quiz-opt">Seulement B2 et B9</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication :</strong> Une plage B2:B9 inclut chaque cellule de B2 à B9.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Quelle est la différence entre COUNT et COUNTA ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Ils sont identiques</button>
+    <button type="button" class="quiz-opt" data-correct="true">COUNT compte seulement les nombres ; COUNTA compte toutes les cellules non vides</button>
+    <button type="button" class="quiz-opt">COUNT compte les mots ; COUNTA compte les couleurs</button>
+    <button type="button" class="quiz-opt">COUNTA supprime les cellules vides</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication :</strong> =COUNT(B2:B9) nombres seulement ; =COUNTA(A2:A9) cellules non vides.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Une moyenne de classe donne 6,4375. C&#x27;est…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Une raison de supprimer les données</button>
+    <button type="button" class="quiz-opt" data-correct="true">Normal : les moyennes sont rarement des nombres ronds</button>
+    <button type="button" class="quiz-opt">La preuve que la formule est cassée</button>
+    <button type="button" class="quiz-opt">Une erreur : les moyennes sont toujours entières</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication :</strong> Les moyennes sont rarement rondes ; formate les décimales si besoin.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Que montre =IF(B2&gt;=5, &quot;Pass&quot;, &quot;Try again&quot;) quand B2 vaut 4 ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">4</button>
+    <button type="button" class="quiz-opt">&quot;Pass&quot;</button>
+    <button type="button" class="quiz-opt" data-correct="true">&quot;Try again&quot;</button>
+    <button type="button" class="quiz-opt">Erreur</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication :</strong> IF teste la condition : 4 &gt;= 5 est faux, donc il montre le deuxième texte.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Tu copies la formule =B2*C2 de la ligne 2 à la ligne 3. Elle devient…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">=B3*C3</button>
+    <button type="button" class="quiz-opt">=B3*C2</button>
+    <button type="button" class="quiz-opt">=B2*C2</button>
+    <button type="button" class="quiz-opt">=C3*B2</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication :</strong> Les références relatives s&#x27;ajustent à la copie : parfait pour les formules par ligne.</div>
+</div>
+<!-- ict-quiz-s1s2:end -->
+<div class="pager"><a class="prev" href="03-2-if-and-copying-formulas.html" rel="prev"><small>← Précédent</small>2. Décisions avec IF et copie de formules</a><a class="next" href="05-3-sorting-and-filtering.html" rel="next"><small>Suivant →</small>3. Trier et filtrer</a></div></article></main></div><script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script></body></html>

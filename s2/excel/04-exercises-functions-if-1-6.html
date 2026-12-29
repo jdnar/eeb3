@@ -17,4 +17,73 @@
 <p>Scores out of 10 for six students. IF shows <code>Excellent</code> for 9 or more, otherwise <code>Good</code> for 5 or more… but one IF only has two answers. Nest a second IF inside the false part:</p>
 <div class="codeblock"><pre><code>=IF(B2&gt;=9, &quot;Excellent&quot;, IF(B2&gt;=5, &quot;Good&quot;, &quot;Try again&quot;))</code></pre></div>
 <p>Make it work for all six students and test the boundaries: exactly 9, exactly 5, and 4.</p>
-<div class="pager"><a class="prev" href="03-2-if-and-copying-formulas.html" rel="prev"><small>← Previous</small>2. Decisions with IF, and Copying Formulas</a><a class="next" href="05-3-sorting-and-filtering.html" rel="next"><small>Next →</small>3. Sorting and Filtering</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-quiz-s1s2:start -->
+<h2 id="check-yourself">Check yourself</h2>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What does =AVERAGE(B2:B9) calculate?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The mean of the numbers in B2 to B9</button>
+    <button type="button" class="quiz-opt">How many numbers there are</button>
+    <button type="button" class="quiz-opt">The total</button>
+    <button type="button" class="quiz-opt">The biggest number</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> AVERAGE is the mean; SUM total, MAX biggest, COUNT how many.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> B2:B9 means…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">The range from B2 to B9</button>
+    <button type="button" class="quiz-opt">B2 divided by B9</button>
+    <button type="button" class="quiz-opt">B2 minus B9</button>
+    <button type="button" class="quiz-opt">Only B2 and B9</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A range B2:B9 includes every cell from B2 to B9.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> What is the difference between COUNT and COUNTA?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">They are identical</button>
+    <button type="button" class="quiz-opt" data-correct="true">COUNT counts numbers only; COUNTA counts all non-empty cells</button>
+    <button type="button" class="quiz-opt">COUNT counts words; COUNTA counts colours</button>
+    <button type="button" class="quiz-opt">COUNTA deletes empty cells</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> =COUNT(B2:B9) numbers only; =COUNTA(A2:A9) non-empty cells.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> A class average comes out as 6.4375. That is…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A reason to delete the data</button>
+    <button type="button" class="quiz-opt" data-correct="true">Normal: averages are rarely round numbers</button>
+    <button type="button" class="quiz-opt">Proof the formula is broken</button>
+    <button type="button" class="quiz-opt">A mistake: averages are always whole</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Averages are rarely round; format the decimals if needed.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> What does =IF(B2&gt;=5, &quot;Pass&quot;, &quot;Try again&quot;) show when B2 is 4?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">4</button>
+    <button type="button" class="quiz-opt">&quot;Pass&quot;</button>
+    <button type="button" class="quiz-opt" data-correct="true">&quot;Try again&quot;</button>
+    <button type="button" class="quiz-opt">Error</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> IF tests the condition: 4 &gt;= 5 is false, so it shows the second text.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> You copy the formula =B2*C2 from row 2 down to row 3. It becomes…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">=B3*C3</button>
+    <button type="button" class="quiz-opt">=B3*C2</button>
+    <button type="button" class="quiz-opt">=B2*C2</button>
+    <button type="button" class="quiz-opt">=C3*B2</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Relative references adjust when copied: right for per-row formulas.</div>
+</div>
+<!-- ict-quiz-s1s2:end -->
+<div class="pager"><a class="prev" href="03-2-if-and-copying-formulas.html" rel="prev"><small>← Previous</small>2. Decisions with IF, and Copying Formulas</a><a class="next" href="05-3-sorting-and-filtering.html" rel="next"><small>Next →</small>3. Sorting and Filtering</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>
