@@ -50,3 +50,197 @@
     if (a) window.location.href = a.href;
   });
 })();
+
+// ict-improvements:start
+// Adjustable text size, "Continue where I left off" and home-page subject
+// search. See make_ict_improvements.py in the generators folder.
+(function () {
+  'use strict';
+  var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  var labels = {
+    en: { group: 'Text size', smaller: 'Decrease text size', larger: 'Increase text size' },
+    fr: { group: 'Taille du texte', smaller: 'Réduire la taille du texte', larger: 'Augmenter la taille du texte' },
+    es: { group: 'Tamaño del texto', smaller: 'Reducir el tamaño del texto', larger: 'Aumentar el tamaño del texto' }
+  }[lang] || { group: 'Text size', smaller: 'Decrease text size', larger: 'Increase text size' };
+
+  // --- Adjustable text size (A- / A+) ---
+  var SCALE_KEY = 'eeb3-font-scale', MIN = 0.85, MAX = 1.4, STEP = 0.1;
+  var scale = 1;
+  try {
+    var savedScale = parseFloat(localStorage.getItem(SCALE_KEY));
+    if (isFinite(savedScale)) scale = Math.min(MAX, Math.max(MIN, savedScale));
+  } catch (e) {}
+  var smallerBtn = null, largerBtn = null;
+  function applyScale() {
+    document.documentElement.style.setProperty('--font-scale', String(scale));
+    if (smallerBtn) smallerBtn.disabled = scale <= MIN + 0.001;
+    if (largerBtn) largerBtn.disabled = scale >= MAX - 0.001;
+  }
+  applyScale();
+  var topbar = document.querySelector('.topbar');
+  if (topbar && !topbar.querySelector('.fontsize-btns')) {
+    var group = document.createElement('span');
+    group.className = 'fontsize-btns';
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', labels.group);
+    smallerBtn = document.createElement('button');
+    smallerBtn.type = 'button';
+    smallerBtn.className = 'iconbtn fontsize-btn';
+    smallerBtn.textContent = 'A\u2212';
+    smallerBtn.setAttribute('aria-label', labels.smaller);
+    largerBtn = document.createElement('button');
+    largerBtn.type = 'button';
+    largerBtn.className = 'iconbtn fontsize-btn';
+    largerBtn.textContent = 'A+';
+    largerBtn.setAttribute('aria-label', labels.larger);
+    function change(delta) {
+      scale = Math.round(Math.min(MAX, Math.max(MIN, scale + delta)) * 100) / 100;
+      try { localStorage.setItem(SCALE_KEY, String(scale)); } catch (e) {}
+      applyScale();
+    }
+    smallerBtn.addEventListener('click', function () { change(-STEP); });
+    largerBtn.addEventListener('click', function () { change(STEP); });
+    group.appendChild(smallerBtn);
+    group.appendChild(largerBtn);
+    var themeBtn = document.getElementById('themebtn');
+    if (themeBtn && themeBtn.parentNode === topbar) topbar.insertBefore(group, themeBtn);
+    else topbar.appendChild(group);
+    applyScale();
+  }
+
+  // Path of this page relative to the site root (works in the /eeb3/
+  // subfolder on GitHub Pages and from file://), derived from app.js itself.
+  function siteRelPath() {
+    var scripts = document.querySelectorAll('script[src]');
+    for (var i = 0; i < scripts.length; i++) {
+      var src = scripts[i].getAttribute('src') || '';
+      if (/(^|\/)assets\/app\.js([?#].*)?$/.test(src)) {
+        try {
+          var scriptPath = new URL(src, window.location.href).pathname;
+          var rootPath = scriptPath.replace(/assets\/app\.js$/, '');
+          if (window.location.pathname.indexOf(rootPath) === 0) {
+            return decodeURIComponent(window.location.pathname.slice(rootPath.length));
+          }
+        } catch (e) {}
+      }
+    }
+    return '';
+  }
+  var rel = siteRelPath();
+
+  // --- Remember the last subject page visited ---
+  var CONTINUE_KEY = 'eeb3-last-subject';
+  var courseName = document.querySelector('.sidebar .course-name');
+  var yearMatch = rel.match(/^(s[1-7])\//);
+  var isLangIndex = /^s[12]\/(en|fr|es)\/index\.html$/.test(rel);
+  if (yearMatch && courseName && !isLangIndex) {
+    try {
+      localStorage.setItem(CONTINUE_KEY, JSON.stringify({
+        path: rel,
+        name: courseName.textContent.replace(/\s+/g, ' ').trim(),
+        year: yearMatch[1].toUpperCase(),
+        lang: lang
+      }));
+    } catch (e) {}
+  }
+
+  // --- Home page: "Continue: <subject>" link (only if one is stored) ---
+  var continueWrap = document.getElementById('continue-wrap');
+  var continueLink = document.getElementById('continue-link');
+  if (continueWrap && continueLink) {
+    var last = null;
+    try { last = JSON.parse(localStorage.getItem(CONTINUE_KEY) || 'null'); } catch (e) {}
+    if (last && typeof last.path === 'string' && typeof last.name === 'string' &&
+        /^s[1-7]\/[A-Za-z0-9._\-\/]+$/.test(last.path) && last.path.indexOf('..') === -1) {
+      continueLink.href = last.path;
+      continueLink.textContent = 'Continue: ' + last.name +
+        (last.year ? ' (' + last.year + ')' : '');
+      continueWrap.hidden = false;
+    }
+  }
+
+  // --- Home page: subject search over the static index ---
+  var input = document.getElementById('subject-search');
+  var results = document.getElementById('search-results');
+  var status = document.getElementById('search-status');
+  if (!input || !results || !Array.isArray(window.EEB3_SEARCH_INDEX)) return;
+  var langNames = { fr: 'Français', es: 'Español' };
+  function normalize(text) {
+    return String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+  function clearSearch() {
+    input.value = '';
+    results.innerHTML = '';
+    results.hidden = true;
+    input.setAttribute('aria-expanded', 'false');
+    if (status) status.textContent = '';
+  }
+  function render() {
+    var query = normalize(input.value).trim();
+    results.innerHTML = '';
+    if (!query) {
+      results.hidden = true;
+      input.setAttribute('aria-expanded', 'false');
+      if (status) status.textContent = '';
+      return;
+    }
+    var tokens = query.split(/\s+/);
+    var matches = window.EEB3_SEARCH_INDEX.filter(function (entry) {
+      var haystack = normalize(entry.name + ' ' + entry.year + ' ' + (langNames[entry.lang] || ''));
+      return tokens.every(function (token) { return haystack.indexOf(token) !== -1; });
+    });
+    matches.sort(function (a, b) {
+      function score(entry) {
+        var name = normalize(entry.name);
+        return name.indexOf(query) === 0 ? 0 : (name.indexOf(query) !== -1 ? 1 : 2);
+      }
+      return score(a) - score(b);
+    });
+    matches = matches.slice(0, 20);
+    if (!matches.length) {
+      var none = document.createElement('li');
+      none.className = 'search-none';
+      none.textContent = 'No subjects found.';
+      results.appendChild(none);
+      if (status) status.textContent = 'No subjects found.';
+    } else {
+      matches.forEach(function (entry) {
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = entry.path;
+        var name = document.createElement('span');
+        name.textContent = entry.name;
+        var meta = document.createElement('span');
+        meta.className = 'meta';
+        meta.textContent = entry.year + (langNames[entry.lang] ? ' \u00B7 ' + langNames[entry.lang] : '');
+        a.appendChild(name);
+        a.appendChild(meta);
+        li.appendChild(a);
+        results.appendChild(li);
+      });
+      if (status) status.textContent = matches.length + (matches.length === 1 ? ' subject found.' : ' subjects found.');
+    }
+    results.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+  }
+  input.addEventListener('input', render);
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { clearSearch(); }
+    else if (e.key === 'ArrowDown') {
+      var first = results.querySelector('a');
+      if (first) { e.preventDefault(); first.focus(); }
+    }
+  });
+  results.addEventListener('keydown', function (e) {
+    var links = Array.prototype.slice.call(results.querySelectorAll('a'));
+    var index = links.indexOf(document.activeElement);
+    if (e.key === 'Escape') { clearSearch(); input.focus(); }
+    else if (e.key === 'ArrowDown' && index > -1 && index < links.length - 1) {
+      e.preventDefault(); links[index + 1].focus();
+    } else if (e.key === 'ArrowUp' && index > -1) {
+      e.preventDefault();
+      if (index === 0) input.focus(); else links[index - 1].focus();
+    }
+  });
+})();
+// ict-improvements:end

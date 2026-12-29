@@ -22,6 +22,18 @@
 <a class="subject-card year-btn" href="s6/index.html"><span>S6</span></a>
 <a class="subject-card year-btn" href="s7/index.html"><span>S7</span></a>
 </nav>
+<!-- ict-improvements:start -->
+<section class="home-tools" aria-label="Search subjects and continue">
+  <p class="continue-wrap" id="continue-wrap" hidden><a class="continue-link" id="continue-link" href="#"></a></p>
+  <div class="home-search">
+    <label class="visually-hidden" for="subject-search">Search subjects</label>
+    <input id="subject-search" type="search" placeholder="Search subjects…" aria-label="Search subjects" autocomplete="off" aria-controls="search-results" aria-expanded="false">
+    <ul class="search-results" id="search-results" hidden></ul>
+    <p class="visually-hidden" id="search-status" aria-live="polite"></p>
+  </div>
+</section>
+<!-- ict-improvements:end -->
+<script src="assets/search-index.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
