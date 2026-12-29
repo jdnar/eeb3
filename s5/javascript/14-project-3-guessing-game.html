@@ -6,6 +6,7 @@
 <h2 id="the-secret-number">The secret number</h2>
 <div class="codeblock"><pre><code>const secret = Math.floor(Math.random() * 100) + 1;</code></pre></div>
 <p><code>Math.random()</code> gives a decimal from 0 up to (not including) 1. Multiplying, rounding down with <code>Math.floor</code> and adding 1 turns it into a whole number from 1 to 100.</p>
+<!-- ict-imagenes:start extra-d-flow.svg --><figure class="diagram"><img src="images/extra-d-flow.svg" alt="Guessing Game: The secret number, The game: a number input, Finishing touches"><figcaption>Follow the steps in order: Guessing Game.</figcaption></figure><!-- ict-imagenes:end extra-d-flow.svg -->
 <h2 id="the-game">The game</h2>
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>A number input, a <code>Guess</code> button, a message area and an attempts counter.</li><li>On each guess: convert with <code>Number()</code>, count the attempt, and answer <code>Too low</code>, <code>Too high</code> or <code>Correct!</code> with the number of attempts.</li><li>Reject guesses outside 1–100 with a message, without counting them as attempts.</li><li>Keep a list of previous guesses on the page.</li></ul></div>
 <h2 id="finishing-touches">Finishing touches</h2>

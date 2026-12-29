@@ -23,6 +23,7 @@ print(bubble_sort([5, 2, 9, 1, 7]))    # [1, 2, 5, 7, 9]</code></pre></div>
 <p>Trace <code>[5, 2, 9, 1]</code>: pass 1 compares (5,2) swap → <code>[2,5,9,1]</code>, (5,9) keep, (9,1) swap → <code>[2,5,1,9]</code>. The 9 is home. Pass 2: (2,5) keep, (5,1) swap → <code>[2,1,5,9]</code>. Pass 3: (2,1) swap → <code>[1,2,5,9]</code>. Done.</p>
 <h2>2.2 Insertion sort</h2>
 <p><strong>Insertion sort</strong> builds a sorted section at the front, taking each next item and sliding it left into its correct place — exactly how many people sort a hand of cards.</p>
+<!-- ict-imagenes:start extra-a-code.svg --><figure class="diagram"><img src="images/extra-a-code.svg" alt="Sorting: Bubble Sort and Insertion Sort: Bubble sort, Insertion sort, Comparing them honestly, Why O(n²) hurts"><figcaption>Code in, result out: Sorting: Bubble Sort and Insertion Sort.</figcaption></figure><!-- ict-imagenes:end extra-a-code.svg -->
 <div class="codeblock"><pre><code>def insertion_sort(values):
     result = values[:]
     for i in range(1, len(result)):

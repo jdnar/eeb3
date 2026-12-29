@@ -20,6 +20,7 @@ COMMIT;   -- both updates become permanent together</code></pre></div>
 </ul>
 <h2>4.3 SQL injection: the classic attack, and the defence</h2>
 <p>If an application builds queries by gluing user input into SQL text, an attacker can type input that changes the query's meaning — the infamous <strong>SQL injection</strong>. The defence is absolute and simple: <strong>parameterised queries</strong> (prepared statements), where input is sent separately as data and can never become SQL code.</p>
+<!-- ict-imagenes:start extra-c-stack.svg --><figure class="diagram"><img src="images/extra-c-stack.svg" alt="Integrity and Security: Integrity: rules the database enforces, Security: who may do what, SQL injection"><figcaption>One on top of another: Integrity and Security.</figcaption></figure><!-- ict-imagenes:end extra-c-stack.svg -->
 <div class="codeblock"><pre><code># UNSAFE: input glued into SQL text -- never do this
 # query = &quot;SELECT * FROM Customer WHERE name = &#x27;&quot; + user_input + &quot;&#x27;&quot;
 

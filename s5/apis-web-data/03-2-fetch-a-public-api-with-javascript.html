@@ -49,6 +49,7 @@ loadJoke();
 <li>A “Loading…” state tells the user something is happening.</li></ul>
 <h2 id="2-3-parameters-and-encoding">2.3 Parameters and encoding</h2>
 <p>Many endpoints take input in the URL. User input must be <strong>encoded</strong> so spaces and special characters cannot break (or hijack) the URL:</p>
+<!-- ict-imagenes:start extra-a-client.svg --><figure class="diagram"><img src="images/extra-a-client.svg" alt="Fetch a Public API with JavaScript: fetch and promises in one minute, The complete pattern, Parameters and encoding"><figcaption>Your device asks, the server answers: Fetch a Public API with JavaScript.</figcaption></figure><!-- ict-imagenes:end extra-a-client.svg -->
 <div class="codeblock"><pre><code>async function loadCountry(name) {
   const url = &quot;https://restcountries.com/v3.1/name/&quot;
     + encodeURIComponent(name);          // safe to put in a URL

@@ -13,6 +13,7 @@ print(stack.pop())         # page B  (last in, first out)
 print(stack.pop())         # page A</code></pre></div>
 <h2>4.2 Queues: first in, first out (FIFO)</h2>
 <p>A <strong>queue</strong> is a line at a shop: join at the back (<strong>enqueue</strong>), leave from the front (<strong>dequeue</strong>). Print jobs, message handling and fair task scheduling use queues. Use <code>collections.deque</code> for efficient removal from the front:</p>
+<!-- ict-imagenes:start extra-c-decision.svg --><figure class="diagram"><img src="images/extra-c-decision.svg" alt="Trees, Stacks and Queues: Stacks: last in, first out (LIFO), Queues: first in, first out (FIFO), Trees: hierarchy"><figcaption>Ask, then choose: Trees, Stacks and Queues.</figcaption></figure><!-- ict-imagenes:end extra-c-decision.svg -->
 <div class="codeblock"><pre><code>from collections import deque
 
 queue = deque()

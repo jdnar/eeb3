@@ -15,6 +15,7 @@ acc.balance = -5000        # nonsense, but Python allows it!</code></pre></div>
 <p>A bank account should never go below zero by accident. If every part of the program can set <code>balance</code> directly, the rule must be checked everywhere — and somewhere, someone will forget.</p>
 <h2>2.2 Private by convention, controlled by methods</h2>
 <p>In Python, an attribute starting with an underscore (<code>_balance</code>) signals “private: do not touch from outside”. All changes go through methods that enforce the rules:</p>
+<!-- ict-imagenes:start extra-a-shield.svg --><figure class="diagram"><img src="images/extra-a-shield.svg" alt="Encapsulation: Protecting Your Data: The problem: anyone can break the rules, Private by convention, controlled by methods, Getters, setters and properties, Class attributes versus instance attributes"><figcaption>Stay safe: Encapsulation: Protecting Your Data.</figcaption></figure><!-- ict-imagenes:end extra-a-shield.svg -->
 <div class="codeblock"><pre><code>class Account:
     def __init__(self, owner, balance=0):
         self.owner = owner

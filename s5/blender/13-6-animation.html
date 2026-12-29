@@ -13,6 +13,7 @@
 
 <h2 id="6-2-timing-and-easing">6.2 Timing and easing</h2>
 <p>Real movement speeds up and slows down. Blender’s default interpolation already eases in and out. For a bounce, keyframe the ball at the top (slow), at the floor (fast, with a squash: scale Z down, X/Y up for 2 frames), and back at the top.</p>
+<!-- ict-imagenes:start extra-c-flow.svg --><figure class="diagram"><img src="images/extra-c-flow.svg" alt="Animation: Inserting keyframes, Timing and easing, Rendering an animation"><figcaption>Follow the steps in order: Animation.</figcaption></figure><!-- ict-imagenes:end extra-c-flow.svg -->
 <div class="tablewrap"><table><thead><tr><th scope="col"><strong>Idea</strong></th><th scope="col"><strong>How</strong></th></tr></thead><tbody><tr><td>Faster movement</td><td>Keyframes closer together in time</td></tr><tr><td>Pause</td><td>Same pose keyframed at two different frames</td></tr><tr><td>Loop</td><td>End pose = start pose; set the end frame one before the repeat</td></tr><tr><td>Rotate continuously</td><td>Keyframe rotation 0° at frame 1 and 360° at the last frame</td></tr></tbody></table></div>
 <h2 id="6-3-rendering-animation">6.3 Rendering an animation</h2>
 <p>Set the output to a video format (FFmpeg → MPEG-4) or render a PNG sequence, then <strong>Ctrl+F12</strong>. Test first at low resolution with Eevee — every frame is a full render.</p>

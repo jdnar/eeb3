@@ -5,6 +5,7 @@
 <p>Build a small machine-learning system that predicts or recommends something, test it honestly, and write a short ethical reflection. Choose one of the two routes — both use only plain Python.</p>
 <h2 id="route-a">Route A — Predict with a learned threshold</h2>
 <p>Extend Chapter 3: collect or invent at least 12 labelled examples with one numeric feature (practice hours → ready, temperature → ice-cream day, pages read → finished the book…). Learn the threshold from the training examples, then test on at least 5 new labelled cases and report accuracy plus the false positives and false negatives.</p>
+<!-- ict-imagenes:start extra-d-compare.svg --><figure class="diagram"><img src="images/extra-d-compare.svg" alt="Build a Classifier or Recommender: Route A — Predict with a learned threshold, Route B — Recommend with nearest neighbours, Either route: separate training and test data, Ethical reflection (half a page)"><figcaption>Side by side: Build a Classifier or Recommender.</figcaption></figure><!-- ict-imagenes:end extra-d-compare.svg -->
 <h2 id="route-b">Route B — Recommend with nearest neighbours</h2>
 <p>Recommend an activity from two features scored 1–10: energy and how social you feel. The model stores labelled examples and copies the label of the <strong>nearest</strong> one:</p>
 <div class="codeblock"><pre><code>training = [

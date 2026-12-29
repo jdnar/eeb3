@@ -18,6 +18,7 @@ git push                         # 5. Share it on GitHub</code></pre></div>
 <li>Want to throw away edits to a file completely? <code>git restore file</code> returns it to the last commit. Careful: uncommitted work is gone for good.</li></ul>
 <h2 id="2-3-connecting-to-github">2.3 Connecting to GitHub</h2>
 <p>A <strong>remote</strong> is a named address for another copy of your repo; by convention the main one is called <code>origin</code>. Create an empty repository on GitHub first (no README, to avoid a clash), then connect and push:</p>
+<!-- ict-imagenes:start extra-a-loop.svg --><figure class="diagram"><img src="images/extra-a-loop.svg" alt="The Daily Flow: Add, Commit, Push: Three places, The daily loop, Connecting to GitHub"><figcaption>Repeat until it is done: The Daily Flow: Add, Commit, Push.</figcaption></figure><!-- ict-imagenes:end extra-a-loop.svg -->
 <div class="codeblock"><pre><code>git remote add origin https://github.com/USERNAME/REPO.git
 git branch -M main          # make sure your branch is called main
 git push -u origin main     # first push: -u remembers the pairing

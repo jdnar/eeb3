@@ -7,6 +7,7 @@
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>Choose two no-key APIs and read both documentations. Note endpoints, fields, limits and attribution.</li><li>Sketch the dashboard: a card per data source, each with its own loading/error area, plus a header with place/date and source credits.</li><li>Decide refresh behaviour: load once on open, plus a Refresh button. No automatic hammering.</li></ul></div>
 <h2 id="make-it">Make it</h2>
 <p>Starter pattern — adapt the fields to your APIs. Notice that each panel loads and fails <strong>independently</strong>:</p>
+<!-- ict-imagenes:start extra-d-compare.svg --><figure class="diagram"><img src="images/extra-d-compare.svg" alt="Mini Data Dashboard: Plan: choose two no-key APIs and read…, Make it: build both cards with real data, Test like an enemy, Check: two real APIs"><figcaption>Side by side: Mini Data Dashboard.</figcaption></figure><!-- ict-imagenes:end extra-d-compare.svg -->
 <div class="codeblock"><pre><code>async function loadWeather() {
   const url = &quot;https://api.open-meteo.com/v1/forecast&quot;
     + &quot;?latitude=50.85&amp;longitude=4.35&quot;

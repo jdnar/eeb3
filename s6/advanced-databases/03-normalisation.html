@@ -14,6 +14,7 @@
 <li><strong>Third normal form (3NF):</strong> non-key columns depend only on the key, not on other non-key columns. Customer address depends on the customer, not on the order — so it belongs in a Customer table.</li>
 </ul>
 <p>The memory aid: every non-key attribute must depend on <em>the key, the whole key, and nothing but the key</em>.</p>
+<!-- ict-imagenes:start extra-a-grid.svg --><figure class="diagram"><img src="images/extra-a-grid.svg" alt="Normalisation: One Fact, One Place: The messy table, The normal forms, at idea level, The normalised design"><figcaption>Rows, columns and cells: Normalisation: One Fact, One Place.</figcaption></figure><!-- ict-imagenes:end extra-a-grid.svg -->
 <h2>2.3 The normalised design</h2>
 <div class="codeblock"><pre><code>CREATE TABLE Customer (
     customer_id INTEGER PRIMARY KEY,

@@ -12,7 +12,9 @@ How many sales over 20 euros in September:
 =COUNTIFS(Revenue, &quot;&gt;20&quot;, Date, &quot;&gt;=2026-09-01&quot;, Date, &quot;&lt;2026-10-01&quot;)
 
 Average quantity for Pens:
-=AVERAGEIFS(Qty, Product, &quot;Pen&quot;)</code></pre></div><p>Pattern: aggregate range first, then pairs of <em>criteria range, criterion</em>. These functions answer pivot-style questions inside formulas, so results feed further calculations.</p><h2 id="logic">2.3 Logic, errors and text</h2><div class="codeblock"><pre><code>=IF(AND(Score&gt;=50, Attendance&gt;=0.8), &quot;Pass&quot;, &quot;Review&quot;)
+=AVERAGEIFS(Qty, Product, &quot;Pen&quot;)</code></pre></div><p>Pattern: aggregate range first, then pairs of <em>criteria range, criterion</em>. These functions answer pivot-style questions inside formulas, so results feed further calculations.</p>
+<!-- ict-imagenes:start extra-a-decision.svg --><figure class="diagram"><img src="images/extra-a-decision.svg" alt="Advanced Functions: Lookups and Conditions: Lookups: XLOOKUP and INDEX+MATCH, Conditional aggregates, Logic, errors and text"><figcaption>Ask, then choose: Advanced Functions: Lookups and Conditions.</figcaption></figure><!-- ict-imagenes:end extra-a-decision.svg -->
+<h2 id="logic">2.3 Logic, errors and text</h2><div class="codeblock"><pre><code>=IF(AND(Score&gt;=50, Attendance&gt;=0.8), &quot;Pass&quot;, &quot;Review&quot;)
 =IFERROR( XLOOKUP(...), &quot;Check code&quot; )   -- friendly failure
 =TEXT(TODAY(), &quot;yyyy-mm-dd&quot;)             -- formatted date as text
 =TRIM(LOWER(A2))                        -- clean messy entries</code></pre></div><p>Use <code>IFERROR</code> to turn <code>#N/A</code> into an instruction a human can act on — but never to hide errors you have not understood. Nested IFs deeper than three levels usually want a lookup table instead: grade boundaries belong in a table, not in a formula.</p><div class="callout tip"><strong>Tip: </strong>Name your ranges (Formulas → Name Manager): <code>=SUMIFS(Revenue, Product, "Pen")</code> reads like English and survives sheet reorganisations.</div>
