@@ -1,4 +1,4 @@
-// EEB3 ICT — exam mode (S6/S7 interactive exercises only).
+// EEB3 ICT — exam mode (interactive exercises, S1–S7).
 // Questions come from assets/exam-bank.js (window.EEB3_EXAM_BANK), generated
 // from the real exercise pages by make_ict_progress_exam.py. One chance per
 // question, no feedback until the end; correct answers are saved to the
@@ -31,9 +31,12 @@
   }
   function poolForScope(bank, scope) {
     return bank.filter(function (entry) {
-      return scope === 's6' || scope === 's7'
-        ? entry.year.toLowerCase() === scope
-        : entry.subjectKey === scope;
+      var m = scope.match(/^(s[1-7])(?:-(en|fr|es))?$/);
+      if (m) {
+        return entry.year.toLowerCase() === m[1] &&
+          (!m[2] || entry.lang === m[2]);
+      }
+      return entry.subjectKey === scope;
     });
   }
   window.EEB3ExamCore = {

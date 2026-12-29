@@ -246,7 +246,7 @@
 // ict-improvements:end
 
 // ict-progress-exam:start
-// Saved exercise progress (S6/S7) + discreet indicators. Storage is a map
+// Saved exercise progress (all years) + discreet indicators. Storage is a map
 // "<site-relative page path>#<quiz index>" -> 1 in localStorage only:
 // no accounts, nothing is sent anywhere. See make_ict_progress_exam.py.
 window.EEB3Progress = (function () {
@@ -291,8 +291,8 @@ window.EEB3Progress = (function () {
 
 (function () {
   'use strict';
-  var SUBJECT_TOTALS = {"s6/networks": 13, "s6/oop": 13, "s6/algorithms": 12, "s6/advanced-web": 13, "s6/advanced-databases": 13, "s6/cybersecurity-society": 12, "s7/multimedia": 13, "s7/advanced-word": 12, "s7/advanced-spreadsheets": 13, "s7/computer-graphics": 12, "s7/ai-data": 12, "s7/final-project": 12};
-  var TOTAL = 150;
+  var SUBJECT_TOTALS = {"s1/word": 12, "s1/excel": 12, "s1/powerpoint": 12, "s1/outlook": 12, "s1/publisher": 12, "s1/digital-citizenship": 12, "s1/files-cloud": 12, "s1/computer-basics": 12, "s1/internet-research": 12, "s1/fr/word": 12, "s1/fr/excel": 12, "s1/fr/powerpoint": 12, "s1/fr/outlook": 12, "s1/fr/publisher": 12, "s1/fr/digital-citizenship": 12, "s1/fr/files-cloud": 12, "s1/fr/computer-basics": 12, "s1/fr/internet-research": 12, "s1/es/word": 12, "s1/es/excel": 12, "s1/es/powerpoint": 12, "s1/es/outlook": 12, "s1/es/publisher": 12, "s1/es/digital-citizenship": 12, "s1/es/files-cloud": 12, "s1/es/computer-basics": 12, "s1/es/internet-research": 12, "s2/word": 12, "s2/excel": 12, "s2/powerpoint": 12, "s2/outlook": 12, "s2/publisher": 12, "s2/video-editing": 12, "s2/cybersecurity": 12, "s2/audio-podcast": 12, "s2/fr/word": 12, "s2/fr/excel": 12, "s2/fr/powerpoint": 12, "s2/fr/outlook": 12, "s2/fr/publisher": 12, "s2/fr/video-editing": 12, "s2/fr/cybersecurity": 12, "s2/fr/audio-podcast": 12, "s2/es/word": 12, "s2/es/excel": 12, "s2/es/powerpoint": 12, "s2/es/outlook": 12, "s2/es/publisher": 12, "s2/es/video-editing": 12, "s2/es/cybersecurity": 12, "s2/es/audio-podcast": 12, "s3/scratch": 12, "s3/tinkercad": 12, "s3/lego-spike": 12, "s3/turtle": 12, "s3/excel": 12, "s3/access": 12, "s3/photoshop": 12, "s3/web-design": 12, "s3/microbit": 12, "s3/app-inventor": 12, "s3/game-design": 12, "s4/html-css": 12, "s4/python": 12, "s4/arduino": 12, "s4/cybersecurity": 12, "s4/vector-graphics": 12, "s4/word-advanced": 12, "s5/html-css": 12, "s5/sql": 12, "s5/python": 12, "s5/excel": 12, "s5/blender": 12, "s5/javascript": 12, "s5/networking": 12, "s5/ai-data-science": 12, "s5/git-github": 12, "s5/ux-ui-design": 12, "s5/apis-web-data": 12, "s6/networks": 13, "s6/oop": 13, "s6/algorithms": 12, "s6/advanced-web": 13, "s6/advanced-databases": 13, "s6/cybersecurity-society": 12, "s7/multimedia": 13, "s7/advanced-word": 12, "s7/advanced-spreadsheets": 13, "s7/computer-graphics": 12, "s7/ai-data": 12, "s7/final-project": 12};
+  var TOTAL = 1098;
   var progress = window.EEB3Progress;
 
   // Path of this page relative to the site root (works in the /eeb3/
@@ -315,8 +315,8 @@ window.EEB3Progress = (function () {
   }
   var rel = siteRelPath();
 
-  // --- Inside an S6/S7 subject: "Exercises done: X/Y" in the sidebar ---
-  var subjectMatch = rel.match(/^(s[67]\/[^\/]+)\//);
+  // --- Inside a subject: "Exercises done: X/Y" in the sidebar ---
+  var subjectMatch = rel.match(/^(s[1-7]\/(?:(?:fr|es)\/)?[^\/]+)\//);
   var subjectKey = subjectMatch ? subjectMatch[1] : '';
   var subjectLine = null, subjectReset = null;
   var courseName = document.querySelector('.sidebar .course-name');
@@ -338,15 +338,16 @@ window.EEB3Progress = (function () {
     courseName.parentNode.insertBefore(wrap, courseName.nextSibling);
   }
 
-  // --- S6/S7 year index: small counter on cards that have progress ---
-  var yearMatch = rel.match(/^(s[67])\/index\.html$/);
+  // --- Year index: small counter on cards that have progress ---
+  var yearMatch = rel.match(/^(s[1-7](?:\/(?:en|fr|es))?)\/index\.html$/);
   var cards = [];
   if (yearMatch) {
     document.querySelectorAll('a.subject-card').forEach(function (card) {
       var href = card.getAttribute('href') || '';
-      var m = href.match(/^([^\/]+)\/index\.html$/);
+      var m = href.match(/^(?:\.\.\/)?([^\/]+)\/index\.html$/);
       if (!m) return;
-      var key = yearMatch[1] + '/' + m[1];
+      var base = yearMatch[1].replace(/\/en$/, '');
+      var key = base + '/' + m[1];
       if (SUBJECT_TOTALS[key]) cards.push({ card: card, key: key, badge: null });
     });
   }
@@ -354,15 +355,18 @@ window.EEB3Progress = (function () {
   function render() {
     var total = progress.count('');
     document.querySelectorAll('[data-progress-summary]').forEach(function (el) {
-      el.textContent = 'S6–S7 exercises done: ' + total + '/' + TOTAL;
+      el.textContent = 'Exercises done: ' + total + '/' + TOTAL;
     });
     document.querySelectorAll('[data-progress-summary-wrap]').forEach(function (el) {
       el.hidden = total === 0;
     });
     if (subjectLine) {
       var done = progress.count(subjectKey + '/');
+      var doneLabel = subjectKey.indexOf('/fr/') > -1 ? 'Exercices faits : '
+        : subjectKey.indexOf('/es/') > -1 ? 'Ejercicios hechos: '
+        : 'Exercises done: ';
       subjectLine.textContent =
-        'Exercises done: ' + done + '/' + SUBJECT_TOTALS[subjectKey];
+        doneLabel + done + '/' + SUBJECT_TOTALS[subjectKey];
       if (subjectReset) subjectReset.hidden = done === 0;
     }
     cards.forEach(function (entry) {
@@ -374,7 +378,7 @@ window.EEB3Progress = (function () {
           entry.card.appendChild(entry.badge);
         }
         entry.badge.textContent =
-          done + '/' + SUBJECT_TOTALS[entry.key] + ' exercises done';
+          done + '/' + SUBJECT_TOTALS[entry.key] + ' done';
       } else if (entry.badge) {
         entry.badge.remove();
         entry.badge = null;

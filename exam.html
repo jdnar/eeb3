@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exam mode — EEB3 ICT</title>
-<meta name="description" content="EEB3 ICT — exam mode: random interactive exercises from S6 and S7.">
+<meta name="description" content="EEB3 ICT — exam mode: random interactive exercises from S1 to S7.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -12,13 +12,119 @@
 <div class="hero">
   <a class="back-link" href="index.html">← All years</a>
   <h1>Exam mode</h1>
-  <p class="lead">Only <strong>S6</strong> and <strong>S7</strong> have interactive exercises, so this exam uses questions from those two years only (150 questions in total). You get one chance per question and no feedback until the end. Correct answers also count towards your saved exercise progress. Everything stays in your browser — nothing is sent anywhere.</p>
+  <p class="lead">Every year from <strong>S1</strong> to <strong>S7</strong> has interactive exercises (1098 questions in total; S1 and S2 in English, French and Spanish). Choose a year, a language for S1/S2, or one subject. You get one chance per question and no feedback until the end. Correct answers also count towards your saved exercise progress. Everything stays in your browser — nothing is sent anywhere.</p>
 </div>
 <main class="exam-wrap">
   <form class="exam-card" id="exam-setup">
     <fieldset>
       <label class="exam-label" for="exam-scope">Questions from</label>
       <select id="exam-scope" name="exam-scope">
+        <optgroup label="S1 — English">
+          <option value="s1-en">All S1 subjects (108 questions)</option>
+          <option value="s1/word">Word (12 questions)</option>
+          <option value="s1/excel">Excel (12 questions)</option>
+          <option value="s1/powerpoint">PowerPoint (12 questions)</option>
+          <option value="s1/outlook">Outlook (12 questions)</option>
+          <option value="s1/publisher">Publisher (12 questions)</option>
+          <option value="s1/digital-citizenship">Digital Citizenship (12 questions)</option>
+          <option value="s1/files-cloud">Files &amp; Cloud (12 questions)</option>
+          <option value="s1/computer-basics">Computer Basics (12 questions)</option>
+          <option value="s1/internet-research">Internet Research (12 questions)</option>
+        </optgroup>
+        <optgroup label="S1 — Français">
+          <option value="s1-fr">All S1 subjects (108 questions)</option>
+          <option value="s1/fr/word">Word (12 questions)</option>
+          <option value="s1/fr/excel">Excel (12 questions)</option>
+          <option value="s1/fr/powerpoint">PowerPoint (12 questions)</option>
+          <option value="s1/fr/outlook">Outlook (12 questions)</option>
+          <option value="s1/fr/publisher">Publisher (12 questions)</option>
+          <option value="s1/fr/digital-citizenship">Citoyenneté numérique (12 questions)</option>
+          <option value="s1/fr/files-cloud">Fichiers et cloud (12 questions)</option>
+          <option value="s1/fr/computer-basics">Bases de l&#x27;informatique (12 questions)</option>
+          <option value="s1/fr/internet-research">Recherche sur Internet (12 questions)</option>
+        </optgroup>
+        <optgroup label="S1 — Español">
+          <option value="s1-es">All S1 subjects (108 questions)</option>
+          <option value="s1/es/word">Word (12 questions)</option>
+          <option value="s1/es/excel">Excel (12 questions)</option>
+          <option value="s1/es/powerpoint">PowerPoint (12 questions)</option>
+          <option value="s1/es/outlook">Outlook (12 questions)</option>
+          <option value="s1/es/publisher">Publisher (12 questions)</option>
+          <option value="s1/es/digital-citizenship">Ciudadanía digital (12 questions)</option>
+          <option value="s1/es/files-cloud">Archivos y nube (12 questions)</option>
+          <option value="s1/es/computer-basics">Informática básica (12 questions)</option>
+          <option value="s1/es/internet-research">Investigación en Internet (12 questions)</option>
+        </optgroup>
+        <optgroup label="S2 — English">
+          <option value="s2-en">All S2 subjects (96 questions)</option>
+          <option value="s2/word">Word (12 questions)</option>
+          <option value="s2/excel">Excel (12 questions)</option>
+          <option value="s2/powerpoint">PowerPoint (12 questions)</option>
+          <option value="s2/outlook">Outlook (12 questions)</option>
+          <option value="s2/publisher">Publisher (12 questions)</option>
+          <option value="s2/video-editing">Video Editing (12 questions)</option>
+          <option value="s2/cybersecurity">Cybersecurity (12 questions)</option>
+          <option value="s2/audio-podcast">Audio &amp; Podcast (12 questions)</option>
+        </optgroup>
+        <optgroup label="S2 — Français">
+          <option value="s2-fr">All S2 subjects (96 questions)</option>
+          <option value="s2/fr/word">Word (12 questions)</option>
+          <option value="s2/fr/excel">Excel (12 questions)</option>
+          <option value="s2/fr/powerpoint">PowerPoint (12 questions)</option>
+          <option value="s2/fr/outlook">Outlook (12 questions)</option>
+          <option value="s2/fr/publisher">Publisher (12 questions)</option>
+          <option value="s2/fr/video-editing">Montage vidéo (12 questions)</option>
+          <option value="s2/fr/cybersecurity">Cybersécurité (12 questions)</option>
+          <option value="s2/fr/audio-podcast">Audio et podcast (12 questions)</option>
+        </optgroup>
+        <optgroup label="S2 — Español">
+          <option value="s2-es">All S2 subjects (96 questions)</option>
+          <option value="s2/es/word">Word (12 questions)</option>
+          <option value="s2/es/excel">Excel (12 questions)</option>
+          <option value="s2/es/powerpoint">PowerPoint (12 questions)</option>
+          <option value="s2/es/outlook">Outlook (12 questions)</option>
+          <option value="s2/es/publisher">Publisher (12 questions)</option>
+          <option value="s2/es/video-editing">Edición de vídeo (12 questions)</option>
+          <option value="s2/es/cybersecurity">Ciberseguridad (12 questions)</option>
+          <option value="s2/es/audio-podcast">Audio y podcast (12 questions)</option>
+        </optgroup>
+        <optgroup label="S3">
+          <option value="s3">All S3 subjects (132 questions)</option>
+          <option value="s3/scratch">Scratch (12 questions)</option>
+          <option value="s3/tinkercad">Tinkercad (12 questions)</option>
+          <option value="s3/lego-spike">LEGO SPIKE (12 questions)</option>
+          <option value="s3/turtle">Turtle (12 questions)</option>
+          <option value="s3/excel">Excel (12 questions)</option>
+          <option value="s3/access">Access (12 questions)</option>
+          <option value="s3/photoshop">Photoshop (12 questions)</option>
+          <option value="s3/web-design">Web Design (12 questions)</option>
+          <option value="s3/microbit">micro:bit (12 questions)</option>
+          <option value="s3/app-inventor">App Inventor (12 questions)</option>
+          <option value="s3/game-design">Game Design (12 questions)</option>
+        </optgroup>
+        <optgroup label="S4">
+          <option value="s4">All S4 subjects (72 questions)</option>
+          <option value="s4/html-css">HTML &amp; CSS (12 questions)</option>
+          <option value="s4/python">Python (12 questions)</option>
+          <option value="s4/arduino">Arduino (12 questions)</option>
+          <option value="s4/cybersecurity">Cybersecurity (12 questions)</option>
+          <option value="s4/vector-graphics">Vector Graphics (12 questions)</option>
+          <option value="s4/word-advanced">Word Advanced (12 questions)</option>
+        </optgroup>
+        <optgroup label="S5">
+          <option value="s5">All S5 subjects (132 questions)</option>
+          <option value="s5/html-css">HTML &amp; CSS (12 questions)</option>
+          <option value="s5/sql">SQL (12 questions)</option>
+          <option value="s5/python">Python (12 questions)</option>
+          <option value="s5/excel">Excel (12 questions)</option>
+          <option value="s5/blender">Blender (12 questions)</option>
+          <option value="s5/javascript">JavaScript (12 questions)</option>
+          <option value="s5/networking">Networking (12 questions)</option>
+          <option value="s5/ai-data-science">AI &amp; Data Science (12 questions)</option>
+          <option value="s5/git-github">Git &amp; GitHub (12 questions)</option>
+          <option value="s5/ux-ui-design">UX/UI Design (12 questions)</option>
+          <option value="s5/apis-web-data">APIs &amp; Web Data (12 questions)</option>
+        </optgroup>
         <optgroup label="S6">
           <option value="s6">All S6 subjects (76 questions)</option>
           <option value="s6/networks">Networks (13 questions)</option>
@@ -74,7 +180,7 @@
     <button class="exam-start" id="exam-again" type="button">New exam, same settings</button>
     <button class="exam-secondary" id="exam-change" type="button">Change settings</button>
   </section>
-  <noscript><p class="exam-note">Exam mode needs JavaScript. The same exercises are available inside each S6 and S7 subject.</p></noscript>
+  <noscript><p class="exam-note">Exam mode needs JavaScript. The same exercises are available inside each subject.</p></noscript>
 </main>
 <script src="assets/app.js"></script>
 <script src="assets/exam-bank.js"></script>

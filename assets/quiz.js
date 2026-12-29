@@ -1,4 +1,4 @@
-// EEB3 ICT — interactive multiple-choice exercises (4 options, S6/S7).
+// EEB3 ICT — interactive multiple-choice exercises (4 options, all years).
 // Expected markup:
 // <div class="quiz" data-quiz>
 //   <p class="quiz-q"><strong>1.</strong> Question…</p>
@@ -46,7 +46,8 @@
     if (quiz.querySelector('.quiz-done-badge')) return;
     var badge = document.createElement('span');
     badge.className = 'quiz-done-badge';
-    badge.textContent = 'Done ✓';
+    badge.textContent = rel.indexOf('/fr/') > -1 ? 'Fait ✓'
+      : rel.indexOf('/es/') > -1 ? 'Hecho ✓' : 'Done ✓';
     var question = quiz.querySelector('.quiz-q');
     if (question && question.parentNode === quiz) {
       quiz.insertBefore(badge, question);
