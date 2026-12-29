@@ -26,6 +26,7 @@ void loop() {
 <div class="callout note"><strong>Note: </strong>Wire the LED with its 220 Ω resistor: pin 8 → resistor → LED long leg → LED short leg → GND.</div>
 <h2 id="2-2-analog-input-the-potentiometer">2.2 Analog input: the potentiometer</h2>
 <p>A <strong>potentiometer</strong> is a dial that shares voltage out in proportion to how far you turn it. Connect its two outer legs to <strong>5V</strong> and <strong>GND</strong>, and its middle leg to <strong>A0</strong>. Turning the dial sweeps the middle voltage from 0 V to 5 V, and <code>analogRead(A0)</code> reports it as <strong>0 to 1023</strong>.</p>
+<!-- ict-imagenes:start extra-a-timeline.svg --><figure class="diagram"><img src="images/extra-a-timeline.svg" alt="Inputs: Buttons and Potentiometers: Digital input: the button, Analog input: the potentiometer, PWM: faking analog output, The Serial Monitor: your window into the board"><figcaption>One thing after another: Inputs: Buttons and Potentiometers.</figcaption></figure><!-- ict-imagenes:end extra-a-timeline.svg -->
 <div class="codeblock"><pre><code>const int potPin = A0;
 const int ledPin = 9;        // ~ pin: PWM works here
 

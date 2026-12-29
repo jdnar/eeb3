@@ -8,6 +8,7 @@
 <div class="callout warn"><strong>Careful: </strong>A phone number is <strong>text</strong>, not a number: you never add two phone numbers, and they can start with 0. Ask: “will I calculate with it?” If not, it is probably text.</div>
 <h2 id="2-2-one-fact-per-field">2.2 One fact per field</h2>
 <p>Do not squeeze two facts into one field. <code>Author</code> = “Dahl, Roald” makes sorting by first name impossible. Better:</p>
+<!-- ict-imagenes:start extra-a-decision.svg --><figure class="diagram"><img src="images/extra-a-decision.svg" alt="Design a Good Table: Choose the right field type, One fact per field, Field properties: rules for data"><figcaption>Ask, then choose: Design a Good Table.</figcaption></figure><!-- ict-imagenes:end extra-a-decision.svg -->
 <div class="codeblock"><pre><code>AuthorLastName:  Dahl
 AuthorFirstName: Roald</code></pre></div>
 <p>The same for addresses: street, town and postcode each get their own field. You can always join them later in a report; splitting them later is painful.</p>

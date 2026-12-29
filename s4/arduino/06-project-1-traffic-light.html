@@ -7,6 +7,7 @@
 <div class="tasks"><strong>Your tasks</strong><ul class="checklist"><li>LEDs: <strong>red on pin 12, yellow on pin 11, green on pin 10</strong>, each with its own 220 Ω resistor to GND. Arrange them vertically: red top, green bottom.</li><li>Write the sequence on paper first, with times: green 4 s → yellow 1 s → red 4 s → red+yellow 1 s → green…</li><li>Decide how a pedestrian button (pin 2) could ask for a crossing phase.</li></ul></div>
 <h2 id="make-it">Make it</h2>
 <p>A helper function keeps the loop readable — one line per phase instead of three:</p>
+<!-- ict-imagenes:start extra-b-flow.svg --><figure class="diagram"><img src="images/extra-b-flow.svg" alt="Traffic Light: Plan: lEDs: red on pin 12, Make it: build the circuit (unplug while…, Level up (choose at least one), Check: sequence and colours are correct"><figcaption>Follow the steps in order: Traffic Light.</figcaption></figure><!-- ict-imagenes:end extra-b-flow.svg -->
 <div class="codeblock"><pre><code>const int redPin = 12;
 const int yellowPin = 11;
 const int greenPin = 10;

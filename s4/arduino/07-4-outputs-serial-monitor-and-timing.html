@@ -9,6 +9,7 @@
 <li>Several LEDs are fine — each gets its own pin and resistor. Watch the total current: a handful of LEDs is OK, a wall of them is not.</li></ul>
 <h2 id="4-2-buzzer-making-sound">4.2 Buzzer: making sound</h2>
 <p>A passive buzzer is a tiny loudspeaker: feed it a rapidly switching signal and it sings at that frequency. <code>tone(pin, frequency, duration)</code> does the switching for you — 440 Hz is the musical note A, 880 Hz is A one octave higher. <code>noTone(pin)</code> silences it. Wire buzzer + to pin 8, − to GND (check markings).</p>
+<!-- ict-imagenes:start extra-c-window.svg --><figure class="diagram"><img src="images/extra-c-window.svg" alt="Outputs, Serial Monitor and Timing: LEDs, properly, Buzzer: making sound, Servo: precise movement, Serial Monitor: debugging like a professional"><figcaption>The parts you use: Outputs, Serial Monitor and Timing.</figcaption></figure><!-- ict-imagenes:end extra-c-window.svg -->
 <h2 id="4-3-servo-precise-movement">4.3 Servo: precise movement</h2>
 <p>A <strong>servo motor</strong> turns to an exact angle, usually 0–180°, and holds it. That makes it perfect for pointers, barriers and robot arms. Wire: brown/black → GND, red → 5V, orange/yellow signal → pin 9. The built-in <code>Servo</code> library does the hard work:</p>
 <div class="codeblock"><pre><code>#include &lt;Servo.h&gt;

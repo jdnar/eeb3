@@ -8,6 +8,7 @@
 <p>Imagine storing the author’s birth year in every book record. Dahl wrote many books, so you type “1916” many times. Type it wrong once, and your database disagrees with itself. The fix: <strong>authors in their own table, books in theirs</strong>, with a link between them.</p>
 <h2 id="4-2-the-foreign-key">4.2 The foreign key</h2>
 <p>The link is a field that copies another table’s primary key:</p>
+<!-- ict-imagenes:start extra-c-grid.svg --><figure class="diagram"><img src="images/extra-c-grid.svg" alt="Two Tables That Talk: Relationships: Why not one big table?, The foreign key, One to many, Create the relationship"><figcaption>Rows, columns and cells: Two Tables That Talk: Relationships.</figcaption></figure><!-- ict-imagenes:end extra-c-grid.svg -->
 <div class="tablewrap"><table><thead><tr><th scope="col"><strong>Table</strong></th><th scope="col"><strong>Fields</strong></th></tr></thead><tbody><tr><td><code>Authors</code></td><td><strong>AuthorID</strong> (primary key), AuthorName, BirthYear</td></tr><tr><td><code>Books</code></td><td><strong>BookID</strong> (primary key), Title, Pages, <em>AuthorID</em> (foreign key)</td></tr></tbody></table></div>
 <p>In Books, <code>AuthorID</code> is a <strong>foreign key</strong>: it says “this book’s author is the record with this ID in Authors”. A book by Dahl stores just the number 1 — not Dahl’s name and birth year all over again.</p>
 <h2 id="4-3-one-to-many">4.3 One to many</h2>

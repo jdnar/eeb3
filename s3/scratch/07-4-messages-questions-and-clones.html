@@ -14,6 +14,7 @@ when green flag        when I receive StartGame
 <li>Name messages clearly. <code>message1</code> tells you nothing next week.</li></ul>
 <h2 id="4-2-ask-and-answer">4.2 Ask and answer</h2>
 <p>The Sensing block <code>ask … and wait</code> shows a question box. Whatever the player types lands in the <code>answer</code> block:</p>
+<!-- ict-imagenes:start extra-c-cycle.svg --><figure class="diagram"><img src="images/extra-c-cycle.svg" alt="Messages, Questions and Clones: Broadcasts: sprites talk to each other, Ask and answer, Clones: many copies of one sprite, Story tools"><figcaption>It goes round and round: Messages, Questions and Clones.</figcaption></figure><!-- ict-imagenes:end extra-c-cycle.svg -->
 <div class="codeblock"><pre><code>ask What is your name? and wait
 say (join Hello,  (answer)) for 2 secs
 if answer = banana then

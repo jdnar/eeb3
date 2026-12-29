@@ -9,6 +9,7 @@
 <p>The classic pattern: <code>on start</code> sets <code>score</code> to 0; <code>on button A pressed</code> changes it by 1 and shows it. Press A five times: 1, 2, 3, 4, 5. The board <em>remembers</em> between presses — that memory is the variable.</p>
 <h2 id="3-2-random-numbers-and-dice">3.2 Random numbers and dice</h2>
 <p>The <em>Math</em> category holds <code>pick random 1 to 6</code>: each time it runs, it gives a whole number from 1 to 6 inclusive — a dice roll. Store it so you can use it more than once:</p>
+<!-- ict-imagenes:start extra-c-decision.svg --><figure class="diagram"><img src="images/extra-c-decision.svg" alt="Variables, Score and Random: Variables: set and change, Random numbers and dice, Decisions and winning"><figcaption>Ask, then choose: Variables, Score and Random.</figcaption></figure><!-- ict-imagenes:end extra-c-decision.svg -->
 <div class="codeblock"><pre><code>let roll = 0
 
 input.onGesture(Gesture.Shake, function () {
