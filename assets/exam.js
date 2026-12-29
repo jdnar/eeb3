@@ -1,0 +1,238 @@
+// EEB3 ICT — exam mode (S6/S7 interactive exercises only).
+// Questions come from assets/exam-bank.js (window.EEB3_EXAM_BANK), generated
+// from the real exercise pages by make_ict_progress_exam.py. One chance per
+// question, no feedback until the end; correct answers are saved to the
+// same localStorage progress as the subject pages (window.EEB3Progress).
+// Nothing is sent anywhere.
+(function () {
+  'use strict';
+
+  // --- Pure helpers (also used by the validation script) ---
+  function shuffled(items, rand) {
+    var copy = items.slice();
+    for (var i = copy.length - 1; i > 0; i--) {
+      var j = Math.floor(rand() * (i + 1));
+      var tmp = copy[i]; copy[i] = copy[j]; copy[j] = tmp;
+    }
+    return copy;
+  }
+  // Random questions without repetition, options shuffled per question.
+  function pickQuestions(pool, count, rand) {
+    rand = rand || Math.random;
+    return shuffled(pool, rand).slice(0, Math.min(count, pool.length))
+      .map(function (entry) {
+        var order = shuffled(entry.options.map(function (_opt, i) { return i; }), rand);
+        return {
+          entry: entry,
+          options: order.map(function (i) { return entry.options[i]; }),
+          correctPos: order.indexOf(entry.correct)
+        };
+      });
+  }
+  function poolForScope(bank, scope) {
+    return bank.filter(function (entry) {
+      return scope === 's6' || scope === 's7'
+        ? entry.year.toLowerCase() === scope
+        : entry.subjectKey === scope;
+    });
+  }
+  window.EEB3ExamCore = {
+    shuffled: shuffled,
+    pickQuestions: pickQuestions,
+    poolForScope: poolForScope
+  };
+
+  var bank = window.EEB3_EXAM_BANK;
+  var setup = document.getElementById('exam-setup');
+  if (!Array.isArray(bank) || !setup) return;
+
+  var scopeSelect = document.getElementById('exam-scope');
+  var poolNote = document.getElementById('exam-pool-note');
+  var timerCheck = document.getElementById('exam-timer');
+  var examSection = document.getElementById('exam-run');
+  var statusEl = document.getElementById('exam-status');
+  var timerEl = document.getElementById('exam-timer-display');
+  var questionEl = document.getElementById('exam-question');
+  var optionsEl = document.getElementById('exam-options');
+  var nextBtn = document.getElementById('exam-next');
+  var resultsSection = document.getElementById('exam-results');
+  var scoreEl = document.getElementById('exam-score');
+  var timeEl = document.getElementById('exam-time');
+  var reviewEl = document.getElementById('exam-review');
+  var againBtn = document.getElementById('exam-again');
+  var changeBtn = document.getElementById('exam-change');
+
+  var questions = [], answers = [], current = 0;
+  var timerOn = false, startedAt = 0, timerId = null;
+
+  function chosenCount() {
+    var checked = setup.querySelector('input[name="exam-count"]:checked');
+    return checked ? parseInt(checked.value, 10) : 10;
+  }
+  function refreshPoolNote() {
+    var pool = poolForScope(bank, scopeSelect.value);
+    var count = chosenCount();
+    poolNote.textContent = pool.length + ' questions available' +
+      (count > pool.length
+        ? ' — your exam will have ' + pool.length + ' questions.'
+        : '.');
+  }
+  scopeSelect.addEventListener('change', refreshPoolNote);
+  setup.querySelectorAll('input[name="exam-count"]').forEach(function (radio) {
+    radio.addEventListener('change', refreshPoolNote);
+  });
+  refreshPoolNote();
+
+  function formatTime(ms) {
+    var seconds = Math.floor(ms / 1000);
+    var minutes = Math.floor(seconds / 60);
+    seconds = seconds % 60;
+    return minutes + ':' + (seconds < 10 ? '0' : '') + seconds;
+  }
+  function stopTimer() {
+    if (timerId !== null) { clearInterval(timerId); timerId = null; }
+  }
+  function startTimer() {
+    stopTimer();
+    startedAt = Date.now();
+    timerEl.hidden = !timerOn;
+    if (!timerOn) return;
+    timerEl.textContent = 'Time: 0:00';
+    timerId = setInterval(function () {
+      timerEl.textContent = 'Time: ' + formatTime(Date.now() - startedAt);
+    }, 500);
+  }
+
+  function renderQuestion() {
+    var item = questions[current];
+    statusEl.textContent = 'Question ' + (current + 1) + ' of ' + questions.length +
+      ' · ' + item.entry.subject + ' (' + item.entry.year + ')';
+    questionEl.innerHTML = item.entry.question;
+    optionsEl.innerHTML = '';
+    item.options.forEach(function (optionHtml, pos) {
+      var label = document.createElement('label');
+      label.className = 'exam-option';
+      var input = document.createElement('input');
+      input.type = 'radio';
+      input.name = 'exam-answer';
+      input.value = String(pos);
+      input.addEventListener('change', function () { nextBtn.disabled = false; });
+      var text = document.createElement('span');
+      text.innerHTML = optionHtml;
+      label.appendChild(input);
+      label.appendChild(text);
+      optionsEl.appendChild(label);
+    });
+    nextBtn.disabled = true;
+    nextBtn.textContent = current === questions.length - 1 ? 'Finish exam' : 'Next question';
+    questionEl.focus();
+  }
+
+  function startExam() {
+    var pool = poolForScope(bank, scopeSelect.value);
+    questions = pickQuestions(pool, chosenCount(), Math.random);
+    answers = [];
+    current = 0;
+    timerOn = !!(timerCheck && timerCheck.checked);
+    setup.hidden = true;
+    resultsSection.hidden = true;
+    examSection.hidden = false;
+    startTimer();
+    renderQuestion();
+  }
+
+  function finishExam() {
+    stopTimer();
+    var elapsed = Date.now() - startedAt;
+    var correct = 0;
+    questions.forEach(function (item, i) {
+      if (answers[i] === item.correctPos) {
+        correct++;
+        if (window.EEB3Progress) {
+          window.EEB3Progress.markDone(item.entry.page + '#' + item.entry.index);
+        }
+      }
+    });
+    var percent = questions.length
+      ? Math.round(100 * correct / questions.length) : 0;
+    scoreEl.textContent = 'You scored ' + correct + ' out of ' +
+      questions.length + ' (' + percent + '%).';
+    timeEl.hidden = !timerOn;
+    if (timerOn) timeEl.textContent = 'Time taken: ' + formatTime(elapsed) + '.';
+    reviewEl.innerHTML = '';
+    questions.forEach(function (item, i) {
+      var li = document.createElement('li');
+      var q = document.createElement('p');
+      q.className = 'review-q';
+      q.innerHTML = item.entry.question;
+      li.appendChild(q);
+      var yours = document.createElement('p');
+      yours.className = 'review-answer';
+      var yoursLabel = document.createElement('span');
+      var wasCorrect = answers[i] === item.correctPos;
+      yoursLabel.className = wasCorrect ? 'is-correct' : 'is-wrong';
+      yoursLabel.textContent = wasCorrect ? '✓ Your answer: ' : '✗ Your answer: ';
+      yours.appendChild(yoursLabel);
+      var yoursText = document.createElement('span');
+      yoursText.innerHTML = item.options[answers[i]];
+      yours.appendChild(yoursText);
+      li.appendChild(yours);
+      if (!wasCorrect) {
+        var right = document.createElement('p');
+        right.className = 'review-answer';
+        var rightLabel = document.createElement('span');
+        rightLabel.className = 'is-correct';
+        rightLabel.textContent = 'Correct answer: ';
+        right.appendChild(rightLabel);
+        var rightText = document.createElement('span');
+        rightText.innerHTML = item.options[item.correctPos];
+        right.appendChild(rightText);
+        li.appendChild(right);
+      }
+      var explain = document.createElement('div');
+      explain.className = 'review-explain';
+      var explainLabel = document.createElement('strong');
+      explainLabel.textContent = 'Explanation: ';
+      explain.appendChild(explainLabel);
+      var explainText = document.createElement('span');
+      explainText.innerHTML = item.entry.explanation;
+      explain.appendChild(explainText);
+      li.appendChild(explain);
+      var subject = document.createElement('p');
+      subject.className = 'review-subject';
+      var link = document.createElement('a');
+      link.href = item.entry.page;
+      link.textContent = 'Practise in ' + item.entry.subject +
+        ' (' + item.entry.year + ') →';
+      subject.appendChild(link);
+      li.appendChild(subject);
+      reviewEl.appendChild(li);
+    });
+    examSection.hidden = true;
+    resultsSection.hidden = false;
+    document.getElementById('exam-results-title').focus();
+  }
+
+  setup.addEventListener('submit', function (e) {
+    e.preventDefault();
+    startExam();
+  });
+  nextBtn.addEventListener('click', function () {
+    var checked = optionsEl.querySelector('input[name="exam-answer"]:checked');
+    if (!checked) return;
+    answers[current] = parseInt(checked.value, 10);
+    if (current < questions.length - 1) {
+      current++;
+      renderQuestion();
+    } else {
+      finishExam();
+    }
+  });
+  againBtn.addEventListener('click', startExam);
+  changeBtn.addEventListener('click', function () {
+    resultsSection.hidden = true;
+    setup.hidden = false;
+    refreshPoolNote();
+    scopeSelect.focus();
+  });
+})();

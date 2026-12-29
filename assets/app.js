@@ -244,3 +244,164 @@
   });
 })();
 // ict-improvements:end
+
+// ict-progress-exam:start
+// Saved exercise progress (S6/S7) + discreet indicators. Storage is a map
+// "<site-relative page path>#<quiz index>" -> 1 in localStorage only:
+// no accounts, nothing is sent anywhere. See make_ict_progress_exam.py.
+window.EEB3Progress = (function () {
+  'use strict';
+  var KEY = 'eeb3-progress-v1';
+  function load() {
+    try {
+      var data = JSON.parse(localStorage.getItem(KEY) || '{}');
+      return (data && typeof data === 'object' && !Array.isArray(data)) ? data : {};
+    } catch (e) { return {}; }
+  }
+  function save(data) {
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+  }
+  function announce(key) {
+    try {
+      document.dispatchEvent(new CustomEvent('eeb3-progress', { detail: { key: key || '' } }));
+    } catch (e) {}
+  }
+  return {
+    isDone: function (key) { return load()[key] === 1; },
+    markDone: function (key) {
+      if (!key) return;
+      var data = load();
+      if (data[key] !== 1) { data[key] = 1; save(data); }
+      announce(key);
+    },
+    reset: function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      announce('');
+    },
+    // Done count overall, or under a site-relative prefix ("s6/networks/").
+    count: function (prefix) {
+      var data = load(), n = 0;
+      Object.keys(data).forEach(function (key) {
+        if (data[key] === 1 && (!prefix || key.indexOf(prefix) === 0)) n++;
+      });
+      return n;
+    }
+  };
+})();
+
+(function () {
+  'use strict';
+  var SUBJECT_TOTALS = {"s6/networks": 12, "s6/oop": 12, "s6/algorithms": 12, "s6/advanced-web": 12, "s6/advanced-databases": 12, "s6/cybersecurity-society": 12, "s7/multimedia": 12, "s7/advanced-word": 12, "s7/advanced-spreadsheets": 12, "s7/computer-graphics": 12, "s7/ai-data": 12, "s7/final-project": 12};
+  var TOTAL = 144;
+  var progress = window.EEB3Progress;
+
+  // Path of this page relative to the site root (works in the /eeb3/
+  // subfolder on GitHub Pages and from file://), derived from app.js itself.
+  function siteRelPath() {
+    var scripts = document.querySelectorAll('script[src]');
+    for (var i = 0; i < scripts.length; i++) {
+      var src = scripts[i].getAttribute('src') || '';
+      if (/(^|\/)assets\/app\.js([?#].*)?$/.test(src)) {
+        try {
+          var scriptPath = new URL(src, window.location.href).pathname;
+          var rootPath = scriptPath.replace(/assets\/app\.js$/, '');
+          if (window.location.pathname.indexOf(rootPath) === 0) {
+            return decodeURIComponent(window.location.pathname.slice(rootPath.length));
+          }
+        } catch (e) {}
+      }
+    }
+    return '';
+  }
+  var rel = siteRelPath();
+
+  // --- Inside an S6/S7 subject: "Exercises done: X/Y" in the sidebar ---
+  var subjectMatch = rel.match(/^(s[67]\/[^\/]+)\//);
+  var subjectKey = subjectMatch ? subjectMatch[1] : '';
+  var subjectLine = null, subjectReset = null;
+  var courseName = document.querySelector('.sidebar .course-name');
+  if (subjectKey && SUBJECT_TOTALS[subjectKey] && courseName &&
+      courseName.parentNode && !document.querySelector('.subject-progress')) {
+    var wrap = document.createElement('p');
+    wrap.className = 'subject-progress';
+    subjectLine = document.createElement('span');
+    subjectLine.setAttribute('aria-live', 'polite');
+    subjectReset = document.createElement('button');
+    subjectReset.type = 'button';
+    subjectReset.className = 'reset-progress';
+    subjectReset.textContent = 'Reset';
+    subjectReset.setAttribute('data-reset-progress', '');
+    subjectReset.setAttribute('aria-label', 'Reset saved exercise progress');
+    wrap.appendChild(subjectLine);
+    wrap.appendChild(document.createTextNode(' '));
+    wrap.appendChild(subjectReset);
+    courseName.parentNode.insertBefore(wrap, courseName.nextSibling);
+  }
+
+  // --- S6/S7 year index: small counter on cards that have progress ---
+  var yearMatch = rel.match(/^(s[67])\/index\.html$/);
+  var cards = [];
+  if (yearMatch) {
+    document.querySelectorAll('a.subject-card').forEach(function (card) {
+      var href = card.getAttribute('href') || '';
+      var m = href.match(/^([^\/]+)\/index\.html$/);
+      if (!m) return;
+      var key = yearMatch[1] + '/' + m[1];
+      if (SUBJECT_TOTALS[key]) cards.push({ card: card, key: key, badge: null });
+    });
+  }
+
+  function render() {
+    var total = progress.count('');
+    document.querySelectorAll('[data-progress-summary]').forEach(function (el) {
+      el.textContent = 'S6–S7 exercises done: ' + total + '/' + TOTAL;
+    });
+    document.querySelectorAll('[data-progress-summary-wrap]').forEach(function (el) {
+      el.hidden = total === 0;
+    });
+    if (subjectLine) {
+      var done = progress.count(subjectKey + '/');
+      subjectLine.textContent =
+        'Exercises done: ' + done + '/' + SUBJECT_TOTALS[subjectKey];
+      if (subjectReset) subjectReset.hidden = done === 0;
+    }
+    cards.forEach(function (entry) {
+      var done = progress.count(entry.key + '/');
+      if (done > 0) {
+        if (!entry.badge) {
+          entry.badge = document.createElement('span');
+          entry.badge.className = 'card-progress';
+          entry.card.appendChild(entry.badge);
+        }
+        entry.badge.textContent =
+          done + '/' + SUBJECT_TOTALS[entry.key] + ' exercises done';
+      } else if (entry.badge) {
+        entry.badge.remove();
+        entry.badge = null;
+      }
+    });
+  }
+
+  // Reset buttons (home summary, subject sidebar, exam page). Delegated so
+  // the sidebar button injected above is covered too.
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest
+      ? e.target.closest('[data-reset-progress]') : null;
+    if (!btn) return;
+    if (!window.confirm('Reset all saved exercise progress? This cannot be undone.')) return;
+    progress.reset();
+    // Clear "Done" badges on this page; already-solved exercises stay locked
+    // until the page is reloaded, when they can be tried again from scratch.
+    document.querySelectorAll('.quiz-done-badge').forEach(function (badge) {
+      badge.remove();
+    });
+    document.querySelectorAll('.quiz.done').forEach(function (quiz) {
+      quiz.classList.remove('done');
+    });
+    render();
+  });
+
+  document.addEventListener('eeb3-progress', render);
+  render();
+})();
+// ict-progress-exam:end

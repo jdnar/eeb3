@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exam mode — EEB3 ICT</title>
+<meta name="description" content="EEB3 ICT — exam mode: random interactive exercises from S6 and S7.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="hero">
+  <a class="back-link" href="index.html">← All years</a>
+  <h1>Exam mode</h1>
+  <p class="lead">Only <strong>S6</strong> and <strong>S7</strong> have interactive exercises, so this exam uses questions from those two years only (144 questions in total). You get one chance per question and no feedback until the end. Correct answers also count towards your saved exercise progress. Everything stays in your browser — nothing is sent anywhere.</p>
+</div>
+<main class="exam-wrap">
+  <form class="exam-card" id="exam-setup">
+    <fieldset>
+      <label class="exam-label" for="exam-scope">Questions from</label>
+      <select id="exam-scope" name="exam-scope">
+        <optgroup label="S6">
+          <option value="s6">All S6 subjects (72 questions)</option>
+          <option value="s6/networks">Networks (12 questions)</option>
+          <option value="s6/oop">Object-Oriented Programming (12 questions)</option>
+          <option value="s6/algorithms">Algorithms &amp; Data Structures (12 questions)</option>
+          <option value="s6/advanced-web">Advanced Web Design (12 questions)</option>
+          <option value="s6/advanced-databases">Advanced Databases (12 questions)</option>
+          <option value="s6/cybersecurity-society">Cybersecurity &amp; Society (12 questions)</option>
+        </optgroup>
+        <optgroup label="S7">
+          <option value="s7">All S7 subjects (72 questions)</option>
+          <option value="s7/multimedia">Multimedia Projects (12 questions)</option>
+          <option value="s7/advanced-word">Advanced Word Processing (12 questions)</option>
+          <option value="s7/advanced-spreadsheets">Advanced Spreadsheets (12 questions)</option>
+          <option value="s7/computer-graphics">Computer Graphics 3D (12 questions)</option>
+          <option value="s7/ai-data">AI &amp; Data (12 questions)</option>
+          <option value="s7/final-project">Final Project (12 questions)</option>
+        </optgroup>
+      </select>
+    </fieldset>
+    <fieldset>
+      <legend>Number of questions</legend>
+      <div class="exam-choices">
+        <label><input type="radio" name="exam-count" value="5"> 5</label>
+        <label><input type="radio" name="exam-count" value="10" checked> 10</label>
+        <label><input type="radio" name="exam-count" value="20"> 20</label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Timer</legend>
+      <label class="exam-check"><input type="checkbox" id="exam-timer"> Show a timer (it never blocks you)</label>
+    </fieldset>
+    <p class="exam-note" id="exam-pool-note" aria-live="polite"></p>
+    <button class="exam-start" type="submit">Start exam</button>
+    <p class="home-progress" style="margin-top:18px"><span data-progress-summary="always" aria-live="polite"></span> <button type="button" class="reset-progress" data-reset-progress>Reset progress</button></p>
+  </form>
+
+  <section class="exam-card" id="exam-run" hidden aria-label="Exam question">
+    <p class="exam-status"><span id="exam-status" aria-live="polite"></span><span id="exam-timer-display" hidden></span></p>
+    <p class="exam-question" id="exam-question" tabindex="-1"></p>
+    <fieldset>
+      <legend class="visually-hidden">Choose one answer</legend>
+      <div class="exam-options" id="exam-options"></div>
+    </fieldset>
+    <button class="exam-next" id="exam-next" type="button" disabled>Next question</button>
+  </section>
+
+  <section class="exam-card" id="exam-results" hidden aria-label="Exam results">
+    <h2 id="exam-results-title" tabindex="-1">Your result</h2>
+    <p class="exam-score" id="exam-score" aria-live="polite"></p>
+    <p class="exam-note" id="exam-time" hidden></p>
+    <ol class="exam-review" id="exam-review"></ol>
+    <button class="exam-start" id="exam-again" type="button">New exam, same settings</button>
+    <button class="exam-secondary" id="exam-change" type="button">Change settings</button>
+  </section>
+  <noscript><p class="exam-note">Exam mode needs JavaScript. The same exercises are available inside each S6 and S7 subject.</p></noscript>
+</main>
+<script src="assets/app.js"></script>
+<script src="assets/exam-bank.js"></script>
+<script src="assets/exam.js"></script>
+</body>
+</html>
