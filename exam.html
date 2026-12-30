@@ -14,6 +14,12 @@
   <h1>Exam mode</h1>
   <p class="lead">Every year from <strong>S1</strong> to <strong>S7</strong> has interactive exercises (1192 questions in total; S1 and S2 in English, French and Spanish). Choose a year, a language for S1/S2, or one subject. You get one chance per question and no feedback until the end. Correct answers also count towards your saved exercise progress. Everything stays in your browser — nothing is sent anywhere.</p>
 </div>
+<!-- ict-prebac-banner:start -->
+<section class="prebac-entry" aria-label="S7 Pre-Bac revision">
+  <p class="prebac-entry-wrap"><a class="continue-link" href="exam.html?scope=s7-prebac&amp;count=20&amp;timer=1">S7 Pre-Bac revision →</a></p>
+  <p class="prebac-entry-note">Timed practice: 20 random questions from all 6 S7 subjects (76 in the set), timer on.</p>
+</section>
+<!-- ict-prebac-banner:end -->
 <main class="exam-wrap">
   <form class="exam-card" id="exam-setup">
     <fieldset>
@@ -144,6 +150,7 @@
           <option value="s6/cybersecurity-society">Cybersecurity &amp; Society (12 questions)</option>
         </optgroup>
         <optgroup label="S7">
+          <!-- ict-prebac-option:start --><option value="s7-prebac">S7 Pre-Bac revision — all 6 subjects (76 questions)</option><!-- ict-prebac-option:end -->
           <option value="s7">All S7 subjects (76 questions)</option>
           <option value="s7/multimedia">Multimedia Projects (13 questions)</option>
           <option value="s7/advanced-word">Advanced Word Processing (12 questions)</option>
@@ -166,6 +173,9 @@
       <legend>Timer</legend>
       <label class="exam-check"><input type="checkbox" id="exam-timer"> Show a timer (it never blocks you)</label>
     </fieldset>
+    <!-- ict-prebac-note:start -->
+    <p class="exam-note prebac-note" id="prebac-note" hidden><strong>S7 Pre-Bac revision:</strong> 76 questions from all 6 S7 subjects (Multimedia Projects, Advanced Word Processing, Advanced Spreadsheets, Computer Graphics 3D, AI & Data, Final Project). Timed practice — one chance per question, no feedback until the end.</p>
+    <!-- ict-prebac-note:end -->
     <p class="exam-note" id="exam-pool-note" aria-live="polite"></p>
     <button class="exam-start" type="submit">Start exam</button>
     <p class="home-progress" style="margin-top:18px"><span data-progress-summary="always" aria-live="polite"></span> <button type="button" class="reset-progress" data-reset-progress>Reset progress</button></p>

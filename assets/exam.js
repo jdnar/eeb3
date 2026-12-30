@@ -30,6 +30,9 @@
       });
   }
   function poolForScope(bank, scope) {
+    if (scope === 's7-prebac') {  // ict-prebac: all published S7 questions
+      return bank.filter(function (entry) { return entry.year === 'S7'; });
+    }
     return bank.filter(function (entry) {
       var m = scope.match(/^(s[1-7])(?:-(en|fr|es))?$/);
       if (m) {
@@ -84,6 +87,42 @@
   setup.querySelectorAll('input[name="exam-count"]').forEach(function (radio) {
     radio.addEventListener('change', refreshPoolNote);
   });
+  // ict-prebac:start
+  // S7 Pre-Bac revision entries link here with URL parameters
+  // (?scope=s7-prebac&count=20&timer=1) to preselect the set, the
+  // number of questions and the timer. Any existing scope value works
+  // the same way; unknown/missing values are ignored, so exam.html
+  // without parameters is unchanged. See make_ict_prebac.py.
+  var prebacNote = document.getElementById('prebac-note');
+  function syncPrebacNote() {
+    if (prebacNote) prebacNote.hidden = scopeSelect.value !== 's7-prebac';
+  }
+  (function applyUrlParams() {
+    var params;
+    try {
+      params = new URLSearchParams(window.location.search);
+    } catch (e) { return; }
+    var scope = params.get('scope');
+    if (scope && Array.prototype.some.call(scopeSelect.options,
+        function (option) { return option.value === scope; })) {
+      scopeSelect.value = scope;
+    }
+    var count = params.get('count');
+    if (count) {
+      setup.querySelectorAll('input[name="exam-count"]').forEach(
+        function (radio) { radio.checked = radio.value === count; });
+      if (!setup.querySelector('input[name="exam-count"]:checked')) {
+        setup.querySelector('input[name="exam-count"][value="10"]')
+          .checked = true;
+      }
+    }
+    if (timerCheck && params.get('timer') === '1') {
+      timerCheck.checked = true;
+    }
+  })();
+  scopeSelect.addEventListener('change', syncPrebacNote);
+  syncPrebacNote();
+  // ict-prebac:end
   refreshPoolNote();
 
   function formatTime(ms) {

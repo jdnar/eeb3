@@ -275,3 +275,17 @@ body { font-size: 1.0625rem; }
   .home-review, .review-controls { display: none !important; }
 }
 /* ict-review:end */
+
+/* ict-prebac:start */
+/* S7 Pre-Bac revision: home/S7/exam entries (reuses exam/continue styles) */
+.home-prebac { max-width: 980px; margin: -48px auto 60px; padding: 0 24px; text-align: center; }
+.home-prebac-wrap { margin: 0; }
+.prebac-entry { max-width: 980px; margin: 0 auto 60px; padding: 0 24px; text-align: center; }
+.hero + .prebac-entry { margin-bottom: 24px; }
+.prebac-entry-wrap { margin: 0 0 8px; }
+.prebac-entry-note { color: var(--muted); margin: 0; font-size: .95rem; }
+.prebac-note { border: 1px solid var(--border); background: var(--bg-soft); border-radius: 12px; padding: 12px 16px; }
+@media print {
+  .home-prebac, .prebac-entry { display: none !important; }
+}
+/* ict-prebac:end */
