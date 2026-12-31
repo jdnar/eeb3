@@ -289,3 +289,40 @@ body { font-size: 1.0625rem; }
   .home-prebac, .prebac-entry { display: none !important; }
 }
 /* ict-prebac:end */
+
+/* ict-tablet:start */
+/* Tablet (iPad) widths: layout + tap targets only, design unchanged.
+   Portrait 768-834px uses the off-canvas sidebar (<=900px rule);
+   landscape 1024-1180px keeps the sidebar, narrowed below. */
+p, li, td, th, .quiz-opt, .exam-option { overflow-wrap: break-word; }
+code { overflow-wrap: anywhere; }
+img, svg, video, iframe { max-width: 100%; }
+@media (hover: none) and (pointer: coarse) {
+  /* No hover on touch: keep the code copy button visible and tappable. */
+  .codeblock .copy { opacity: 1; min-height: 36px; padding: 8px 12px; }
+}
+@media (max-width: 1180px) {
+  html { scroll-padding-top: 81px; }
+  .topbar { flex-wrap: wrap; }
+  .iconbtn { min-width: 44px; min-height: 44px; padding: 10px 14px; }
+  .topbar .brand { display: inline-flex; align-items: center; min-height: 44px; }
+  .sidebar { top: 65px; height: calc(100vh - 65px); }
+  .sidebar li a { min-height: 44px; align-items: center; padding-top: 8px; padding-bottom: 8px; }
+  .sidebar li.group details > summary { padding-top: 11px; padding-bottom: 11px; }
+  .sidebar .back, .hero .back-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .onpage a { display: inline-flex; align-items: center; min-height: 44px; }
+  .search-results a { min-height: 44px; align-items: center; }
+  .continue-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .reset-progress { min-height: 44px; padding: 8px 14px; }
+  .exam-choices label, .exam-check { min-height: 44px; }
+  .exam-card select { min-height: 44px; }
+  .exam-option input, .exam-choices input, .exam-check input { width: 20px; height: 20px; flex: 0 0 auto; }
+  .quiz-opt, .pager a { min-height: 44px; }
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+  /* Landscape tablet: narrower sidebar + slimmer padding so the
+     article (and the 4 quiz options) fit without squeezing. */
+  :root { --side-w: 240px; }
+  .content { padding: 28px 24px 60px; }
+}
+/* ict-tablet:end */
