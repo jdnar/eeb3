@@ -1,0 +1,737 @@
+{
+  "description": "Editable structural reference for tools/check_syllabus.py. Derived from the site README subject table (69 English subject cards). Adding or removing a subject on the site without updating this file is reported as a finding. Classification is syllabus or extension; anything else (or a missing classification) is reported as unclassified.",
+  "official_complementary_topics_s6_s7": [
+    "Networks",
+    "Object-Oriented Programming",
+    "Advanced Web Design",
+    "Multimedia",
+    "Advanced Word Processing",
+    "Advanced Spreadsheets",
+    "Advanced Database",
+    "Computer Graphics"
+  ],
+  "years": {
+    "S1": {
+      "syllabus_reference": "ICT S1-S5, 2014-01-D-49-en-5 (competency-based)",
+      "subjects": [
+        {
+          "name": "Word",
+          "slug": "word",
+          "path": "s1/word",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Excel",
+          "slug": "excel",
+          "path": "s1/excel",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "PowerPoint",
+          "slug": "powerpoint",
+          "path": "s1/powerpoint",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Outlook",
+          "slug": "outlook",
+          "path": "s1/outlook",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Publisher",
+          "slug": "publisher",
+          "path": "s1/publisher",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Digital Citizenship & Online Safety",
+          "slug": "digital-citizenship",
+          "path": "s1/digital-citizenship",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Files, Folders & Cloud",
+          "slug": "files-cloud",
+          "path": "s1/files-cloud",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Computer Basics",
+          "slug": "computer-basics",
+          "path": "s1/computer-basics",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Internet Research",
+          "slug": "internet-research",
+          "path": "s1/internet-research",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Safer Internet Day 2027",
+          "slug": "safer-internet-day-2027",
+          "path": "s1/safer-internet-day-2027",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "extension",
+          "note": "Special-event extension unit (Safer Internet Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "Data Protection Day 2027",
+          "slug": "data-protection-day-2027",
+          "path": "s1/data-protection-day-2027",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "extension",
+          "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        }
+      ]
+    },
+    "S2": {
+      "syllabus_reference": "ICT S1-S5, 2014-01-D-49-en-5 (competency-based)",
+      "subjects": [
+        {
+          "name": "Word",
+          "slug": "word",
+          "path": "s2/word",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Excel",
+          "slug": "excel",
+          "path": "s2/excel",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "PowerPoint",
+          "slug": "powerpoint",
+          "path": "s2/powerpoint",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Outlook",
+          "slug": "outlook",
+          "path": "s2/outlook",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Publisher",
+          "slug": "publisher",
+          "path": "s2/publisher",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Video Editing",
+          "slug": "video-editing",
+          "path": "s2/video-editing",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Cybersecurity Basics",
+          "slug": "cybersecurity",
+          "path": "s2/cybersecurity",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Audio & Podcast",
+          "slug": "audio-podcast",
+          "path": "s2/audio-podcast",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Safer Internet Day 2027",
+          "slug": "safer-internet-day-2027",
+          "path": "s2/safer-internet-day-2027",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "extension",
+          "note": "Special-event extension unit (Safer Internet Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "Data Protection Day 2027",
+          "slug": "data-protection-day-2027",
+          "path": "s2/data-protection-day-2027",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "extension",
+          "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        }
+      ]
+    },
+    "S3": {
+      "syllabus_reference": "ICT S1-S5, 2014-01-D-49-en-5 (competency-based)",
+      "subjects": [
+        {
+          "name": "Scratch",
+          "slug": "scratch",
+          "path": "s3/scratch",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Tinkercad",
+          "slug": "tinkercad",
+          "path": "s3/tinkercad",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "LEGO Education SPIKE",
+          "slug": "lego-spike",
+          "path": "s3/lego-spike",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Turtle",
+          "slug": "turtle",
+          "path": "s3/turtle",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Excel",
+          "slug": "excel",
+          "path": "s3/excel",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Access",
+          "slug": "access",
+          "path": "s3/access",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Photoshop",
+          "slug": "photoshop",
+          "path": "s3/photoshop",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Web Design",
+          "slug": "web-design",
+          "path": "s3/web-design",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "micro:bit",
+          "slug": "microbit",
+          "path": "s3/microbit",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "App Inventor",
+          "slug": "app-inventor",
+          "path": "s3/app-inventor",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Game Design",
+          "slug": "game-design",
+          "path": "s3/game-design",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Safer Internet Day 2027",
+          "slug": "safer-internet-day-2027",
+          "path": "s3/safer-internet-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Special-event extension unit (Safer Internet Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "Data Protection Day 2027",
+          "slug": "data-protection-day-2027",
+          "path": "s3/data-protection-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        }
+      ]
+    },
+    "S4": {
+      "syllabus_reference": "ICT S1-S5, 2014-01-D-49-en-5 (competency-based)",
+      "subjects": [
+        {
+          "name": "Python S4",
+          "slug": "python",
+          "path": "s4/python",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "HTML & CSS S4",
+          "slug": "html-css",
+          "path": "s4/html-css",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Arduino",
+          "slug": "arduino",
+          "path": "s4/arduino",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Cybersecurity & Encryption",
+          "slug": "cybersecurity",
+          "path": "s4/cybersecurity",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Vector Graphics",
+          "slug": "vector-graphics",
+          "path": "s4/vector-graphics",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Word Advanced",
+          "slug": "word-advanced",
+          "path": "s4/word-advanced",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Safer Internet Day 2027",
+          "slug": "safer-internet-day-2027",
+          "path": "s4/safer-internet-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Special-event extension unit (Safer Internet Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "Data Protection Day 2027",
+          "slug": "data-protection-day-2027",
+          "path": "s4/data-protection-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        }
+      ]
+    },
+    "S5": {
+      "syllabus_reference": "ICT S1-S5, 2014-01-D-49-en-5 (competency-based)",
+      "subjects": [
+        {
+          "name": "Python S5",
+          "slug": "python",
+          "path": "s5/python",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "SQL",
+          "slug": "sql",
+          "path": "s5/sql",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "HTML & CSS S5",
+          "slug": "html-css",
+          "path": "s5/html-css",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Excel",
+          "slug": "excel",
+          "path": "s5/excel",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Blender",
+          "slug": "blender",
+          "path": "s5/blender",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "JavaScript",
+          "slug": "javascript",
+          "path": "s5/javascript",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Networking",
+          "slug": "networking",
+          "path": "s5/networking",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "AI & Data Science",
+          "slug": "ai-data-science",
+          "path": "s5/ai-data-science",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Git & GitHub",
+          "slug": "git-github",
+          "path": "s5/git-github",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "UX/UI Design",
+          "slug": "ux-ui-design",
+          "path": "s5/ux-ui-design",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "APIs & Web Data",
+          "slug": "apis-web-data",
+          "path": "s5/apis-web-data",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus"
+        },
+        {
+          "name": "Safer Internet Day 2027",
+          "slug": "safer-internet-day-2027",
+          "path": "s5/safer-internet-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Special-event extension unit (Safer Internet Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "Data Protection Day 2027",
+          "slug": "data-protection-day-2027",
+          "path": "s5/data-protection-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        }
+      ]
+    },
+    "S6": {
+      "syllabus_reference": "ICT Complementary S6-S7, 2019-05-D-24-en-2 (eight official topics; school chooses at least four)",
+      "subjects": [
+        {
+          "name": "Networks",
+          "slug": "networks",
+          "path": "s6/networks",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Object-Oriented Programming",
+          "slug": "oop",
+          "path": "s6/oop",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Algorithms & Data Structures",
+          "slug": "algorithms",
+          "path": "s6/algorithms",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Teacher-chosen extension: not one of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Advanced Web Design",
+          "slug": "advanced-web",
+          "path": "s6/advanced-web",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Advanced Databases",
+          "slug": "advanced-databases",
+          "path": "s6/advanced-databases",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Cybersecurity & Society",
+          "slug": "cybersecurity-society",
+          "path": "s6/cybersecurity-society",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Teacher-chosen extension: not one of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Data Protection Day 2027",
+          "slug": "data-protection-day-2027",
+          "path": "s6/data-protection-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        }
+      ]
+    },
+    "S7": {
+      "syllabus_reference": "ICT Complementary S6-S7, 2019-05-D-24-en-2 (eight official topics; school chooses at least four)",
+      "subjects": [
+        {
+          "name": "Multimedia Projects",
+          "slug": "multimedia",
+          "path": "s7/multimedia",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Advanced Word Processing",
+          "slug": "advanced-word",
+          "path": "s7/advanced-word",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Advanced Spreadsheets",
+          "slug": "advanced-spreadsheets",
+          "path": "s7/advanced-spreadsheets",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Computer Graphics 3D",
+          "slug": "computer-graphics",
+          "path": "s7/computer-graphics",
+          "languages": [
+            "en"
+          ],
+          "classification": "syllabus",
+          "note": "One of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "AI & Data",
+          "slug": "ai-data",
+          "path": "s7/ai-data",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Teacher-chosen extension: not one of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Final Project",
+          "slug": "final-project",
+          "path": "s7/final-project",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Teacher-chosen extension: not one of the eight official ICT Complementary topics."
+        },
+        {
+          "name": "Data Protection Day 2027",
+          "slug": "data-protection-day-2027",
+          "path": "s7/data-protection-day-2027",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        }
+      ]
+    }
+  }
+}
