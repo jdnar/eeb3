@@ -30,7 +30,7 @@
       });
   }
   function poolForScope(bank, scope) {
-    if (scope === 's7-prebac') {  // ict-prebac: all published S7 questions
+    if (scope === 's7-prebac' || scope === 's7-bac') {  // ict-prebac + ict-index-examen: core S7 questions
       return bank.filter(function (entry) { return entry.year === 'S7' && entry.subjectKey !== 's7/data-protection-day-2027'; });
     }
     return bank.filter(function (entry) {
@@ -123,6 +123,16 @@
   scopeSelect.addEventListener('change', syncPrebacNote);
   syncPrebacNote();
   // ict-prebac:end
+  // ict-index-examen:start
+  // BAC scope (s7-bac): same core S7 bank as Pre-Bac, chosen from the
+  // BAC button inside S7; its note shows only for that scope.
+  var bacNote = document.getElementById('bac-note');
+  function syncBacNote() {
+    if (bacNote) bacNote.hidden = scopeSelect.value !== 's7-bac';
+  }
+  scopeSelect.addEventListener('change', syncBacNote);
+  syncBacNote();
+  // ict-index-examen:end
   refreshPoolNote();
 
   function formatTime(ms) {

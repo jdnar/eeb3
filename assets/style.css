@@ -326,3 +326,29 @@ img, svg, video, iframe { max-width: 100%; }
   .content { padding: 28px 24px 60px; }
 }
 /* ict-tablet:end */
+
+/* ict-index-examen:start */
+/* Exam mode inside each subject (sidebar link) + Pre-Bac/BAC buttons
+   inside S7, like Maths. Home keeps continue/search/progress/review
+   below the year buttons; no exam links there. */
+.sidebar .sidebar-exam { margin: 16px 0 0; }
+.sidebar .sidebar-exam a { display: flex; align-items: center;
+  min-height: 44px; padding: 8px 12px; border: 1px solid var(--border);
+  border-radius: 999px; background: var(--bg); color: var(--text);
+  font-weight: 600; }
+.sidebar .sidebar-exam a:hover, .sidebar .sidebar-exam a:focus-visible {
+  border-color: var(--accent); text-decoration: none; }
+.s7-exam-grid { max-width: 980px; margin: -36px auto 60px; padding: 0 24px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px; }
+.s7-exam-btn { flex-direction: column; gap: 6px; }
+.s7-exam-btn small { font-size: 1rem; font-weight: 600;
+  color: var(--muted); letter-spacing: 0; }
+.s7-exam-btn.bac-btn { border: 2px solid var(--accent); }
+@media (max-width: 560px) {
+  .s7-exam-grid { gap: 14px; padding: 0 16px; }
+}
+@media print {
+  .sidebar .sidebar-exam, .s7-exam-grid { display: none !important; }
+}
+/* ict-index-examen:end */
