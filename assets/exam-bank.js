@@ -106,6 +106,23 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "You are making a wide poster with a big table. Which orientation fits best?",
+  "options": [
+   "Portrait, because it is taller",
+   "Landscape, because the page is wider",
+   "It makes no difference",
+   "Portrait, because posters are always tall"
+  ],
+  "correct": 1,
+  "explanation": "Landscape turns the page sideways, giving a wide table or poster more room across.",
+  "subject": "Word",
+  "subjectKey": "s1/word",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/word/07-4-print-and-pdf.html",
+  "index": 0
+ },
+ {
   "question": "A list of your favourite animals, in no special order, should use…",
   "options": [
    "Giant letters",
@@ -2282,6 +2299,23 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "Tu fais une grande affiche avec un grand tableau. Quelle orientation convient le mieux ?",
+  "options": [
+   "Portrait, parce qu'il est plus haut",
+   "Paysage, parce que la page est plus large",
+   "Cela ne change rien",
+   "Portrait, parce que les affiches sont toujours hautes"
+  ],
+  "correct": 1,
+  "explanation": "Le paysage tourne la page sur le côté et donne plus de place en largeur à un tableau ou une affiche.",
+  "subject": "Word",
+  "subjectKey": "s1/fr/word",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/word/07-4-print-and-pdf.html",
+  "index": 0
+ },
+ {
   "question": "Une liste de tes animaux préférés, sans ordre spécial, doit utiliser…",
   "options": [
    "Des lettres géantes",
@@ -4456,6 +4490,23 @@ window.EEB3_EXAM_BANK = [
   "lang": "es",
   "page": "s1/es/word/04-exercises-formatting-1-6.html",
   "index": 5
+ },
+ {
+  "question": "Estás haciendo un cartel ancho con una tabla grande. ¿Qué orientación encaja mejor?",
+  "options": [
+   "Vertical, porque es más alta",
+   "Horizontal, porque la página es más ancha",
+   "No cambia nada",
+   "Vertical, porque los carteles siempre son altos"
+  ],
+  "correct": 1,
+  "explanation": "La horizontal gira la página de lado y da más sitio a lo ancho a una tabla o un cartel.",
+  "subject": "Word",
+  "subjectKey": "s1/es/word",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/word/07-4-print-and-pdf.html",
+  "index": 0
  },
  {
   "question": "Una lista de tus animales favoritos, sin un orden especial, debe usar…",
@@ -15950,6 +16001,23 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "Your GIF movement looks jumpy. What is the best fix?",
+  "options": [
+   "Export it as a PDF instead",
+   "Make the change between frames smaller and add more frames",
+   "Delete every second frame",
+   "Make the canvas much bigger"
+  ],
+  "correct": 1,
+  "explanation": "Smooth animation comes from small steps between frames; more frames with smaller moves remove the jumps.",
+  "subject": "Vector Graphics",
+  "subjectKey": "s4/vector-graphics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/vector-graphics/07-4-export-svg-png-pdf.html",
+  "index": 0
+ },
+ {
   "question": "Why put a tracing sketch on its own layer and lock it?",
   "options": [
    "So you can draw over it without moving or editing it by accident",
@@ -17495,6 +17563,23 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s5/blender/05-exercises-modelling-1-6.html",
   "index": 4
+ },
+ {
+  "question": "Your texture looks stretched on one face of the cube. What should you fix first?",
+  "options": [
+   "The render resolution",
+   "The UV unwrap of that face",
+   "The camera focal length",
+   "The file name of the picture"
+  ],
+  "correct": 1,
+  "explanation": "Stretching means that face got too little or too much space in the UV map; re-unwrap it so the skin lies flat evenly.",
+  "subject": "Blender",
+  "subjectKey": "s5/blender",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/blender/09-4-materials-and-lighting.html",
+  "index": 0
  },
  {
   "question": "You model half a house and want the other half generated. Which modifier, and what setting keeps the centre joined?",
@@ -19656,6 +19741,40 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "What stops a recursive method from calling itself forever?",
+  "options": [
+   "The UML diagram",
+   "A base case that is reached and returns without recursing",
+   "Making the method private",
+   "Using a bigger computer"
+  ],
+  "correct": 1,
+  "explanation": "The base case is the smallest problem, answered directly; every other call must move closer to it.",
+  "subject": "Object-Oriented Programming",
+  "subjectKey": "s6/oop",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/oop/07-designing-with-uml.html",
+  "index": 0
+ },
+ {
+  "question": "A folder tree has 1 root folder, 2 subfolders and 5 files in total. How many times is count_files() called?",
+  "options": [
+   "1 time",
+   "3 times — once per folder",
+   "5 times — once per file",
+   "8 times"
+  ],
+  "correct": 1,
+  "explanation": "The method runs once for each folder node: the root plus its 2 subfolders. Files are counted, not called.",
+  "subject": "Object-Oriented Programming",
+  "subjectKey": "s6/oop",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/oop/07-designing-with-uml.html",
+  "index": 1
+ },
+ {
   "question": "Binary search requires the list to be…",
   "options": [
    "Reversed",
@@ -20078,6 +20197,23 @@ window.EEB3_EXAM_BANK = [
   "year": "S6",
   "lang": "en",
   "page": "s6/advanced-web/05-cms-and-publishing.html",
+  "index": 0
+ },
+ {
+  "question": "Why must visitor input go through a prepared statement in PHP + SQL?",
+  "options": [
+   "It makes the page load in colour",
+   "It stops SQL injection: the input is treated as data, never as SQL code",
+   "It translates the page automatically",
+   "It removes the need for a database"
+  ],
+  "correct": 1,
+  "explanation": "A prepared statement sends the SQL structure and the values separately, so typed text can never change the query itself.",
+  "subject": "Advanced Web Design",
+  "subjectKey": "s6/advanced-web",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/advanced-web/07-web-apps-with-data.html",
   "index": 0
  },
  {
@@ -20895,6 +21031,23 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s7/multimedia/04-more-exercises-shooting-and-sound.html",
   "index": 5
+ },
+ {
+  "question": "What makes a poster work from across the corridor?",
+  "options": [
+   "Many small paragraphs",
+   "One strong image and a headline readable from far away",
+   "As many fonts as possible",
+   "A dark background with dark text"
+  ],
+  "correct": 1,
+  "explanation": "A poster is read at a distance and in seconds: one image, one big headline, few details.",
+  "subject": "Multimedia Projects",
+  "subjectKey": "s7/multimedia",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/multimedia/08-project-2-podcast-episode.html",
+  "index": 0
  },
  {
   "question": "A chapter title is bold, 16 pt, typed by hand. Why will it not appear in an automatic table of contents?",

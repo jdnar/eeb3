@@ -28,7 +28,50 @@
     def is_late(self, today):
         return today &gt; self.due_date</code></pre></div>
 <p>Notice the docstring: one sentence saying what the class is for. Future you — and your teammates — will be grateful.</p>
-<!-- ict-imagenes:start extra-c-window.svg --><figure class="diagram"><img src="images/extra-c-window.svg" alt="Designing with UML and Good Class Design: Reading a class box, Relationships, Good design habits, From diagram to code"><figcaption>The parts you use: Designing with UML and Good Class Design.</figcaption></figure><!-- ict-imagenes:end extra-c-window.svg -->
 <div class="callout important"><strong>Important: </strong>A diagram is a thinking tool, not decoration. If drawing it reveals that two classes need each other's private data, the design is wrong — fix the drawing, which is cheap, instead of the code, which is not.</div>
 
-<div class="pager"><a class="prev" href="06-project-1-model-a-library.html" rel="prev"><small>← Previous</small>Project 1: Model a School Library in Python</a><a class="next" href="08-project-2-a-small-game-or-simulation.html" rel="next"><small>Next →</small>Project 2: Build a Small Game or Simulation with Classes</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-total:start -->
+<h2>Advanced concepts: trees, recursion and conditions</h2>
+<p>Two advanced concepts from this topic deserve real practice here, not only a mention. A <strong>tree</strong> is data that branches: a root node with children, each of which can have children — folders inside folders, a family tree, the menu of a website. <strong>Recursion</strong> is a method that calls itself on a smaller version of the same problem, until a <strong>base case</strong> stops it. A <strong>condition</strong> (selection, an <code>if</code>) chooses which path the program takes — it is what checks for the base case:</p>
+<figure class="diagram"><img src="images/trees-recursion.svg" alt="Tree, recursion, base case and condition"><figcaption>Recursion walks a tree one smaller step at a time.</figcaption></figure>
+<div class="codeblock"><pre><code>class Folder:
+    def __init__(self, name):
+        self.name = name
+        self.children = []          # a tree: folders in folders
+
+    def count_files(self):
+        total = 0
+        for child in self.children:
+            if isinstance(child, Folder):   # condition / selection
+                total += child.count_files()  # recursion: smaller tree
+            else:
+                total += 1
+        return total                # base case: no children, loop ends</code></pre></div>
+<p>Every recursive method needs a base case it will actually reach. Without one, the calls never stop and Python raises <code>RecursionError</code>. Analysing recursion means asking: how many calls, and how deep? Counting files visits every node once, so the work grows with the number of nodes.</p>
+<p><strong>Your task:</strong> build a small folder tree of objects and count its files recursively; then write <code>factorial(n)</code> recursively with the base case <code>n == 0</code> and trace the calls for <code>factorial(4)</code> on paper.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> What stops a recursive method from calling itself forever?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The UML diagram</button>
+    <button type="button" class="quiz-opt" data-correct="true">A base case that is reached and returns without recursing</button>
+    <button type="button" class="quiz-opt">Making the method private</button>
+    <button type="button" class="quiz-opt">Using a bigger computer</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The base case is the smallest problem, answered directly; every other call must move closer to it.</div>
+</div>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> A folder tree has 1 root folder, 2 subfolders and 5 files in total. How many times is count_files() called?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">1 time</button>
+    <button type="button" class="quiz-opt" data-correct="true">3 times — once per folder</button>
+    <button type="button" class="quiz-opt">5 times — once per file</button>
+    <button type="button" class="quiz-opt">8 times</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The method runs once for each folder node: the root plus its 2 subfolders. Files are counted, not called.</div>
+</div>
+<!-- ict-syllabus-total:end -->
+<div class="pager"><a class="prev" href="06-project-1-model-a-library.html" rel="prev"><small>← Previous</small>Project 1: Model a School Library in Python</a><a class="next" href="08-project-2-a-small-game-or-simulation.html" rel="next"><small>Next →</small>Project 2: Build a Small Game or Simulation with Classes</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

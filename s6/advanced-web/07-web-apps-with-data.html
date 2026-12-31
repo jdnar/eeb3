@@ -21,4 +21,35 @@ async function loadBooks() {
 <p>A static site or single-page app with no accounts can be hosted almost anywhere and is very safe. The moment you add logins, personal data or payments, you need a properly maintained back end — which is why school projects publish through teacher-controlled routes and keep personal data out entirely.</p>
 <div class="callout tip"><strong>Tip: </strong>Design rule of thumb: the browser proposes, the server disposes. Anything that must be true — prices, permissions, validation — is decided on the server, no matter what the page displays.</div>
 
-<div class="pager"><a class="prev" href="06-project-1-interactive-web-app.html" rel="prev"><small>← Previous</small>Project 1: Build an Interactive Web App</a><a class="next" href="08-project-2-publish-a-site.html" rel="next"><small>Next →</small>Project 2: Prepare and Publish a Small Site</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-total:start -->
+<h2>Build it: an interactive page with PHP and SQL</h2>
+<p>JavaScript runs in the browser; <strong>PHP</strong> runs on the server, which is why it can read and write a <strong>SQL database</strong> safely. The classic interactive page is a loop: form → PHP → database → page.</p>
+<figure class="diagram"><img src="images/php-sql.svg" alt="Form, PHP on the server, SQL database and the page showing results"><figcaption>The server-side loop behind guestbooks, shops and logins.</figcaption></figure>
+<div class="codeblock"><pre><code>&lt;form method="post" action="save.php"&gt;
+  &lt;input name="name" required&gt;
+  &lt;button&gt;Sign the guestbook&lt;/button&gt;
+&lt;/form&gt;
+
+&lt;?php
+// save.php — runs on the server, never in the browser
+$db = new PDO("sqlite:guestbook.db");
+$stmt = $db-&gt;prepare("INSERT INTO entries (name) VALUES (?)");
+$stmt-&gt;execute([$_POST["name"]]);   // prepared: safe from SQL injection
+echo "Thanks for signing!";
+?&gt;</code></pre></div>
+<p>Reading back is the mirror image: PHP runs a <code>SELECT</code>, loops over the rows and prints them into HTML. Two safety rules never change: use <strong>prepared statements</strong> for anything a visitor typed, and never put database passwords in the page. In a <strong>CMS</strong> the same loop is hidden behind buttons: <strong>adding content</strong> means an author fills a form, the CMS stores it in its database, and every visitor's page is built from those rows — which is why managing users and roles matters.</p>
+<p><strong>Your task:</strong> on the school server or a local PHP setup, build the guestbook above: one form, one table, one page that lists the entries newest first. Publishing it on the www stays under teacher control.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Why must visitor input go through a prepared statement in PHP + SQL?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It makes the page load in colour</button>
+    <button type="button" class="quiz-opt" data-correct="true">It stops SQL injection: the input is treated as data, never as SQL code</button>
+    <button type="button" class="quiz-opt">It translates the page automatically</button>
+    <button type="button" class="quiz-opt">It removes the need for a database</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A prepared statement sends the SQL structure and the values separately, so typed text can never change the query itself.</div>
+</div>
+<!-- ict-syllabus-total:end -->
+<div class="pager"><a class="prev" href="06-project-1-interactive-web-app.html" rel="prev"><small>← Previous</small>Project 1: Build an Interactive Web App</a><a class="next" href="08-project-2-publish-a-site.html" rel="next"><small>Next →</small>Project 2: Prepare and Publish a Small Site</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

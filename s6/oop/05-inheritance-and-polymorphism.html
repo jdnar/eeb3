@@ -44,6 +44,7 @@ sav = SavingsAccount(&quot;Mia&quot;, 1000)
 print(sav.add_interest())   # 1020.0</code></pre></div>
 <h2>3.2 Polymorphism: same message, different behaviour</h2>
 <p><strong>Polymorphism</strong> means one piece of code can work with many types, because they share an interface. A loop that calls <code>speak()</code> does not care whether each animal is a dog, cat or parrot:</p>
+<!-- ict-imagenes:start extra-c-window.svg --><figure class="diagram"><img src="images/extra-c-window.svg" alt="Inheritance and Polymorphism: Building a subclass, Polymorphism, Inheritance or composition?, String representation"><figcaption>The parts you use: Inheritance and Polymorphism.</figcaption></figure><!-- ict-imagenes:end extra-c-window.svg -->
 <div class="codeblock"><pre><code>animals = [Dog(&quot;Rex&quot;), Cat(&quot;Luna&quot;), Animal(&quot;Blob&quot;)]
 for animal in animals:
     print(animal.speak())

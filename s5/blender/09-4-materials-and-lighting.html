@@ -14,4 +14,28 @@
 <div class="tablewrap"><table><thead><tr><th scope="col"><strong>Light</strong></th><th scope="col"><strong>Behaviour</strong></th><th scope="col"><strong>Use for</strong></th></tr></thead><tbody><tr><td>Sun</td><td>Parallel rays from one direction</td><td>Outdoor daylight</td></tr><tr><td>Point</td><td>Shines in all directions from a point</td><td>Lamps, candles</td></tr><tr><td>Spot</td><td>A cone of light</td><td>Stage lights, torches</td></tr><tr><td>Area</td><td>Soft light from a rectangle</td><td>Studio photography, windows</td></tr></tbody></table></div>
 <p>Every light has a <strong>power</strong> (strength) and a <strong>colour</strong>. A classic setup is three-point lighting: a strong <em>key</em> light, a weaker <em>fill</em> from the other side, and a <em>rim</em> light behind for separation. The <strong>World</strong> background also adds ambient light and colour — set it in the World properties.</p>
 <div class="callout tip"><strong>Tip: </strong>If your scene looks flat, it is usually the lighting, not the model. Move the key light to the side so shadows reveal the shapes.</div>
-<div class="pager"><a class="prev" href="08-project-1-low-poly-house.html" rel="prev"><small>← Previous</small>Project 1: Low-Poly House</a><a class="next" href="10-5-camera-and-rendering.html" rel="next"><small>Next →</small>5. Camera and Rendering</a></div></article></main></div><script src="../../assets/app.js"></script></body></html>
+<!-- ict-syllabus-total:start -->
+<h2>Put a picture on a 3D object: image textures</h2>
+<p>Colour, roughness and metallic make a material, but a <strong>texture</strong> wraps a real picture — brick, wood, a label, a face — around the object:</p>
+<figure class="diagram"><img src="images/image-texture.svg" alt="UV unwrap, image texture, shader editor and render"><figcaption>The picture is wrapped onto the shape.</figcaption></figure>
+<ol>
+<li>Select the object, go to <strong>UV Editing</strong> and <strong>unwrap</strong> it: Blender flattens the object's skin into a 2D map, like peeling an orange flat.</li>
+<li>In the <strong>Shader Editor</strong>, add an <strong>Image Texture</strong> node and open your picture (use one you made or a free-licence image, and credit it).</li>
+<li>Connect the node's <strong>Color</strong> output to the <strong>Base Color</strong> of the Principled BSDF.</li>
+<li>Check the result in Material Preview: if the picture is stretched, the unwrap needs fixing, not the picture.</li>
+</ol>
+<p><strong>Your task:</strong> wrap an image texture onto a cube or your low-poly house — a brick wall, a poster on a wall or a label on a box — and render one still.</p>
+<h3>Quick check</h3>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Your texture looks stretched on one face of the cube. What should you fix first?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The render resolution</button>
+    <button type="button" class="quiz-opt" data-correct="true">The UV unwrap of that face</button>
+    <button type="button" class="quiz-opt">The camera focal length</button>
+    <button type="button" class="quiz-opt">The file name of the picture</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Stretching means that face got too little or too much space in the UV map; re-unwrap it so the skin lies flat evenly.</div>
+</div>
+<!-- ict-syllabus-total:end -->
+<div class="pager"><a class="prev" href="08-project-1-low-poly-house.html" rel="prev"><small>← Previous</small>Project 1: Low-Poly House</a><a class="next" href="10-5-camera-and-rendering.html" rel="next"><small>Next →</small>5. Camera and Rendering</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>
