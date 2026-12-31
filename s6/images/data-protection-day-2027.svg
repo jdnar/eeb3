@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+<title id="title">Data Protection Day 2027</title>
+<rect width="240" height="240" rx="34" fill="#f3efff"/>
+<path d="M120 24l72 26v56c0 50-32 80-72 100-40-20-72-50-72-100V50z" fill="#7c3aed"/>
+<rect x="88" y="104" width="64" height="52" rx="10" fill="#ffffff"/>
+<path d="M100 104V88a20 20 0 0 1 40 0v16" fill="none" stroke="#ffffff" stroke-width="11"/>
+<circle cx="120" cy="126" r="8" fill="#7c3aed"/>
+<rect x="116" y="126" width="8" height="17" rx="4" fill="#7c3aed"/>
+<text x="120" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2b1650">28 JAN 2027</text>
+</svg>

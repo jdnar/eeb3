@@ -2010,6 +2010,176 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "Which of these is personal data that you should keep private?",
+  "options": [
+   "Your home address",
+   "Your favourite colour",
+   "Your favourite sport",
+   "The name of a book you like"
+  ],
+  "correct": 0,
+  "explanation": "Your home address shows where you live, so it must stay private. Favourite colours, sports and books do not identify or locate you.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "A new game asks for your full name, your school and a photo before you can play. What is the best thing to do?",
+  "options": [
+   "Type everything in quickly so you can start playing",
+   "Do not enter anything until a trusted adult has checked it with you",
+   "Enter your best friend&#x27;s name, school and photo instead",
+   "Enter only the photo, because photos are never personal data"
+  ],
+  "correct": 1,
+  "explanation": "Full name, school and photo together can identify you. A trusted adult can check whether the game really needs them.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Which password is the strongest?",
+  "options": [
+   "Your date of birth",
+   "password123",
+   "purple-tiger-rides-a-bicycle-7",
+   "Your pet&#x27;s name"
+  ],
+  "correct": 2,
+  "explanation": "A long, unusual sentence is much harder to guess than a birthday, a pet&#x27;s name or a common password like password123.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Your best friend asks for your password so they can play on your account. What should you do?",
+  "options": [
+   "Share it, because best friends always keep secrets",
+   "Share it, but only for one day",
+   "Swap passwords so it is fair",
+   "Say no: passwords stay private, even for best friends"
+  ],
+  "correct": 3,
+  "explanation": "A password is a key to your account. Even good friends should not have it, because accounts can be misused or shared further.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A player you do not know asks in a game chat: “Where do you live?” What is the best answer?",
+  "options": [
+   "Do not answer, and tell a trusted adult",
+   "Tell them your street, but not your house number",
+   "Tell them your town and your school",
+   "Ask them where they live first, then answer"
+  ],
+  "correct": 0,
+  "explanation": "Where you live is private. Do not answer strangers, and tell a trusted adult that someone asked.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "You sent a photo of yourself by mistake and now you feel worried. What should you do?",
+  "options": [
+   "Say nothing and hope nobody notices",
+   "Tell a trusted adult straight away",
+   "Send more photos so the first one matters less",
+   "Delete your account and tell nobody"
+  ],
+  "correct": 1,
+  "explanation": "Telling a trusted adult quickly is the safest step. You will not be in trouble for asking for help.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Which of these is usually fine to share in a class activity?",
+  "options": [
+   "Your home address",
+   "Your password",
+   "Your favourite animal",
+   "Your phone number"
+  ],
+  "correct": 2,
+  "explanation": "Your favourite animal does not identify or locate you. Your address, password and phone number must stay private.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Why should you think carefully before posting a photo of yourself?",
+  "options": [
+   "Photos disappear by themselves after one hour",
+   "Only your friends can ever see a posted photo",
+   "Deleting a photo always removes every copy",
+   "Other people can copy, save or share it, even if you delete it later"
+  ],
+  "correct": 3,
+  "explanation": "Once a photo is posted, others can copy or screenshot it. Deleting your copy does not delete theirs.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "A message says you have won a prize and asks for your address and phone number. What should you do?",
+  "options": [
+   "Reply quickly before the prize runs out",
+   "Do not reply, and show the message to a trusted adult",
+   "Send your address but not your phone number",
+   "Send a friend&#x27;s address and phone number"
+  ],
+  "correct": 1,
+  "explanation": "Prize messages asking for personal data are usually tricks. Do not reply, and show a trusted adult.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Someone you do not know online asks you to keep your chats secret from adults. What should you do?",
+  "options": [
+   "Keep the secret, because they asked politely",
+   "Keep chatting, but only during the day",
+   "Stop chatting and tell a trusted adult",
+   "Tell only a friend, never an adult"
+  ],
+  "correct": 2,
+  "explanation": "Safe people do not ask children to keep secrets from adults. Stop and tell a trusted adult straight away.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/data-protection-day-2027",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/data-protection-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Word est un programme pour…",
   "options": [
    "Envoyer des e-mails",
@@ -4013,6 +4183,176 @@ window.EEB3_EXAM_BANK = [
   "year": "S1",
   "lang": "fr",
   "page": "s1/fr/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
+  "question": "Laquelle de ces informations est une donnée personnelle à garder privée ?",
+  "options": [
+   "Ton adresse",
+   "Ta couleur préférée",
+   "Ton sport préféré",
+   "Le titre d&#x27;un livre que tu aimes"
+  ],
+  "correct": 0,
+  "explanation": "Ton adresse montre où tu habites, elle doit donc rester privée. Une couleur, un sport ou un livre préférés ne t&#x27;identifient pas et ne te localisent pas.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Un nouveau jeu demande ton nom complet, ton école et une photo avant de jouer. Que vaut-il mieux faire ?",
+  "options": [
+   "Tout taper vite pour commencer à jouer",
+   "Ne rien saisir tant qu&#x27;un adulte de confiance ne l&#x27;a pas vérifié avec toi",
+   "Saisir le nom, l&#x27;école et la photo de ton meilleur ami à la place",
+   "Saisir seulement la photo, car les photos ne sont jamais des données personnelles"
+  ],
+  "correct": 1,
+  "explanation": "Le nom complet, l&#x27;école et la photo ensemble peuvent t&#x27;identifier. Un adulte de confiance peut vérifier si le jeu en a vraiment besoin.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Quel mot de passe est le plus fort ?",
+  "options": [
+   "Ta date de naissance",
+   "motdepasse123",
+   "tigre-violet-roule-a-velo-7",
+   "Le nom de ton animal"
+  ],
+  "correct": 2,
+  "explanation": "Une phrase longue et inhabituelle est beaucoup plus difficile à deviner qu&#x27;une date de naissance, le nom d&#x27;un animal ou un mot de passe courant comme motdepasse123.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Ton meilleur ami demande ton mot de passe pour jouer sur ton compte. Que dois-tu faire ?",
+  "options": [
+   "Le partager, car les meilleurs amis gardent toujours les secrets",
+   "Le partager, mais seulement pour un jour",
+   "Échanger vos mots de passe pour que ce soit juste",
+   "Dire non : les mots de passe restent privés, même pour les meilleurs amis"
+  ],
+  "correct": 3,
+  "explanation": "Un mot de passe est la clé de ton compte. Même les bons amis ne doivent pas l&#x27;avoir, car un compte peut être mal utilisé ou partagé plus loin.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un joueur que tu ne connais pas demande dans le tchat d&#x27;un jeu : « Où habites-tu ? » Quelle est la meilleure réponse ?",
+  "options": [
+   "Ne pas répondre et prévenir un adulte de confiance",
+   "Lui dire ta rue, mais pas ton numéro de maison",
+   "Lui dire ta ville et ton école",
+   "Lui demander d&#x27;abord où il habite, puis répondre"
+  ],
+  "correct": 0,
+  "explanation": "L&#x27;endroit où tu habites est privé. Ne réponds pas aux inconnus et préviens un adulte de confiance que quelqu&#x27;un a posé la question.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Tu as envoyé une photo de toi par erreur et tu es inquiet. Que dois-tu faire ?",
+  "options": [
+   "Ne rien dire et espérer que personne ne remarque",
+   "Prévenir tout de suite un adulte de confiance",
+   "Envoyer d&#x27;autres photos pour que la première compte moins",
+   "Supprimer ton compte et ne le dire à personne"
+  ],
+  "correct": 1,
+  "explanation": "Prévenir vite un adulte de confiance est l&#x27;étape la plus sûre. Tu n&#x27;auras pas d&#x27;ennuis pour avoir demandé de l&#x27;aide.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Laquelle de ces informations peut en général se partager dans une activité de classe ?",
+  "options": [
+   "Ton adresse",
+   "Ton mot de passe",
+   "Ton animal préféré",
+   "Ton numéro de téléphone"
+  ],
+  "correct": 2,
+  "explanation": "Ton animal préféré ne t&#x27;identifie pas et ne te localise pas. Ton adresse, ton mot de passe et ton numéro de téléphone doivent rester privés.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Pourquoi faut-il bien réfléchir avant de publier une photo de toi ?",
+  "options": [
+   "Les photos disparaissent toutes seules au bout d&#x27;une heure",
+   "Seuls tes amis peuvent voir une photo publiée",
+   "Supprimer une photo efface toujours toutes les copies",
+   "D&#x27;autres peuvent la copier, l&#x27;enregistrer ou la partager, même si tu la supprimes ensuite"
+  ],
+  "correct": 3,
+  "explanation": "Une fois une photo publiée, d&#x27;autres peuvent la copier ou faire une capture d&#x27;écran. Supprimer ta copie ne supprime pas les leurs.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Un message dit que tu as gagné un prix et demande ton adresse et ton numéro de téléphone. Que dois-tu faire ?",
+  "options": [
+   "Répondre vite avant que le prix ne disparaisse",
+   "Ne pas répondre et montrer le message à un adulte de confiance",
+   "Envoyer ton adresse mais pas ton numéro de téléphone",
+   "Envoyer l&#x27;adresse et le numéro d&#x27;un ami"
+  ],
+  "correct": 1,
+  "explanation": "Les messages de prix qui demandent des données personnelles sont en général des pièges. Ne réponds pas et montre le message à un adulte de confiance.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Une personne que tu ne connais pas en ligne te demande de garder vos discussions secrètes pour les adultes. Que dois-tu faire ?",
+  "options": [
+   "Garder le secret, car elle l&#x27;a demandé poliment",
+   "Continuer à discuter, mais seulement pendant la journée",
+   "Arrêter la discussion et prévenir un adulte de confiance",
+   "Le dire seulement à un ami, jamais à un adulte"
+  ],
+  "correct": 2,
+  "explanation": "Les personnes sûres ne demandent pas aux enfants de garder des secrets pour les adultes. Arrête et préviens tout de suite un adulte de confiance.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/fr/data-protection-day-2027",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/data-protection-day-2027/02-exercises.html",
   "index": 9
  },
  {
@@ -6022,6 +6362,176 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "¿Cuál de estos es un dato personal que debes mantener privado?",
+  "options": [
+   "Tu dirección",
+   "Tu color favorito",
+   "Tu deporte favorito",
+   "El título de un libro que te gusta"
+  ],
+  "correct": 0,
+  "explanation": "Tu dirección muestra dónde vives, así que debe mantenerse privada. Un color, un deporte o un libro favoritos no te identifican ni te localizan.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Un juego nuevo te pide tu nombre completo, tu colegio y una foto antes de jugar. ¿Qué es lo mejor que puedes hacer?",
+  "options": [
+   "Escribirlo todo rápidamente para empezar a jugar",
+   "No escribir nada hasta que un adulto de confianza lo haya comprobado contigo",
+   "Escribir el nombre, el colegio y la foto de tu mejor amigo en su lugar",
+   "Escribir solo la foto, porque las fotos nunca son datos personales"
+  ],
+  "correct": 1,
+  "explanation": "El nombre completo, el colegio y la foto juntos pueden identificarte. Un adulto de confianza puede comprobar si el juego los necesita de verdad.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "¿Qué contraseña es la más fuerte?",
+  "options": [
+   "Tu fecha de nacimiento",
+   "contrasena123",
+   "tigre-morado-monta-en-bici-7",
+   "El nombre de tu mascota"
+  ],
+  "correct": 2,
+  "explanation": "Una frase larga y poco común es mucho más difícil de adivinar que una fecha de nacimiento, el nombre de una mascota o una contraseña común como contrasena123.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Tu mejor amigo te pide tu contraseña para jugar en tu cuenta. ¿Qué debes hacer?",
+  "options": [
+   "Compartirla, porque los mejores amigos siempre guardan los secretos",
+   "Compartirla, pero solo por un día",
+   "Intercambiar vuestras contraseñas para que sea justo",
+   "Decir que no: las contraseñas se mantienen privadas, incluso para los mejores amigos"
+  ],
+  "correct": 3,
+  "explanation": "Una contraseña es la llave de tu cuenta. Ni siquiera los buenos amigos deben tenerla, porque una cuenta puede usarse mal o compartirse más lejos.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un jugador que no conoces pregunta en el chat de un juego: «¿Dónde vives?». ¿Cuál es la mejor respuesta?",
+  "options": [
+   "No responder y avisar a un adulto de confianza",
+   "Decirle tu calle, pero no tu número de casa",
+   "Decirle tu ciudad y tu colegio",
+   "Preguntarle primero dónde vive él y luego responder"
+  ],
+  "correct": 0,
+  "explanation": "Dónde vives es privado. No respondas a desconocidos y avisa a un adulto de confianza de que alguien lo ha preguntado.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Has enviado una foto tuya por error y ahora estás preocupado. ¿Qué debes hacer?",
+  "options": [
+   "No decir nada y esperar que nadie se dé cuenta",
+   "Avisar enseguida a un adulto de confianza",
+   "Enviar más fotos para que la primera importe menos",
+   "Borrar tu cuenta y no decírselo a nadie"
+  ],
+  "correct": 1,
+  "explanation": "Avisar rápidamente a un adulto de confianza es el paso más seguro. No te meterás en problemas por pedir ayuda.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "¿Cuál de estos datos se puede compartir normalmente en una actividad de clase?",
+  "options": [
+   "Tu dirección",
+   "Tu contraseña",
+   "Tu animal favorito",
+   "Tu número de teléfono"
+  ],
+  "correct": 2,
+  "explanation": "Tu animal favorito no te identifica ni te localiza. Tu dirección, tu contraseña y tu número de teléfono deben mantenerse privados.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "¿Por qué debes pensar bien antes de publicar una foto tuya?",
+  "options": [
+   "Las fotos desaparecen solas al cabo de una hora",
+   "Solo tus amigos pueden ver una foto publicada",
+   "Borrar una foto siempre elimina todas las copias",
+   "Otros pueden copiarla, guardarla o compartirla, aunque la borres después"
+  ],
+  "correct": 3,
+  "explanation": "Una vez publicada una foto, otros pueden copiarla o hacer una captura de pantalla. Borrar tu copia no borra las suyas.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Un mensaje dice que has ganado un premio y te pide tu dirección y tu número de teléfono. ¿Qué debes hacer?",
+  "options": [
+   "Responder rápidamente antes de que se acabe el premio",
+   "No responder y enseñar el mensaje a un adulto de confianza",
+   "Enviar tu dirección pero no tu número de teléfono",
+   "Enviar la dirección y el número de un amigo"
+  ],
+  "correct": 1,
+  "explanation": "Los mensajes de premios que piden datos personales suelen ser engaños. No respondas y enséñaselo a un adulto de confianza.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Una persona que no conoces en línea te pide que mantengas vuestros chats en secreto para los adultos. ¿Qué debes hacer?",
+  "options": [
+   "Guardar el secreto, porque lo ha pedido con educación",
+   "Seguir chateando, pero solo durante el día",
+   "Dejar de chatear y avisar a un adulto de confianza",
+   "Decírselo solo a un amigo, nunca a un adulto"
+  ],
+  "correct": 2,
+  "explanation": "Las personas seguras no piden a los niños que guarden secretos para los adultos. Para y avisa enseguida a un adulto de confianza.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s1/es/data-protection-day-2027",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/data-protection-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Using styles (Title, Heading 1, Normal) means…",
   "options": [
    "The document prints faster",
@@ -7821,6 +8331,176 @@ window.EEB3_EXAM_BANK = [
   "year": "S2",
   "lang": "en",
   "page": "s2/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
+  "question": "What is an app permission?",
+  "options": [
+   "Your approval for an app to use something like your camera, location or contacts",
+   "A rule that says you must accept everything an app asks",
+   "The price you pay to download an app",
+   "A message that only adults are allowed to read"
+  ],
+  "correct": 0,
+  "explanation": "A permission is your approval to share data or device features. You can say yes, limit it, or say no.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "A simple torch app asks for access to your contacts and your location. What is the best reaction?",
+  "options": [
+   "Allow both, because every app needs them",
+   "Refuse: a torch does not need your contacts or location",
+   "Allow contacts but not location, to be fair",
+   "Allow both and delete the app next week"
+  ],
+  "correct": 1,
+  "explanation": "Permissions should match what the app does. A torch needs neither contacts nor location, so refuse them.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A map app needs your location to give you directions. What is the safest choice?",
+  "options": [
+   "Always allow location, day and night",
+   "Allow location and also share your contacts",
+   "Allow location only while using the app",
+   "Never use maps again"
+  ],
+  "correct": 2,
+  "explanation": "“Only while using the app” gives the map what it needs, without tracking you the rest of the time.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "You post a public photo of yourself in school uniform, in front of the school gate. What is the risk?",
+  "options": [
+   "There is no risk if the photo looks nice",
+   "Only your friends can see public photos",
+   "The risk disappears if you add a filter",
+   "Strangers can work out your school and your daily routine"
+  ],
+  "correct": 3,
+  "explanation": "Uniforms, signs and places in photos reveal personal data. Public photos can show strangers where to find you.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A friend tags you in a public photo that you do not want everyone to see. What should you do?",
+  "options": [
+   "Untag yourself and ask your friend to remove it or make it private",
+   "Tag your friend in an even worse photo",
+   "Say nothing, because tagged photos cannot be changed",
+   "Share the photo with even more people"
+  ],
+  "correct": 0,
+  "explanation": "You have a say in photos of you. Untag, ask for removal, and check your tag settings; ask an adult if your friend refuses.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "You allowed a permission last month and have changed your mind. Where can you change it?",
+  "options": [
+   "Nowhere: permissions can never be changed",
+   "In the privacy settings of your device or the app",
+   "Only by buying a new phone",
+   "Only if the app sends you a message asking"
+  ],
+  "correct": 1,
+  "explanation": "Permissions are not forever. You can review and remove them at any time in the privacy settings.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Which account setting is the safest for an S2 student?",
+  "options": [
+   "A public account, so everyone can follow you",
+   "A public account with your school in your profile",
+   "A private account, visible only to people you know and accept",
+   "A private account that accepts every request"
+  ],
+  "correct": 2,
+  "explanation": "A private account with followers you actually know limits who sees your posts, photos and information.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "A game offers you free coins if you upload all your contacts. What should you do?",
+  "options": [
+   "Accept: free coins are always worth it",
+   "Upload only your family&#x27;s contacts",
+   "Upload them, then delete the game",
+   "Refuse: your contacts are other people&#x27;s personal data too"
+  ],
+  "correct": 3,
+  "explanation": "Your contacts contain other people&#x27;s names and numbers. Sharing them gives away their data, not just yours.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Before sharing a photo, what is the most important check?",
+  "options": [
+   "That the photo has a funny filter",
+   "The background: signs, house numbers, documents and location clues",
+   "That you are smiling enough",
+   "That the photo was taken today"
+  ],
+  "correct": 1,
+  "explanation": "Backgrounds leak personal data: street signs, plates, documents and places. Check before you share.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "An app update asks for a new permission that you do not understand. What is the best step?",
+  "options": [
+   "Accept quickly so the update finishes",
+   "Accept everything, because updates are always safe",
+   "Pause, check your privacy settings and ask a trusted adult before accepting",
+   "Give the app your password as well, to be sure"
+  ],
+  "correct": 2,
+  "explanation": "Updates can change what an app collects. If you do not understand a request, pause and ask a trusted adult.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/data-protection-day-2027",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/data-protection-day-2027/02-exercises.html",
   "index": 9
  },
  {
@@ -9626,6 +10306,176 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "Qu&#x27;est-ce qu&#x27;une autorisation d&#x27;application ?",
+  "options": [
+   "Ton accord pour qu&#x27;une application utilise par exemple ton appareil photo, ta position ou tes contacts",
+   "Une règle qui dit que tu dois accepter tout ce qu&#x27;une application demande",
+   "Le prix à payer pour télécharger une application",
+   "Un message que seuls les adultes ont le droit de lire"
+  ],
+  "correct": 0,
+  "explanation": "Une autorisation est ton accord pour partager des données ou des fonctions de l&#x27;appareil. Tu peux dire oui, la limiter ou dire non.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Une simple application lampe torche demande l&#x27;accès à tes contacts et à ta position. Quelle est la meilleure réaction ?",
+  "options": [
+   "Tout autoriser, car toutes les applications en ont besoin",
+   "Refuser : une lampe torche n&#x27;a besoin ni de tes contacts ni de ta position",
+   "Autoriser les contacts mais pas la position, pour être juste",
+   "Tout autoriser et supprimer l&#x27;application la semaine prochaine"
+  ],
+  "correct": 1,
+  "explanation": "Les autorisations doivent correspondre à ce que fait l&#x27;application. Une lampe torche n&#x27;a besoin ni des contacts ni de la position : refuse-les.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Une application de cartes a besoin de ta position pour te guider. Quel est le choix le plus sûr ?",
+  "options": [
+   "Toujours autoriser la position, jour et nuit",
+   "Autoriser la position et partager aussi tes contacts",
+   "Autoriser la position seulement pendant l&#x27;utilisation de l&#x27;application",
+   "Ne plus jamais utiliser de cartes"
+  ],
+  "correct": 2,
+  "explanation": "« Seulement pendant l&#x27;utilisation » donne à la carte ce qu&#x27;il lui faut, sans te suivre le reste du temps.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Tu publies une photo publique de toi en uniforme d&#x27;école, devant le portail de l&#x27;école. Quel est le risque ?",
+  "options": [
+   "Il n&#x27;y a aucun risque si la photo est jolie",
+   "Seuls tes amis peuvent voir les photos publiques",
+   "Le risque disparaît si tu ajoutes un filtre",
+   "Des inconnus peuvent découvrir ton école et tes habitudes quotidiennes"
+  ],
+  "correct": 3,
+  "explanation": "Les uniformes, les panneaux et les lieux sur les photos révèlent des données personnelles. Les photos publiques peuvent montrer aux inconnus où te trouver.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un ami t&#x27;identifie sur une photo publique que tu ne veux pas montrer à tout le monde. Que dois-tu faire ?",
+  "options": [
+   "Retirer ton identification et demander à ton ami de supprimer la photo ou de la rendre privée",
+   "Identifier ton ami sur une photo encore pire",
+   "Ne rien dire, car les photos identifiées ne peuvent pas changer",
+   "Partager la photo avec encore plus de monde"
+  ],
+  "correct": 0,
+  "explanation": "Tu as ton mot à dire sur les photos de toi. Retire l&#x27;identification, demande la suppression et vérifie tes paramètres d&#x27;identification ; demande à un adulte si ton ami refuse.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Tu as autorisé une autorisation le mois dernier et tu as changé d&#x27;avis. Où peux-tu la changer ?",
+  "options": [
+   "Nulle part : les autorisations ne peuvent jamais changer",
+   "Dans les paramètres de confidentialité de ton appareil ou de l&#x27;application",
+   "Seulement en achetant un nouveau téléphone",
+   "Seulement si l&#x27;application t&#x27;envoie un message pour le demander"
+  ],
+  "correct": 1,
+  "explanation": "Les autorisations ne sont pas définitives. Tu peux les revoir et les retirer à tout moment dans les paramètres de confidentialité.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Quel réglage de compte est le plus sûr pour un élève de S2 ?",
+  "options": [
+   "Un compte public, pour que tout le monde puisse te suivre",
+   "Un compte public avec ton école dans ton profil",
+   "Un compte privé, visible seulement par les personnes que tu connais et acceptes",
+   "Un compte privé qui accepte toutes les demandes"
+  ],
+  "correct": 2,
+  "explanation": "Un compte privé avec des abonnés que tu connais vraiment limite qui voit tes publications, tes photos et tes informations.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Un jeu t&#x27;offre des pièces gratuites si tu envoies tous tes contacts. Que dois-tu faire ?",
+  "options": [
+   "Accepter : les pièces gratuites valent toujours le coup",
+   "Envoyer seulement les contacts de ta famille",
+   "Les envoyer, puis supprimer le jeu",
+   "Refuser : tes contacts sont aussi les données personnelles d&#x27;autres personnes"
+  ],
+  "correct": 3,
+  "explanation": "Tes contacts contiennent les noms et numéros d&#x27;autres personnes. Les partager donne leurs données, pas seulement les tiennes.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Avant de partager une photo, quelle est la vérification la plus importante ?",
+  "options": [
+   "Que la photo ait un filtre amusant",
+   "L&#x27;arrière-plan : panneaux, numéros de maison, documents et indices de lieu",
+   "Que tu souries assez",
+   "Que la photo ait été prise aujourd&#x27;hui"
+  ],
+  "correct": 1,
+  "explanation": "Les arrière-plans laissent fuiter des données personnelles : panneaux de rue, plaques, documents et lieux. Vérifie avant de partager.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Une mise à jour d&#x27;application demande une nouvelle autorisation que tu ne comprends pas. Quelle est la meilleure étape ?",
+  "options": [
+   "Accepter vite pour que la mise à jour se termine",
+   "Tout accepter, car les mises à jour sont toujours sûres",
+   "Faire une pause, vérifier tes paramètres de confidentialité et demander à un adulte de confiance avant d&#x27;accepter",
+   "Donner aussi ton mot de passe à l&#x27;application, pour être sûr"
+  ],
+  "correct": 2,
+  "explanation": "Les mises à jour peuvent changer ce qu&#x27;une application collecte. Si tu ne comprends pas une demande, fais une pause et demande à un adulte de confiance.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/fr/data-protection-day-2027",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/data-protection-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Usar estilos (Título, Título 1, Normal) significa…",
   "options": [
    "El documento se imprime más rápido",
@@ -11425,6 +12275,176 @@ window.EEB3_EXAM_BANK = [
   "year": "S2",
   "lang": "es",
   "page": "s2/es/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
+  "question": "¿Qué es un permiso de una aplicación?",
+  "options": [
+   "Tu aprobación para que una aplicación use, por ejemplo, tu cámara, tu ubicación o tus contactos",
+   "Una norma que dice que debes aceptar todo lo que pide una aplicación",
+   "El precio que pagas por descargar una aplicación",
+   "Un mensaje que solo los adultos pueden leer"
+  ],
+  "correct": 0,
+  "explanation": "Un permiso es tu aprobación para compartir datos o funciones del dispositivo. Puedes decir que sí, limitarlo o decir que no.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Una aplicación sencilla de linterna pide acceso a tus contactos y a tu ubicación. ¿Cuál es la mejor reacción?",
+  "options": [
+   "Permitir ambos, porque todas las aplicaciones los necesitan",
+   "Rechazarlo: una linterna no necesita tus contactos ni tu ubicación",
+   "Permitir los contactos pero no la ubicación, para ser justo",
+   "Permitir ambos y borrar la aplicación la semana que viene"
+  ],
+  "correct": 1,
+  "explanation": "Los permisos deben encajar con lo que hace la aplicación. Una linterna no necesita ni contactos ni ubicación, así que recházalos.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Una aplicación de mapas necesita tu ubicación para darte indicaciones. ¿Cuál es la opción más segura?",
+  "options": [
+   "Permitir siempre la ubicación, día y noche",
+   "Permitir la ubicación y compartir también tus contactos",
+   "Permitir la ubicación solo mientras se usa la aplicación",
+   "No volver a usar mapas nunca"
+  ],
+  "correct": 2,
+  "explanation": "«Solo mientras se usa la aplicación» da al mapa lo que necesita sin seguirte el resto del tiempo.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Publicas una foto pública tuya con uniforme escolar, delante de la puerta del colegio. ¿Cuál es el riesgo?",
+  "options": [
+   "No hay riesgo si la foto queda bonita",
+   "Solo tus amigos pueden ver las fotos públicas",
+   "El riesgo desaparece si añades un filtro",
+   "Los desconocidos pueden averiguar tu colegio y tu rutina diaria"
+  ],
+  "correct": 3,
+  "explanation": "Los uniformes, los carteles y los lugares de las fotos revelan datos personales. Las fotos públicas pueden mostrar a desconocidos dónde encontrarte.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un amigo te etiqueta en una foto pública que no quieres que vea todo el mundo. ¿Qué debes hacer?",
+  "options": [
+   "Quitar tu etiqueta y pedir a tu amigo que borre la foto o la haga privada",
+   "Etiquetar a tu amigo en una foto aún peor",
+   "No decir nada, porque las fotos etiquetadas no se pueden cambiar",
+   "Compartir la foto con aún más gente"
+  ],
+  "correct": 0,
+  "explanation": "Tienes voz en las fotos tuyas. Quita la etiqueta, pide que la borren y comprueba tus ajustes de etiquetas; pide ayuda a un adulto si tu amigo se niega.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Permitiste un permiso el mes pasado y has cambiado de opinión. ¿Dónde puedes cambiarlo?",
+  "options": [
+   "En ningún sitio: los permisos nunca se pueden cambiar",
+   "En los ajustes de privacidad de tu dispositivo o de la aplicación",
+   "Solo comprando un teléfono nuevo",
+   "Solo si la aplicación te envía un mensaje pidiéndolo"
+  ],
+  "correct": 1,
+  "explanation": "Los permisos no son para siempre. Puedes revisarlos y quitarlos en cualquier momento en los ajustes de privacidad.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "¿Qué ajuste de cuenta es el más seguro para un alumno de S2?",
+  "options": [
+   "Una cuenta pública, para que todo el mundo pueda seguirte",
+   "Una cuenta pública con tu colegio en tu perfil",
+   "Una cuenta privada, visible solo para las personas que conoces y aceptas",
+   "Una cuenta privada que acepta todas las solicitudes"
+  ],
+  "correct": 2,
+  "explanation": "Una cuenta privada con seguidores que conoces de verdad limita quién ve tus publicaciones, tus fotos y tu información.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Un juego te ofrece monedas gratis si subes todos tus contactos. ¿Qué debes hacer?",
+  "options": [
+   "Aceptar: las monedas gratis siempre merecen la pena",
+   "Subir solo los contactos de tu familia",
+   "Subirlos y luego borrar el juego",
+   "Rechazarlo: tus contactos también son datos personales de otras personas"
+  ],
+  "correct": 3,
+  "explanation": "Tus contactos contienen nombres y números de otras personas. Compartirlos entrega sus datos, no solo los tuyos.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Antes de compartir una foto, ¿cuál es la comprobación más importante?",
+  "options": [
+   "Que la foto tenga un filtro divertido",
+   "El fondo: carteles, números de casa, documentos y pistas del lugar",
+   "Que sonrías lo suficiente",
+   "Que la foto se haya hecho hoy"
+  ],
+  "correct": 1,
+  "explanation": "Los fondos filtran datos personales: carteles de calles, matrículas, documentos y lugares. Compruébalo antes de compartir.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Una actualización de una aplicación pide un permiso nuevo que no entiendes. ¿Cuál es el mejor paso?",
+  "options": [
+   "Aceptar rápidamente para que termine la actualización",
+   "Aceptarlo todo, porque las actualizaciones siempre son seguras",
+   "Hacer una pausa, comprobar tus ajustes de privacidad y preguntar a un adulto de confianza antes de aceptar",
+   "Dar también tu contraseña a la aplicación, por seguridad"
+  ],
+  "correct": 2,
+  "explanation": "Las actualizaciones pueden cambiar lo que recoge una aplicación. Si no entiendes una petición, haz una pausa y pregunta a un adulto de confianza.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s2/es/data-protection-day-2027",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/data-protection-day-2027/02-exercises.html",
   "index": 9
  },
  {
@@ -13842,6 +14862,176 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "What is a dark pattern?",
+  "options": [
+   "A website with a black background",
+   "A design trick that pushes you to share data or agree to something you might not choose if it were clear",
+   "A password that is hard to guess",
+   "A cookie that deletes your files"
+  ],
+  "correct": 1,
+  "explanation": "Dark patterns manipulate through size, colour, wording and effort — the company&#x27;s preferred option is easy, yours is hidden or shaming.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "A cookie banner shows a huge green “Accept all” button, but rejecting means opening “Manage options” and switching off 20 toggles. What is this?",
+  "options": [
+   "Good design, because green means go",
+   "A legal requirement in Europe",
+   "A dark pattern: saying no is made much harder than saying yes",
+   "A technical error in the website"
+  ],
+  "correct": 2,
+  "explanation": "Fair consent makes “no” as easy as “yes”. Burying rejection behind twenty toggles is a classic dark pattern.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Which of these is valid consent under the GDPR?",
+  "options": [
+   "A pre-ticked box you did not notice",
+   "Scrolling down a page",
+   "Staying silent when asked",
+   "Ticking an unticked box after reading a clear, specific explanation"
+  ],
+  "correct": 3,
+  "explanation": "Consent must be freely given, specific, informed and unambiguous — a clear action after a clear explanation.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "The “no” button on a pop-up says: “No, I don&#x27;t care about my friends.” What trick is this?",
+  "options": [
+   "Confirm-shaming",
+   "Essential cookies",
+   "Two-factor authentication",
+   "Data encryption"
+  ],
+  "correct": 0,
+  "explanation": "Confirm-shaming makes refusing feel embarrassing or selfish, so you click “yes” to avoid the insult.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Which cookies do NOT need your consent?",
+  "options": [
+   "Advertising cookies that follow you across sites",
+   "Tracking cookies that build a profile of your interests",
+   "Essential cookies that keep you logged in or remember your basket",
+   "Analytics cookies that record every click"
+  ],
+  "correct": 2,
+  "explanation": "Essential cookies are needed for the site to work, so they do not require consent. Optional cookies must be asked about first.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "What does “informed” consent mean?",
+  "options": [
+   "You are told in plain language what data is collected and why, before you decide",
+   "The company is informed about you",
+   "The consent form is very long",
+   "Your teacher has been informed"
+  ],
+  "correct": 0,
+  "explanation": "Informed means you understand what you are agreeing to. Long legal fog is the opposite of informed.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "You accepted tracking in an app last month, but now you want to stop. What does the GDPR say?",
+  "options": [
+   "Consent can never be changed",
+   "You must delete your phone",
+   "Only adults can withdraw consent",
+   "You can withdraw consent, and it should be as easy as giving it was"
+  ],
+  "correct": 3,
+  "explanation": "Withdrawing consent is a right, and it must be as easy as giving consent was.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "A torch app asks for access to your contacts and exact location. What is the best response?",
+  "options": [
+   "Accept everything so the app works faster",
+   "Refuse those permissions — a torch does not need them",
+   "Give it your friends&#x27; contacts too",
+   "Accept, because all apps need location"
+  ],
+  "correct": 1,
+  "explanation": "Permissions should match the job. A torch needs the light, not your contacts or where you are.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Why do companies use dark patterns?",
+  "options": [
+   "Because your data and attention can be turned into advertising money",
+   "Because colourful buttons are prettier",
+   "Because the law requires them",
+   "Because users asked for them"
+  ],
+  "correct": 0,
+  "explanation": "Your clicks, location and attention have commercial value, so some designs push you to hand over more.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Which sign-up screen respects the user most?",
+  "options": [
+   "“Accept all” in bright green, “Reject” hidden in small grey text",
+   "A pre-ticked box for marketing emails",
+   "Equal “Accept” and “Reject” buttons, nothing pre-ticked, clear short explanation",
+   "A screen that asks again every day until you accept"
+  ],
+  "correct": 2,
+  "explanation": "Equal buttons, no pre-ticking and a clear explanation meet the four conditions of real consent.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s3/data-protection-day-2027",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/data-protection-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "Where does the text inside <code>&lt;title&gt;</code> appear?",
   "options": [
    "In the browser tab (and in search results), not in the page itself",
@@ -15233,6 +16423,176 @@ window.EEB3_EXAM_BANK = [
   "year": "S4",
   "lang": "en",
   "page": "s4/safer-internet-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
+  "question": "Why do adverts for trainers follow you to unrelated websites after you viewed trainers once?",
+  "options": [
+   "Websites share a single shop window",
+   "Your phone screen remembers the image",
+   "Tracking cookies and identifiers recognise your browser across sites and advertisers target you from your profile",
+   "Trainers are advertised to everyone that week"
+  ],
+  "correct": 2,
+  "explanation": "Third-party tracking links your visits across sites, so advertisers can retarget you with what you viewed.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "What is profiling?",
+  "options": [
+   "Using collected data to evaluate and predict a person&#x27;s interests, habits or behaviour",
+   "Writing a short biography of yourself",
+   "Choosing a profile photo",
+   "Encrypting a file with a password"
+  ],
+  "correct": 0,
+  "explanation": "Profiling turns trails of behaviour into predictions used for targeting and decisions.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Which of these is a tracking technique that works even without cookies?",
+  "options": [
+   "Bookmarking a page",
+   "Fingerprinting: recognising a device from details like screen size, fonts and time zone",
+   "Using a longer password",
+   "Turning up screen brightness"
+  ],
+  "correct": 1,
+  "explanation": "Fingerprinting combines technical details into a signature that can recognise your device again.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "A profile infers that you are anxious about your appearance, although you never said so. What does this show?",
+  "options": [
+   "Profiles only contain facts you typed",
+   "Inference is illegal in all cases",
+   "Adverts cannot use inferences",
+   "Profiles can infer sensitive traits you never shared — and the inference may be wrong"
+  ],
+  "correct": 3,
+  "explanation": "Profiling predicts characteristics from behaviour; inferences can be sensitive and inaccurate.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Why are “free” social media services often described as paid for with data?",
+  "options": [
+   "The service sells advertising targeted using data and attention collected from users",
+   "Users pay with coins inside the app",
+   "Free services have no costs",
+   "Governments pay for every account"
+  ],
+  "correct": 0,
+  "explanation": "The business model is targeted advertising: your data and attention are what is sold.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Which design choice most helps keep tracking switched on?",
+  "options": [
+   "Equal “Accept” and “Reject” buttons",
+   "A short plain-language explanation",
+   "Nothing pre-ticked",
+   "A huge “Accept all” button with rejection hidden behind many toggles"
+  ],
+  "correct": 3,
+  "explanation": "Unequal buttons are a dark pattern: accepting is one tap, refusing is hard work.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "What extra protection does EU law give teenagers regarding targeted advertising?",
+  "options": [
+   "Teenagers may not use the internet",
+   "Teenagers must watch more adverts",
+   "Profiling-based advertising to minors is restricted",
+   "Adverts to minors must be in black and white"
+  ],
+  "correct": 2,
+  "explanation": "EU rules restrict profiling-based ads aimed at minors because young people are more vulnerable to manipulation.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Which action most reduces your tracking trail?",
+  "options": [
+   "Accepting all cookies quickly",
+   "Rejecting non-essential cookies and limiting app location permissions",
+   "Using the same password everywhere",
+   "Posting your location more often"
+  ],
+  "correct": 1,
+  "explanation": "Rejecting tracking cookies and limiting permissions cuts off major data flows at the source.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "A company profiles you for direct marketing and you object. What is true?",
+  "options": [
+   "Objection is impossible",
+   "You must pay a fee to object",
+   "Only companies can object",
+   "You have the right to object to profiling for direct marketing"
+  ],
+  "correct": 3,
+  "explanation": "The GDPR gives an absolute right to object to processing for direct marketing, including related profiling.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "What is the fairest description of a profile?",
+  "options": [
+   "A commercial prediction about you, built from data to target content and advertising",
+   "A complete and accurate picture of who you are",
+   "A legal identity document",
+   "Something only you can see"
+  ],
+  "correct": 0,
+  "explanation": "A profile is a prediction built for commercial use — useful to advertisers, not a portrait of the real you.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s4/data-protection-day-2027",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/data-protection-day-2027/02-exercises.html",
   "index": 9
  },
  {
@@ -17650,6 +19010,176 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "What is age assurance?",
+  "options": [
+   "A guarantee that a website is old",
+   "A type of password manager",
+   "Insurance for teenagers",
+   "Methods used to check or estimate whether a user meets a minimum age"
+  ],
+  "correct": 3,
+  "explanation": "Age assurance covers the spectrum from self-declaration to ID checks and facial estimation.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Why is ticking a box saying “I am over 18” now considered weak?",
+  "options": [
+   "Boxes are hard to tap on phones",
+   "It is easy for children to bypass, so it does not really protect them",
+   "It collects too much data",
+   "It is illegal to show tick boxes"
+  ],
+  "correct": 1,
+  "explanation": "Self-declaration is private but ineffective, which is why regulators press for stronger methods.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "What is the main privacy risk of scanning an ID document to prove age?",
+  "options": [
+   "Copies of sensitive identity documents are created and could leak or be reused",
+   "The scan uses battery",
+   "Documents expire",
+   "The service learns your favourite colour"
+  ],
+  "correct": 0,
+  "explanation": "Identity documents are high-value data; storing copies creates serious breach and misuse risks.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "In a “double-blind” age check, what does the service learn?",
+  "options": [
+   "Your full name and address",
+   "Your school grades",
+   "Only that you are old enough — yes or no — not who you are",
+   "Your complete browsing history"
+  ],
+  "correct": 2,
+  "explanation": "Double-blind design splits knowledge so the service gets a yes/no answer and nothing else.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Facial age estimation is best described as…",
+  "options": [
+   "Reading your exact birth date from your face",
+   "AI estimating age from an image, which can be inaccurate and involves sensitive data",
+   "A method that needs a passport",
+   "Completely risk-free"
+  ],
+  "correct": 1,
+  "explanation": "Estimation avoids documents but can err, may be biased, and processes sensitive facial images.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "What does the GDPR right of access let you do?",
+  "options": [
+   "Access any company&#x27;s office",
+   "Access other people&#x27;s accounts",
+   "Delete the internet",
+   "Ask a company what personal data it holds about you and receive a copy"
+  ],
+  "correct": 3,
+  "explanation": "Access means seeing the data held about you — the starting point for using other rights.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "The right to erasure means…",
+  "options": [
+   "You can ask for your personal data to be deleted in many situations, e.g. when you withdraw consent",
+   "You can erase other people&#x27;s posts",
+   "Companies must erase their profits",
+   "History books must be rewritten"
+  ],
+  "correct": 0,
+  "explanation": "Erasure — the “right to be forgotten” — applies in defined situations, including withdrawn consent.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "For online services, at what age can a child consent alone in the EU?",
+  "options": [
+   "Exactly 18 everywhere",
+   "Age 10 everywhere",
+   "An age set by each EU country, between 13 and 16",
+   "Children can never consent"
+  ],
+  "correct": 2,
+  "explanation": "The GDPR sets 16 as the default but lets countries lower it to no less than 13.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "A deletion flow hides “Delete account” behind five menus and repeated “Are you sure you want to lose everything?” screens. Why does this matter legally?",
+  "options": [
+   "It is only a design preference",
+   "Menus are illegal",
+   "It makes deletion faster",
+   "Manipulative design can make the right to erasure unusable in practice"
+  ],
+  "correct": 3,
+  "explanation": "Rights must be usable; dark patterns that obstruct erasure undermine GDPR rights.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "A company ignores your access request. What is a sensible next step?",
+  "options": [
+   "Give up; rights are only theoretical",
+   "Keep your evidence and escalate — to a parent or teacher, or the national data-protection authority",
+   "Hack the company",
+   "Send your password to prove identity"
+  ],
+  "correct": 1,
+  "explanation": "Companies usually must respond within a month; regulators can enforce your rights if they do not.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s5/data-protection-day-2027",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/data-protection-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "A school wants the fastest, most stable connection for 30 fixed classroom PCs, and a wireless link for the teacher's headset. Best pairing?",
   "options": [
    "WLAN for the PCs, Ethernet RJ45 for the headset",
@@ -18976,6 +20506,176 @@ window.EEB3_EXAM_BANK = [
   "index": 5
  },
  {
+  "question": "A hiring tool is trained on ten years of company decisions in which women were unfairly rejected more often. What is the main risk?",
+  "options": [
+   "The model will automatically correct every unfair pattern in the data",
+   "Historical data can only affect the speed of the system",
+   "The model may learn and repeat the discriminatory pattern at scale",
+   "Bias is impossible if the dataset is very large"
+  ],
+  "correct": 2,
+  "explanation": "If past human decisions were discriminatory, a model trained to reproduce them can learn the same pattern, even without being told anyone&#x27;s protected characteristic.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Which input is the clearest example of a possible proxy in an automated decision?",
+  "options": [
+   "Postcode, because it can stand in for ethnic or social background",
+   "The applicant&#x27;s chosen interview time",
+   "Whether the application form was submitted on time",
+   "The number of pages in a CV, in every context"
+  ],
+  "correct": 0,
+  "explanation": "A proxy is a seemingly neutral variable that is closely connected to a protected characteristic, so using it can reproduce discrimination indirectly.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A developer removes ethnicity and gender from a model&#x27;s inputs and claims the model cannot discriminate. Why is that claim unsafe?",
+  "options": [
+   "It guarantees the system is fair",
+   "It makes the system illegal in every case",
+   "It prevents the system from making any decision",
+   "It does not guarantee fairness, because other data may act as proxies"
+  ],
+  "correct": 3,
+  "explanation": "Removing the protected characteristic does not remove proxies or patterns correlated with it. Fairness has to be tested in outcomes, not assumed from the input list.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "A policing system predicts future arrests using records of past arrests. What is the deepest data problem?",
+  "options": [
+   "The colour scheme of the dashboard",
+   "The label being predicted may measure past enforcement rather than the real outcome",
+   "The model uses numbers instead of words",
+   "The dataset contains dates"
+  ],
+  "correct": 1,
+  "explanation": "The choice of label defines what “success” means. Predicting past arrests is not the same as predicting crime, because arrests also reflect where police were deployed.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A caseworker sees an AI score and approves it in a few seconds, with no access to the underlying evidence. What is the best description?",
+  "options": [
+   "Any human click makes the decision fully human",
+   "The decision becomes fair if the reviewer is polite",
+   "The human involvement is not meaningful if they cannot realistically challenge the output",
+   "Automated decisions are always better than human ones"
+  ],
+  "correct": 2,
+  "explanation": "Meaningful human involvement requires the authority, information and time to disagree. A rubber stamp does not turn an automated decision into a genuinely human one.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "What is a feedback loop in automated decision-making?",
+  "options": [
+   "The system is tested on data it has never seen",
+   "Users are told how to appeal",
+   "The model is retrained with corrected data",
+   "Its own past decisions generate new data that reinforce the same pattern"
+  ],
+  "correct": 3,
+  "explanation": "Feedback loops occur when a system&#x27;s output shapes the next round of data, reinforcing the original pattern and making it look increasingly justified.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Why is overall accuracy not enough to prove an automated system is fair?",
+  "options": [
+   "It can hide much worse error rates for a smaller group",
+   "Accuracy is never useful information",
+   "A system cannot be accurate and unfair at the same time",
+   "Smaller groups always receive better results"
+  ],
+  "correct": 0,
+  "explanation": "Overall accuracy can hide unequal errors. A system may perform well for the majority group while wrongly rejecting or flagging a smaller group far more often.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Under the GDPR, what protection is central when a solely automated decision has a legal or similarly significant effect on a person?",
+  "options": [
+   "A guarantee that every automated decision will be reversed",
+   "Safeguards such as human intervention and the chance to contest the decision",
+   "The right to receive the company&#x27;s entire source code",
+   "A ban on every use of AI by public authorities"
+  ],
+  "correct": 1,
+  "explanation": "For solely automated decisions with legal or similarly significant effects, the GDPR provides safeguards including human intervention, expressing a point of view and contesting the decision, subject to the rules and exceptions that apply.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "What kind of explanation should a person be able to obtain about automated decision-making affecting them?",
+  "options": [
+   "Only the name of the software vendor",
+   "A complete copy of every other person&#x27;s data",
+   "No information, because algorithms are always secret",
+   "Meaningful information about the logic involved and the significance and envisaged consequences for them"
+  ],
+  "correct": 3,
+  "explanation": "Transparency duties concern meaningful information about the logic involved and the significance and envisaged consequences of the processing — information a person can actually use, not necessarily trade secrets or source code.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Which audit would give the strongest evidence about whether a decision system discriminates?",
+  "options": [
+   "Compare errors and outcomes across groups and test the appeal process",
+   "Check only that the software runs quickly",
+   "Ask the developer whether the system feels fair",
+   "Remove every human from the process"
+  ],
+  "correct": 0,
+  "explanation": "A serious audit examines outcomes and errors by group, checks data and proxies, and verifies that explanation, correction and appeal work in practice.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s6/data-protection-day-2027",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/data-protection-day-2027/02-exercises.html",
+  "index": 9
+ },
+ {
   "question": "A museum wants a story visitors hear through headphones while looking at exhibits; no screens are allowed. Which format fits the brief best?",
   "options": [
    "A poster, because it is readable from three metres",
@@ -20266,5 +21966,175 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s7/final-project/04-more-exercises-design.html",
   "index": 5
+ },
+ {
+  "question": "What is indirect discrimination in an automated system?",
+  "options": [
+   "Only insults written directly into the code",
+   "A neutral-looking rule that disadvantages a protected group without adequate justification",
+   "Any difference in outcome, whatever its cause",
+   "A system that uses no data at all"
+  ],
+  "correct": 1,
+  "explanation": "Indirect discrimination occurs when an apparently neutral rule or variable puts a protected group at a particular disadvantage without adequate justification.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "What does age assurance mean?",
+  "options": [
+   "Publishing a user&#x27;s date of birth on their profile",
+   "Requiring a passport scan for every website, with no alternatives",
+   "Estimating age from a user&#x27;s posts and selling the result",
+   "Checking whether a person meets an age threshold, ideally without revealing their full identity"
+  ],
+  "correct": 3,
+  "explanation": "Age assurance establishes whether someone meets an age threshold; it does not inherently require revealing their full identity to every service they use.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Which design best follows the GDPR principle of data minimisation for an age-restricted service?",
+  "options": [
+   "A token that confirms only “over 16”, collecting no more data than necessary",
+   "Storing copies of every user&#x27;s identity document indefinitely",
+   "Collecting location data to guess whether a user is at school",
+   "Asking for a full identity check before showing any public page"
+  ],
+  "correct": 0,
+  "explanation": "Data minimisation requires personal data to be adequate, relevant and limited to what is necessary. An over-16 token can satisfy the purpose without a name, exact birth date or document copy.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Why can facial age estimation raise a discrimination concern?",
+  "options": [
+   "Estimation is always exact on a person&#x27;s birthday",
+   "Cameras remove the need for any appeal process",
+   "Errors may fall unevenly on different groups and on people close to the age threshold",
+   "Age estimation never processes personal data"
+  ],
+  "correct": 2,
+  "explanation": "Age estimation can perform unevenly across groups and near the threshold age. Unequal false rejections can exclude lawful users and create a discrimination problem of their own.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "What is a major exclusion risk of document-based age checks?",
+  "options": [
+   "It makes every service free to use",
+   "People without accepted documents or devices may be excluded from lawful services",
+   "It guarantees that no child can circumvent the check",
+   "It removes the need for data protection law"
+  ],
+  "correct": 1,
+  "explanation": "People without accepted documents, a suitable device or a stable digital identity can be locked out of lawful services. Exclusion is a design and policy cost, not a minor inconvenience.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "What does the GDPR mainly regulate?",
+  "options": [
+   "The processing of personal data and the rights of the people it describes",
+   "The design of computer graphics hardware",
+   "Only the content of school textbooks",
+   "The price of social media advertising"
+  ],
+  "correct": 0,
+  "explanation": "The GDPR protects personal data and gives people rights over its processing, including transparency, access, correction and safeguards around significant solely automated decisions.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "What is the basic approach of the EU AI Act?",
+  "options": [
+   "It bans every use of AI in Europe",
+   "It applies only to video games",
+   "It treats a spam filter and a hiring system as identical risks",
+   "It regulates AI according to risk, prohibiting unacceptable uses and imposing strict duties on high-risk systems"
+  ],
+  "correct": 3,
+  "explanation": "The AI Act takes a risk-based approach: unacceptable-risk practices are prohibited, high-risk systems face strict obligations, and some other systems face transparency duties.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Which system is most likely to be treated as high-risk under the AI Act?",
+  "options": [
+   "A spellchecker suggesting corrections",
+   "A photo filter chosen by the user",
+   "A system that evaluates students or screens job applicants",
+   "A calculator that adds two numbers"
+  ],
+  "correct": 2,
+  "explanation": "AI used for purposes such as evaluating students, recruitment or access to essential services can fall into the high-risk category, bringing duties on data quality, documentation, oversight and monitoring.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "What is a Data Protection Impact Assessment (DPIA)?",
+  "options": [
+   "A structured assessment of risks to people&#x27;s rights and how to reduce them",
+   "A marketing plan for launching the system",
+   "A test of how fast the servers respond",
+   "A contract that removes all legal responsibility"
+  ],
+  "correct": 0,
+  "explanation": "A DPIA examines necessity, proportionality, risks to people&#x27;s rights and freedoms, and measures to address those risks before high-risk processing begins.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 8
+ },
+ {
+  "question": "Which age assurance policy is most defensible overall?",
+  "options": [
+   "Collect maximum identity data from everyone, just in case",
+   "Rely only on users ticking a box that says they are old enough",
+   "Block anyone the system is unsure about, with no appeal",
+   "Use proportionate, privacy-preserving checks with alternatives, security and a real appeal route"
+  ],
+  "correct": 3,
+  "explanation": "No single method is perfect. A defensible policy combines proportionate checks, data minimisation, alternatives for excluded users, security, independent scrutiny and an accessible appeal.",
+  "subject": "Data Protection Day 2027",
+  "subjectKey": "s7/data-protection-day-2027",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/data-protection-day-2027/02-exercises.html",
+  "index": 9
  }
 ];

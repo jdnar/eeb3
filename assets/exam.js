@@ -31,7 +31,7 @@
   }
   function poolForScope(bank, scope) {
     if (scope === 's7-prebac') {  // ict-prebac: all published S7 questions
-      return bank.filter(function (entry) { return entry.year === 'S7'; });
+      return bank.filter(function (entry) { return entry.year === 'S7' && entry.subjectKey !== 's7/data-protection-day-2027'; });
     }
     return bank.filter(function (entry) {
       var m = scope.match(/^(s[1-7])(?:-(en|fr|es))?$/);

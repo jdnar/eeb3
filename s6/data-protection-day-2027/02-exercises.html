@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercises: test your understanding — Data Protection Day 2027</title><meta name="description" content="Data Protection Day 2027 — AI decisions, bias and your right to an explanation"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Open menu">☰ Menu</button><a class="brand" href="../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Toggle dark mode">☾ Dark</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Course navigation"><a class="back" href="../index.html">Back</a><p class="course-name">Data Protection Day 2027</p><ol><li class="k-theory"><a href="index.html"><span>Start</span></a></li><li class="k-theory"><a href="01-your-data.html"><span>Theory</span></a></li><li class="k-exercises"><a href="02-exercises.html" class="active" aria-current="page"><span>Exercises</span></a></li><li class="k-project"><a href="03-class-activity.html"><span class="badge">Project</span><span>Project</span></a></li><li class="k-summary"><a href="04-summary.html"><span class="badge">Summary</span><span>Summary</span></a></li></ol></aside><main class="content"><article><h1>Exercises: test your understanding</h1>
+<p class="crumb">Data Protection Day 2027 · 28 January 2027 · Your data, your rights</p>
+<p>Answer the ten questions below. Read each explanation, even when you are right: the explanations contain the ideas you will need for the audit activity.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> A hiring tool is trained on ten years of company decisions in which women were unfairly rejected more often. What is the main risk?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The model will automatically correct every unfair pattern in the data</button>
+    <button type="button" class="quiz-opt">Historical data can only affect the speed of the system</button>
+    <button type="button" class="quiz-opt" data-correct="true">The model may learn and repeat the discriminatory pattern at scale</button>
+    <button type="button" class="quiz-opt">Bias is impossible if the dataset is very large</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> If past human decisions were discriminatory, a model trained to reproduce them can learn the same pattern, even without being told anyone&#x27;s protected characteristic.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Which input is the clearest example of a possible proxy in an automated decision?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Postcode, because it can stand in for ethnic or social background</button>
+    <button type="button" class="quiz-opt">The applicant&#x27;s chosen interview time</button>
+    <button type="button" class="quiz-opt">Whether the application form was submitted on time</button>
+    <button type="button" class="quiz-opt">The number of pages in a CV, in every context</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A proxy is a seemingly neutral variable that is closely connected to a protected characteristic, so using it can reproduce discrimination indirectly.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> A developer removes ethnicity and gender from a model&#x27;s inputs and claims the model cannot discriminate. Why is that claim unsafe?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">It guarantees the system is fair</button>
+    <button type="button" class="quiz-opt">It makes the system illegal in every case</button>
+    <button type="button" class="quiz-opt">It prevents the system from making any decision</button>
+    <button type="button" class="quiz-opt" data-correct="true">It does not guarantee fairness, because other data may act as proxies</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Removing the protected characteristic does not remove proxies or patterns correlated with it. Fairness has to be tested in outcomes, not assumed from the input list.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> A policing system predicts future arrests using records of past arrests. What is the deepest data problem?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The colour scheme of the dashboard</button>
+    <button type="button" class="quiz-opt" data-correct="true">The label being predicted may measure past enforcement rather than the real outcome</button>
+    <button type="button" class="quiz-opt">The model uses numbers instead of words</button>
+    <button type="button" class="quiz-opt">The dataset contains dates</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> The choice of label defines what “success” means. Predicting past arrests is not the same as predicting crime, because arrests also reflect where police were deployed.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> A caseworker sees an AI score and approves it in a few seconds, with no access to the underlying evidence. What is the best description?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Any human click makes the decision fully human</button>
+    <button type="button" class="quiz-opt">The decision becomes fair if the reviewer is polite</button>
+    <button type="button" class="quiz-opt" data-correct="true">The human involvement is not meaningful if they cannot realistically challenge the output</button>
+    <button type="button" class="quiz-opt">Automated decisions are always better than human ones</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Meaningful human involvement requires the authority, information and time to disagree. A rubber stamp does not turn an automated decision into a genuinely human one.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> What is a feedback loop in automated decision-making?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">The system is tested on data it has never seen</button>
+    <button type="button" class="quiz-opt">Users are told how to appeal</button>
+    <button type="button" class="quiz-opt">The model is retrained with corrected data</button>
+    <button type="button" class="quiz-opt" data-correct="true">Its own past decisions generate new data that reinforce the same pattern</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Feedback loops occur when a system&#x27;s output shapes the next round of data, reinforcing the original pattern and making it look increasingly justified.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>7.</strong> Why is overall accuracy not enough to prove an automated system is fair?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">It can hide much worse error rates for a smaller group</button>
+    <button type="button" class="quiz-opt">Accuracy is never useful information</button>
+    <button type="button" class="quiz-opt">A system cannot be accurate and unfair at the same time</button>
+    <button type="button" class="quiz-opt">Smaller groups always receive better results</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Overall accuracy can hide unequal errors. A system may perform well for the majority group while wrongly rejecting or flagging a smaller group far more often.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>8.</strong> Under the GDPR, what protection is central when a solely automated decision has a legal or similarly significant effect on a person?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">A guarantee that every automated decision will be reversed</button>
+    <button type="button" class="quiz-opt" data-correct="true">Safeguards such as human intervention and the chance to contest the decision</button>
+    <button type="button" class="quiz-opt">The right to receive the company&#x27;s entire source code</button>
+    <button type="button" class="quiz-opt">A ban on every use of AI by public authorities</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> For solely automated decisions with legal or similarly significant effects, the GDPR provides safeguards including human intervention, expressing a point of view and contesting the decision, subject to the rules and exceptions that apply.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>9.</strong> What kind of explanation should a person be able to obtain about automated decision-making affecting them?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Only the name of the software vendor</button>
+    <button type="button" class="quiz-opt">A complete copy of every other person&#x27;s data</button>
+    <button type="button" class="quiz-opt">No information, because algorithms are always secret</button>
+    <button type="button" class="quiz-opt" data-correct="true">Meaningful information about the logic involved and the significance and envisaged consequences for them</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> Transparency duties concern meaningful information about the logic involved and the significance and envisaged consequences of the processing — information a person can actually use, not necessarily trade secrets or source code.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>10.</strong> Which audit would give the strongest evidence about whether a decision system discriminates?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">Compare errors and outcomes across groups and test the appeal process</button>
+    <button type="button" class="quiz-opt">Check only that the software runs quickly</button>
+    <button type="button" class="quiz-opt">Ask the developer whether the system feels fair</button>
+    <button type="button" class="quiz-opt">Remove every human from the process</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explanation:</strong> A serious audit examines outcomes and errors by group, checks data and proxies, and verifies that explanation, correction and appeal work in practice.</div>
+</div>
+<div class="pager"><a class="prev" href="01-your-data.html" rel="prev"><small>← Previous</small>Theory</a><a class="next" href="03-class-activity.html" rel="next"><small>Next →</small>Project</a></div></article></main></div><script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script></body></html>

@@ -63,6 +63,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s1/safer-internet-day-2027/index.html"
  },
  {
+  "name": "Data Protection Day 2027",
+  "year": "S1",
+  "lang": "en",
+  "path": "s1/data-protection-day-2027/index.html"
+ },
+ {
   "name": "Word",
   "year": "S1",
   "lang": "fr",
@@ -121,6 +127,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S1",
   "lang": "fr",
   "path": "s1/fr/safer-internet-day-2027/index.html"
+ },
+ {
+  "name": "Data Protection Day 2027",
+  "year": "S1",
+  "lang": "fr",
+  "path": "s1/fr/data-protection-day-2027/index.html"
  },
  {
   "name": "Word",
@@ -183,6 +195,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s1/es/safer-internet-day-2027/index.html"
  },
  {
+  "name": "Data Protection Day 2027",
+  "year": "S1",
+  "lang": "es",
+  "path": "s1/es/data-protection-day-2027/index.html"
+ },
+ {
   "name": "Word",
   "year": "S2",
   "lang": "en",
@@ -235,6 +253,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S2",
   "lang": "en",
   "path": "s2/safer-internet-day-2027/index.html"
+ },
+ {
+  "name": "Data Protection Day 2027",
+  "year": "S2",
+  "lang": "en",
+  "path": "s2/data-protection-day-2027/index.html"
  },
  {
   "name": "Word",
@@ -291,6 +315,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s2/fr/safer-internet-day-2027/index.html"
  },
  {
+  "name": "Data Protection Day 2027",
+  "year": "S2",
+  "lang": "fr",
+  "path": "s2/fr/data-protection-day-2027/index.html"
+ },
+ {
   "name": "Word",
   "year": "S2",
   "lang": "es",
@@ -343,6 +373,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S2",
   "lang": "es",
   "path": "s2/es/safer-internet-day-2027/index.html"
+ },
+ {
+  "name": "Data Protection Day 2027",
+  "year": "S2",
+  "lang": "es",
+  "path": "s2/es/data-protection-day-2027/index.html"
  },
  {
   "name": "Scratch",
@@ -417,6 +453,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s3/safer-internet-day-2027/index.html"
  },
  {
+  "name": "Data Protection Day 2027",
+  "year": "S3",
+  "lang": "en",
+  "path": "s3/data-protection-day-2027/index.html"
+ },
+ {
   "name": "HTML & CSS",
   "year": "S4",
   "lang": "en",
@@ -457,6 +499,12 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S4",
   "lang": "en",
   "path": "s4/safer-internet-day-2027/index.html"
+ },
+ {
+  "name": "Data Protection Day 2027",
+  "year": "S4",
+  "lang": "en",
+  "path": "s4/data-protection-day-2027/index.html"
  },
  {
   "name": "HTML & CSS",
@@ -531,6 +579,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s5/safer-internet-day-2027/index.html"
  },
  {
+  "name": "Data Protection Day 2027",
+  "year": "S5",
+  "lang": "en",
+  "path": "s5/data-protection-day-2027/index.html"
+ },
+ {
   "name": "Networks",
   "year": "S6",
   "lang": "en",
@@ -567,6 +621,12 @@ window.EEB3_SEARCH_INDEX = [
   "path": "s6/cybersecurity-society/index.html"
  },
  {
+  "name": "Data Protection Day 2027",
+  "year": "S6",
+  "lang": "en",
+  "path": "s6/data-protection-day-2027/index.html"
+ },
+ {
   "name": "Multimedia Projects",
   "year": "S7",
   "lang": "en",
@@ -601,5 +661,11 @@ window.EEB3_SEARCH_INDEX = [
   "year": "S7",
   "lang": "en",
   "path": "s7/final-project/index.html"
+ },
+ {
+  "name": "Data Protection Day 2027",
+  "year": "S7",
+  "lang": "en",
+  "path": "s7/data-protection-day-2027/index.html"
  }
 ];
