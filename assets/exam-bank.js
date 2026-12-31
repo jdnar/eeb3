@@ -92,11 +92,11 @@ window.EEB3_EXAM_BANK = [
   "question": "To centre a title, you select it and click…",
   "options": [
    "The bold button only",
-   "File → Open",
    "The centre alignment button",
+   "File → Open",
    "The font colour"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Alignment buttons place text left, centre or right.",
   "subject": "Word",
   "subjectKey": "s1/word",
@@ -109,11 +109,11 @@ window.EEB3_EXAM_BANK = [
   "question": "A list of your favourite animals, in no special order, should use…",
   "options": [
    "Giant letters",
-   "Numbering",
    "Bullets",
+   "Numbering",
    "A table of numbers"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Bullets for lists without order; numbering when order matters.",
   "subject": "Word",
   "subjectKey": "s1/word",
@@ -127,10 +127,10 @@ window.EEB3_EXAM_BANK = [
   "options": [
    "File → Print",
    "Ctrl + A",
-   "Insert → Pictures",
-   "Home → Bullets"
+   "Home → Bullets",
+   "Insert → Pictures"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "Insert → Pictures; Insert → Shapes adds a shape.",
   "subject": "Word",
   "subjectKey": "s1/word",
@@ -364,11 +364,11 @@ window.EEB3_EXAM_BANK = [
   "question": "A column is too narrow and you see ###. What do you do?",
   "options": [
    "Turn off the computer",
-   "Make the column wider",
    "Write the numbers as words",
+   "Make the column wider",
    "Delete the numbers"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "### means the column is too narrow: widen it.",
   "subject": "Excel",
   "subjectKey": "s1/excel",
@@ -483,11 +483,11 @@ window.EEB3_EXAM_BANK = [
   "question": "What is a layout?",
   "options": [
    "A type of font",
-   "The order of chairs in class",
+   "A ready-made arrangement of title, text and picture boxes on a slide",
    "The last slide",
-   "A ready-made arrangement of title, text and picture boxes on a slide"
+   "The order of chairs in class"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Layouts place the boxes for you so slides look tidy.",
   "subject": "PowerPoint",
   "subjectKey": "s1/powerpoint",
@@ -568,11 +568,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Which key starts the slide show?",
   "options": [
    "Space only",
-   "Esc",
    "F5",
+   "Esc",
    "Ctrl + S"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "F5 starts, arrow keys move, Esc stops the show.",
   "subject": "PowerPoint",
   "subjectKey": "s1/powerpoint",
@@ -1299,11 +1299,11 @@ window.EEB3_EXAM_BANK = [
   "question": "How do you make a new folder in File Explorer?",
   "options": [
    "Press the power button",
-   "File → Print",
    "Right-click → New → Folder",
+   "File → Print",
    "Double-click the desktop ten times"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "In File Explorer: right-click → New → Folder.",
   "subject": "Files & Cloud",
   "subjectKey": "s1/files-cloud",
@@ -1724,11 +1724,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Which source can you usually trust more for facts?",
   "options": [
    "A page that says BUY NOW in big letters",
-   "A museum or university website",
    "A page with no author and lots of adverts",
+   "A museum or university website",
    "A comment under a video"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Museums, zoos, universities and encyclopedias check their facts.",
   "subject": "Internet Research",
   "subjectKey": "s1/internet-research",
@@ -1741,11 +1741,11 @@ window.EEB3_EXAM_BANK = [
   "question": "You found an important fact on one website. What is the safe next step?",
   "options": [
    "Copy it and finish",
-   "Find the same fact on another good website too",
    "Believe it because it was first",
+   "Find the same fact on another good website too",
    "Change the number a little"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Trust a fact when two or three good websites agree.",
   "subject": "Internet Research",
   "subjectKey": "s1/internet-research",
@@ -2268,11 +2268,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Pour centrer un titre, tu le sélectionnes et tu cliques sur…",
   "options": [
    "Seulement le bouton gras",
-   "Fichier → Ouvrir",
    "Le bouton d&#x27;alignement centré",
+   "Fichier → Ouvrir",
    "La couleur de police"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Les boutons d&#x27;alignement placent le texte à gauche, au centre ou à droite.",
   "subject": "Word",
   "subjectKey": "s1/fr/word",
@@ -2285,11 +2285,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Une liste de tes animaux préférés, sans ordre spécial, doit utiliser…",
   "options": [
    "Des lettres géantes",
-   "Une numérotation",
    "Des puces",
+   "Une numérotation",
    "Un tableau de nombres"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Des puces pour les listes sans ordre ; une numérotation quand l&#x27;ordre compte.",
   "subject": "Word",
   "subjectKey": "s1/fr/word",
@@ -2303,10 +2303,10 @@ window.EEB3_EXAM_BANK = [
   "options": [
    "Fichier → Imprimer",
    "Ctrl + A",
-   "Insertion → Images",
-   "Accueil → Puces"
+   "Accueil → Puces",
+   "Insertion → Images"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "Insertion → Images ; Insertion → Formes ajoute une forme.",
   "subject": "Word",
   "subjectKey": "s1/fr/word",
@@ -2540,11 +2540,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Une colonne est trop étroite et tu vois ###. Que fais-tu ?",
   "options": [
    "Éteindre l&#x27;ordinateur",
-   "Élargir la colonne",
    "Écrire les nombres en lettres",
+   "Élargir la colonne",
    "Supprimer les nombres"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "### signifie que la colonne est trop étroite : élargis-la.",
   "subject": "Excel",
   "subjectKey": "s1/fr/excel",
@@ -2659,11 +2659,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Qu&#x27;est-ce qu&#x27;une disposition (layout) ?",
   "options": [
    "Un type de police",
-   "L&#x27;ordre des chaises en classe",
+   "Un arrangement tout prêt des zones de titre, texte et image sur une diapositive",
    "La dernière diapositive",
-   "Un arrangement tout prêt des zones de titre, texte et image sur une diapositive"
+   "L&#x27;ordre des chaises en classe"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Les dispositions placent les zones pour toi, pour des diapositives propres.",
   "subject": "PowerPoint",
   "subjectKey": "s1/fr/powerpoint",
@@ -2744,11 +2744,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Quelle touche démarre le diaporama ?",
   "options": [
    "Seulement Espace",
-   "Échap",
    "F5",
+   "Échap",
    "Ctrl + S"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "F5 démarre, les flèches avancent, Échap arrête le diaporama.",
   "subject": "PowerPoint",
   "subjectKey": "s1/fr/powerpoint",
@@ -3475,11 +3475,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Comment crées-tu un nouveau dossier dans l&#x27;Explorateur de fichiers ?",
   "options": [
    "Appuyer sur le bouton d&#x27;alimentation",
-   "Fichier → Imprimer",
    "Clic droit → Nouveau → Dossier",
+   "Fichier → Imprimer",
    "Double-cliquer dix fois sur le bureau"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Dans l&#x27;Explorateur de fichiers : clic droit → Nouveau → Dossier.",
   "subject": "Fichiers et cloud",
   "subjectKey": "s1/fr/files-cloud",
@@ -3900,11 +3900,11 @@ window.EEB3_EXAM_BANK = [
   "question": "À quelle source peux-tu habituellement faire plus confiance pour les faits ?",
   "options": [
    "Une page qui dit ACHETE MAINTENANT en grosses lettres",
-   "Le site d&#x27;un musée ou d&#x27;une université",
    "Une page sans auteur et pleine de publicités",
+   "Le site d&#x27;un musée ou d&#x27;une université",
    "Un commentaire sous une vidéo"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Les musées, zoos, universités et encyclopédies vérifient leurs faits.",
   "subject": "Recherche sur Internet",
   "subjectKey": "s1/fr/internet-research",
@@ -3917,11 +3917,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Tu as trouvé un fait important sur un site. Quelle est l&#x27;étape sûre ensuite ?",
   "options": [
    "Le copier et terminer",
-   "Trouver le même fait sur un autre bon site aussi",
    "Le croire parce qu&#x27;il était premier",
+   "Trouver le même fait sur un autre bon site aussi",
    "Changer un peu le nombre"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Fais confiance à un fait quand deux ou trois bons sites sont d&#x27;accord.",
   "subject": "Recherche sur Internet",
   "subjectKey": "s1/fr/internet-research",
@@ -4444,11 +4444,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Para centrar un título, lo seleccionas y haces clic en…",
   "options": [
    "Solo el botón de negrita",
-   "Archivo → Abrir",
    "El botón de alineación centrada",
+   "Archivo → Abrir",
    "El color de fuente"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Los botones de alineación colocan el texto a la izquierda, en el centro o a la derecha.",
   "subject": "Word",
   "subjectKey": "s1/es/word",
@@ -4461,11 +4461,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Una lista de tus animales favoritos, sin un orden especial, debe usar…",
   "options": [
    "Letras gigantes",
-   "Numeración",
    "Viñetas",
+   "Numeración",
    "Una tabla de números"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Viñetas para listas sin orden; numeración cuando el orden importa.",
   "subject": "Word",
   "subjectKey": "s1/es/word",
@@ -4479,10 +4479,10 @@ window.EEB3_EXAM_BANK = [
   "options": [
    "Archivo → Imprimir",
    "Ctrl + A",
-   "Insertar → Imágenes",
-   "Inicio → Viñetas"
+   "Inicio → Viñetas",
+   "Insertar → Imágenes"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "Insertar → Imágenes; Insertar → Formas añade una forma.",
   "subject": "Word",
   "subjectKey": "s1/es/word",
@@ -4716,11 +4716,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Una columna es demasiado estrecha y ves ###. ¿Qué haces?",
   "options": [
    "Apagar el ordenador",
-   "Hacer la columna más ancha",
    "Escribir los números con palabras",
+   "Hacer la columna más ancha",
    "Borrar los números"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "### significa que la columna es demasiado estrecha: ensánchala.",
   "subject": "Excel",
   "subjectKey": "s1/es/excel",
@@ -4835,11 +4835,11 @@ window.EEB3_EXAM_BANK = [
   "question": "¿Qué es un diseño de diapositiva (layout)?",
   "options": [
    "Un tipo de fuente",
-   "El orden de las sillas en clase",
+   "Una colocación ya preparada de título, texto e imagen en una diapositiva",
    "La última diapositiva",
-   "Una colocación ya preparada de título, texto e imagen en una diapositiva"
+   "El orden de las sillas en clase"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Los diseños colocan los cuadros por ti para que las diapositivas se vean ordenadas.",
   "subject": "PowerPoint",
   "subjectKey": "s1/es/powerpoint",
@@ -4920,11 +4920,11 @@ window.EEB3_EXAM_BANK = [
   "question": "¿Qué tecla inicia la presentación?",
   "options": [
    "Solo Espacio",
-   "Esc",
    "F5",
+   "Esc",
    "Ctrl + S"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "F5 inicia, las flechas avanzan, Esc detiene la presentación.",
   "subject": "PowerPoint",
   "subjectKey": "s1/es/powerpoint",
@@ -5651,11 +5651,11 @@ window.EEB3_EXAM_BANK = [
   "question": "¿Cómo creas una carpeta nueva en el Explorador de archivos?",
   "options": [
    "Pulsar el botón de encendido",
-   "Archivo → Imprimir",
    "Clic derecho → Nuevo → Carpeta",
+   "Archivo → Imprimir",
    "Hacer doble clic diez veces en el escritorio"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "En el Explorador de archivos: clic derecho → Nuevo → Carpeta.",
   "subject": "Archivos y nube",
   "subjectKey": "s1/es/files-cloud",
@@ -6076,11 +6076,11 @@ window.EEB3_EXAM_BANK = [
   "question": "¿En qué fuente puedes confiar más normalmente para los datos?",
   "options": [
    "Una página que dice COMPRA AHORA en letras grandes",
-   "La web de un museo o una universidad",
    "Una página sin autor y llena de anuncios",
+   "La web de un museo o una universidad",
    "Un comentario bajo un vídeo"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Museos, zoos, universidades y enciclopedias comprueban sus datos.",
   "subject": "Investigación en Internet",
   "subjectKey": "s1/es/internet-research",
@@ -6093,11 +6093,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Has encontrado un dato importante en una web. ¿Cuál es el paso seguro siguiente?",
   "options": [
    "Copiarlo y terminar",
-   "Encontrar el mismo dato también en otra web fiable",
    "Creerlo porque fue el primero",
+   "Encontrar el mismo dato también en otra web fiable",
    "Cambiar un poco el número"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Confía en un dato cuando dos o tres webs fiables coinciden.",
   "subject": "Investigación en Internet",
   "subjectKey": "s1/es/internet-research",
@@ -7266,11 +7266,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Flagging an email with Follow Up and a date means…",
   "options": [
    "It is deleted on that date",
-   "It joins your task list so you do not forget it",
    "It becomes a calendar event with guests",
+   "It joins your task list so you do not forget it",
    "It is sent again automatically"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Flag Follow Up with a date; flagged mail joins your tasks.",
   "subject": "Outlook",
   "subjectKey": "s2/outlook",
@@ -7282,12 +7282,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "A useful task in To Do has…",
   "options": [
-   "A due date and a reminder",
-   "Only a pretty colour",
    "Ten attachments",
+   "Only a pretty colour",
+   "A due date and a reminder",
    "No name"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Due date plus reminder for everything you owe.",
   "subject": "Outlook",
   "subjectKey": "s2/outlook",
@@ -7860,12 +7860,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "Which address is the real school site?",
   "options": [
-   "school.edu",
+   "school.edu.free-prize.com",
    "school-edu-login.xyz",
    "schoo1.edu",
-   "school.edu.free-prize.com"
+   "school.edu"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Check addresses letter by letter; look-alike names are a classic trick.",
   "subject": "Cybersecurity",
   "subjectKey": "s2/cybersecurity",
@@ -9238,11 +9238,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Marquer un e-mail avec Suivi et une date signifie…",
   "options": [
    "Il est supprimé à cette date",
-   "Il rejoint ta liste de tâches pour ne pas l&#x27;oublier",
    "Il devient un événement de calendrier avec des invités",
+   "Il rejoint ta liste de tâches pour ne pas l&#x27;oublier",
    "Il est renvoyé automatiquement"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Marque Suivi avec une date ; le courrier marqué rejoint tes tâches.",
   "subject": "Outlook",
   "subjectKey": "s2/fr/outlook",
@@ -9254,12 +9254,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "Une tâche utile dans To Do a…",
   "options": [
-   "Une date d&#x27;échéance et un rappel",
-   "Seulement une jolie couleur",
    "Dix pièces jointes",
+   "Seulement une jolie couleur",
+   "Une date d&#x27;échéance et un rappel",
    "Pas de nom"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Date d&#x27;échéance plus rappel pour tout ce que tu dois faire.",
   "subject": "Outlook",
   "subjectKey": "s2/fr/outlook",
@@ -9832,12 +9832,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "Quelle adresse est le vrai site de l&#x27;école ?",
   "options": [
-   "school.edu",
+   "school.edu.free-prize.com",
    "school-edu-login.xyz",
    "schoo1.edu",
-   "school.edu.free-prize.com"
+   "school.edu"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Vérifie les adresses lettre par lettre ; les noms presque identiques sont un piège classique.",
   "subject": "Cybersécurité",
   "subjectKey": "s2/fr/cybersecurity",
@@ -11210,11 +11210,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Marcar un correo con Seguimiento y una fecha significa…",
   "options": [
    "Se elimina en esa fecha",
-   "Se une a tu lista de tareas para que no lo olvides",
    "Se convierte en un evento de calendario con invitados",
+   "Se une a tu lista de tareas para que no lo olvides",
    "Se reenvía automáticamente"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Marca Seguimiento con una fecha; el correo marcado se une a tus tareas.",
   "subject": "Outlook",
   "subjectKey": "s2/es/outlook",
@@ -11226,12 +11226,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "Una tarea útil en To Do tiene…",
   "options": [
-   "Una fecha de vencimiento y un recordatorio",
-   "Solo un color bonito",
    "Diez archivos adjuntos",
+   "Solo un color bonito",
+   "Una fecha de vencimiento y un recordatorio",
    "Ningún nombre"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Fecha de vencimiento más recordatorio para todo lo que debes hacer.",
   "subject": "Outlook",
   "subjectKey": "s2/es/outlook",
@@ -11804,12 +11804,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "¿Qué dirección es la web real del colegio?",
   "options": [
-   "school.edu",
+   "school.edu.free-prize.com",
    "school-edu-login.xyz",
    "schoo1.edu",
-   "school.edu.free-prize.com"
+   "school.edu"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Revisa las direcciones letra a letra; los nombres casi iguales son una trampa clásica.",
   "subject": "Ciberseguridad",
   "subjectKey": "s2/es/cybersecurity",
@@ -19285,11 +19285,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Why do network designers prefer cables for servers and fixed desktops?",
   "options": [
    "Wi-Fi cannot carry IP packets",
-   "Cables are faster, stable and not shared like Wi-Fi airtime",
+   "Cables encrypt the data automatically",
    "Servers have no network cards",
-   "Cables encrypt the data automatically"
+   "Cables are faster, stable and not shared like Wi-Fi airtime"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "Wi-Fi capacity is shared by everyone nearby and weakened by walls. A cable gives a dedicated, predictable link. (Encryption is a separate job.)",
   "subject": "Networks",
   "subjectKey": "s6/networks",
@@ -19590,12 +19590,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "Why is <code>withdraw</code> better than letting code set <code>_balance</code> directly?",
   "options": [
-   "The insufficient-funds rule is checked in one place, every time",
-   "Methods run faster than assignments",
    "Direct assignment deletes the account",
+   "Methods run faster than assignments",
+   "The insufficient-funds rule is checked in one place, every time",
    "It uses less memory"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "One checkpoint means the rule cannot be forgotten by some other part of the program.",
   "subject": "Object-Oriented Programming",
   "subjectKey": "s6/oop",
@@ -19761,11 +19761,11 @@ window.EEB3_EXAM_BANK = [
   "question": "After one full pass of bubble sort on <code>[4, 1, 3, 2]</code>, what is the list?",
   "options": [
    "[1, 4, 3, 2]",
-   "[1, 3, 2, 4]",
+   "[4, 3, 2, 1]",
    "[1, 2, 3, 4]",
-   "[4, 3, 2, 1]"
+   "[1, 3, 2, 4]"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "Compare (4,1) swap → [1,4,3,2]; (4,3) swap → [1,3,4,2]; (4,2) swap → [1,3,2,4]. The largest value has bubbled to the end.",
   "subject": "Algorithms & Data Structures",
   "subjectKey": "s6/algorithms",
@@ -19965,11 +19965,11 @@ window.EEB3_EXAM_BANK = [
   "question": "Why link a <code>&lt;label&gt;</code> to its input with <code>for</code> and <code>id</code>?",
   "options": [
    "Labels make inputs load faster",
-   "Clicking the label focuses the field and screen readers announce it",
+   "It validates the input automatically",
    "It is required for CSS to work",
-   "It validates the input automatically"
+   "Clicking the label focuses the field and screen readers announce it"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "Labels are an accessibility and usability win: bigger click target, clear announcement, clear purpose.",
   "subject": "Advanced Web Design",
   "subjectKey": "s6/advanced-web",
@@ -20236,12 +20236,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "What does an INNER JOIN return?",
   "options": [
-   "Only rows that match in both tables",
-   "All rows from the left table",
    "All rows from both tables",
+   "All rows from the left table",
+   "Only rows that match in both tables",
    "Rows that match in neither table"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Inner join keeps matching combinations only. LEFT JOIN additionally keeps unmatched left rows, with NULLs for the missing side.",
   "subject": "Advanced Databases",
   "subjectKey": "s6/advanced-databases",
@@ -20440,12 +20440,12 @@ window.EEB3_EXAM_BANK = [
  {
   "question": "Which combination counts as two-factor authentication?",
   "options": [
-   "Password plus authenticator-app code",
-   "Password plus a longer password",
    "Fingerprint plus face scan on the same phone only",
+   "Password plus a longer password",
+   "Password plus authenticator-app code",
    "Username plus password"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Two factors must come from different categories: know + have (or are). Two passwords are still one factor type.",
   "subject": "Cybersecurity & Society",
   "subjectKey": "s6/cybersecurity-society",
