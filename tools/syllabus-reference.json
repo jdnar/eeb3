@@ -1,5 +1,5 @@
 {
-  "description": "Editable structural reference for tools/check_syllabus.py. Derived from the site README subject table (69 English subject cards). Adding or removing a subject on the site without updating this file is reported as a finding. Classification is syllabus or extension; anything else (or a missing classification) is reported as unclassified.",
+  "description": "Editable structural reference for tools/check_syllabus.py. Derived from the site README subject table (76 English subject cards). Adding or removing a subject on the site without updating this file is reported as a finding. Classification is syllabus or extension; anything else (or a missing classification) is reported as unclassified.",
   "official_complementary_topics_s6_s7": [
     "Networks",
     "Object-Oriented Programming",
@@ -136,6 +136,18 @@
           ],
           "classification": "extension",
           "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "ICT Olympics",
+          "slug": "ict-olympics",
+          "path": "s1/ict-olympics",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "extension",
+          "note": "Extension subject (logic games in the style of the Belgian informatics olympiad / Bebras), not an official syllabus topic."
         }
       ]
     },
@@ -253,6 +265,18 @@
           ],
           "classification": "extension",
           "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "ICT Olympics",
+          "slug": "ict-olympics",
+          "path": "s2/ict-olympics",
+          "languages": [
+            "en",
+            "fr",
+            "es"
+          ],
+          "classification": "extension",
+          "note": "Extension subject (logic games in the style of the Belgian informatics olympiad / Bebras), not an official syllabus topic."
         }
       ]
     },
@@ -377,6 +401,16 @@
           ],
           "classification": "extension",
           "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "ICT Olympics",
+          "slug": "ict-olympics",
+          "path": "s3/ict-olympics",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension subject (logic games in the style of the Belgian informatics olympiad / Bebras), not an official syllabus topic."
         }
       ]
     },
@@ -456,6 +490,16 @@
           ],
           "classification": "extension",
           "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "ICT Olympics",
+          "slug": "ict-olympics",
+          "path": "s4/ict-olympics",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension subject (logic games in the style of the Belgian informatics olympiad / Bebras), not an official syllabus topic."
         }
       ]
     },
@@ -580,6 +624,16 @@
           ],
           "classification": "extension",
           "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "ICT Olympics",
+          "slug": "ict-olympics",
+          "path": "s5/ict-olympics",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension subject (logic games in the style of the Belgian informatics olympiad / Bebras), not an official syllabus topic."
         }
       ]
     },
@@ -655,6 +709,16 @@
           ],
           "classification": "extension",
           "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "ICT Olympics",
+          "slug": "ict-olympics",
+          "path": "s6/ict-olympics",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension subject (logic games in the style of the Belgian informatics olympiad / Bebras), not an official syllabus topic."
         }
       ]
     },
@@ -730,6 +794,16 @@
           ],
           "classification": "extension",
           "note": "Extension unit (Data Protection Day 2027), not an official syllabus topic."
+        },
+        {
+          "name": "ICT Olympics",
+          "slug": "ict-olympics",
+          "path": "s7/ict-olympics",
+          "languages": [
+            "en"
+          ],
+          "classification": "extension",
+          "note": "Extension subject (logic games in the style of the Belgian informatics olympiad / Bebras), not an official syllabus topic."
         }
       ]
     }

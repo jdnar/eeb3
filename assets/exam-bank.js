@@ -2197,6 +2197,159 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "The jumps are +3, +5, +7, +9, so the next jump is +11: 27 + 11 = 38.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana is before Ben, Ben is before Cara, and Dan is before Ana. Who is first?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan is before Ana, who is before Ben, who is before Cara — so Dan is first.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A path goes right, down, right, down. How many moves is that?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Count the instructions: right (1), down (2), right (3), down (4).",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Three lights are 101. The middle switch flips all three. What do you get?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Every light flips: 1→0, 0→1, 1→0, giving 010.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A code guess 2-4-1 gets ●●○. What does that mean?",
+  "options": [
+   "The code is exactly 2-4-1",
+   "No digit is in the code",
+   "Two digits are in the right place and one is in the code but in the wrong place",
+   "All three digits are in the wrong place"
+  ],
+  "correct": 2,
+  "explanation": "Each ● is a right digit in the right place and each ○ is a right digit in the wrong place.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "One of 9 coins is heavier. Weighing 3 against 3 first is smart because…",
+  "options": [
+   "It uses all the coins",
+   "Whatever happens, only 3 coins can still be the heavy one",
+   "The balance always tips left",
+   "9 is an odd number"
+  ],
+  "correct": 1,
+  "explanation": "If a side drops, the heavy coin is in that group of 3; if it balances, it is in the group left aside. Either way 3 suspects remain.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A robot runs → → ↓. Where is it compared with the start?",
+  "options": [
+   "1 right and 2 down",
+   "3 right",
+   "Back at the start",
+   "2 right and 1 down"
+  ],
+  "correct": 3,
+  "explanation": "Two right moves and one down move: 2 columns right and 1 row down.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia has red or blue. Noah has blue or green. Zoe must have red. Who has blue?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nobody"
+  ],
+  "correct": 1,
+  "explanation": "Zoe takes red. Blue and green are left for Mia and Noah, and Mia cannot have green, so Mia has blue and Noah has green.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "How does run-length encoding compress BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Count each group: 4 B&#x27;s then 2 A&#x27;s, written 4B2A.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s1/ict-olympics",
+  "year": "S1",
+  "lang": "en",
+  "page": "s1/ict-olympics/04-exercises.html",
+  "index": 8
+ },
+ {
   "question": "Word est un programme pour…",
   "options": [
    "Envoyer des e-mails",
@@ -4388,6 +4541,159 @@ window.EEB3_EXAM_BANK = [
   "lang": "fr",
   "page": "s1/fr/data-protection-day-2027/02-exercises.html",
   "index": 9
+ },
+ {
+  "question": "Que vient ensuite : 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "Les écarts sont +3, +5, +7, +9, donc le suivant est +11 : 27 + 11 = 38.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana est avant Ben, Ben avant Cara, et Dan avant Ana. Qui est premier ?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan est avant Ana, qui est avant Ben, qui est avant Cara — donc Dan est premier.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Un chemin va à droite, en bas, à droite, en bas. Combien de déplacements ?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Compte les instructions : droite (1), bas (2), droite (3), bas (4).",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Trois lampes sont 101. L’interrupteur du milieu change les trois. Qu’obtient-on ?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Chaque lampe change : 1→0, 0→1, 1→0, ce qui donne 010.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un essai de code 2-4-1 reçoit ●●○. Qu’est-ce que ça veut dire ?",
+  "options": [
+   "Le code est exactement 2-4-1",
+   "Aucun chiffre n’est dans le code",
+   "Deux chiffres sont à la bonne place et un est dans le code mais à la mauvaise place",
+   "Les trois chiffres sont à la mauvaise place"
+  ],
+  "correct": 2,
+  "explanation": "Chaque ● est un bon chiffre à la bonne place et chaque ○ un bon chiffre à la mauvaise place.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Une pièce sur 9 est plus lourde. Peser d’abord 3 contre 3 est malin parce que…",
+  "options": [
+   "Ça utilise toutes les pièces",
+   "Quoi qu’il arrive, seules 3 pièces peuvent encore être la lourde",
+   "La balance penche toujours à gauche",
+   "9 est un nombre impair"
+  ],
+  "correct": 1,
+  "explanation": "Si un côté descend, la pièce lourde est dans ce groupe de 3 ; si c’est équilibré, elle est dans le groupe laissé de côté. Dans les deux cas il reste 3 suspectes.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Un robot exécute → → ↓. Où est-il par rapport au départ ?",
+  "options": [
+   "1 à droite et 2 en bas",
+   "3 à droite",
+   "Revenu au départ",
+   "2 à droite et 1 en bas"
+  ],
+  "correct": 3,
+  "explanation": "Deux déplacements à droite et un en bas : 2 colonnes à droite et 1 rangée en bas.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia a rouge ou bleu. Noah a bleu ou vert. Zoe doit avoir rouge. Qui a bleu ?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Personne"
+  ],
+  "correct": 1,
+  "explanation": "Zoe prend rouge. Il reste bleu et vert pour Mia et Noah, et Mia ne peut pas avoir vert. Donc Mia a bleu et Noah a vert.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Comment le codage par plages compresse-t-il BBBBAA ?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Compte chaque groupe : 4 B puis 2 A, écrit 4B2A.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s1/fr/ict-olympics",
+  "year": "S1",
+  "lang": "fr",
+  "page": "s1/fr/ict-olympics/04-exercises.html",
+  "index": 8
  },
  {
   "question": "Word es un programa para…",
@@ -6583,6 +6889,159 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "¿Qué sigue: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "Los saltos son +3, +5, +7, +9, así que el siguiente es +11: 27 + 11 = 38.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana va antes que Ben, Ben antes que Cara y Dan antes que Ana. ¿Quién es primero?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan va antes que Ana, que va antes que Ben, que va antes que Cara: Dan es primero.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Un camino va a la derecha, abajo, derecha, abajo. ¿Cuántos movimientos son?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Cuenta las instrucciones: derecha (1), abajo (2), derecha (3), abajo (4).",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Tres luces están 101. El interruptor del medio cambia las tres. ¿Qué queda?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Cada luz cambia: 1→0, 0→1, 1→0, y queda 010.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un intento de código 2-4-1 recibe ●●○. ¿Qué significa?",
+  "options": [
+   "El código es exactamente 2-4-1",
+   "Ningún dígito está en el código",
+   "Dos dígitos están en su sitio y uno está en el código pero en sitio equivocado",
+   "Los tres dígitos están en sitio equivocado"
+  ],
+  "correct": 2,
+  "explanation": "Cada ● es un dígito correcto en su sitio y cada ○ un dígito correcto en sitio equivocado.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Una de 9 monedas pesa más. Pesar primero 3 contra 3 es listo porque…",
+  "options": [
+   "Usa todas las monedas",
+   "Pase lo que pase, solo 3 monedas pueden ser la pesada",
+   "La balanza siempre baja a la izquierda",
+   "9 es un número impar"
+  ],
+  "correct": 1,
+  "explanation": "Si un lado baja, la moneda pesada está en ese grupo de 3; si se equilibra, está en el grupo apartado. En ambos casos quedan 3 sospechosas.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Un robot ejecuta → → ↓. ¿Dónde está respecto a la salida?",
+  "options": [
+   "1 a la derecha y 2 abajo",
+   "3 a la derecha",
+   "De vuelta en la salida",
+   "2 a la derecha y 1 abajo"
+  ],
+  "correct": 3,
+  "explanation": "Dos movimientos a la derecha y uno abajo: 2 columnas a la derecha y 1 fila abajo.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia tiene rojo o azul. Noah tiene azul o verde. Zoe tiene que tener rojo. ¿Quién tiene azul?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nadie"
+  ],
+  "correct": 1,
+  "explanation": "Zoe se queda el rojo. Quedan azul y verde para Mia y Noah, y Mia no puede tener verde. Así que Mia tiene azul y Noah verde.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "¿Cómo comprime la codificación por longitudes de serie BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Cuenta cada grupo: 4 B y luego 2 A, escrito 4B2A.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s1/es/ict-olympics",
+  "year": "S1",
+  "lang": "es",
+  "page": "s1/es/ict-olympics/04-exercises.html",
+  "index": 8
+ },
+ {
   "question": "Using styles (Title, Heading 1, Normal) means…",
   "options": [
    "The document prints faster",
@@ -8553,6 +9012,159 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s2/data-protection-day-2027/02-exercises.html",
   "index": 9
+ },
+ {
+  "question": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "The jumps are +3, +5, +7, +9, so the next jump is +11: 27 + 11 = 38.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana is before Ben, Ben is before Cara, and Dan is before Ana. Who is first?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan is before Ana, who is before Ben, who is before Cara — so Dan is first.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A path goes right, down, right, down. How many moves is that?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Count the instructions: right (1), down (2), right (3), down (4).",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Three lights are 101. The middle switch flips all three. What do you get?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Every light flips: 1→0, 0→1, 1→0, giving 010.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A code guess 2-4-1 gets ●●○. What does that mean?",
+  "options": [
+   "The code is exactly 2-4-1",
+   "No digit is in the code",
+   "Two digits are in the right place and one is in the code but in the wrong place",
+   "All three digits are in the wrong place"
+  ],
+  "correct": 2,
+  "explanation": "Each ● is a right digit in the right place and each ○ is a right digit in the wrong place.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "One of 9 coins is heavier. Weighing 3 against 3 first is smart because…",
+  "options": [
+   "It uses all the coins",
+   "Whatever happens, only 3 coins can still be the heavy one",
+   "The balance always tips left",
+   "9 is an odd number"
+  ],
+  "correct": 1,
+  "explanation": "If a side drops, the heavy coin is in that group of 3; if it balances, it is in the group left aside. Either way 3 suspects remain.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A robot runs → → ↓. Where is it compared with the start?",
+  "options": [
+   "1 right and 2 down",
+   "3 right",
+   "Back at the start",
+   "2 right and 1 down"
+  ],
+  "correct": 3,
+  "explanation": "Two right moves and one down move: 2 columns right and 1 row down.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia has red or blue. Noah has blue or green. Zoe must have red. Who has blue?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nobody"
+  ],
+  "correct": 1,
+  "explanation": "Zoe takes red. Blue and green are left for Mia and Noah, and Mia cannot have green, so Mia has blue and Noah has green.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "How does run-length encoding compress BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Count each group: 4 B&#x27;s then 2 A&#x27;s, written 4B2A.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s2/ict-olympics",
+  "year": "S2",
+  "lang": "en",
+  "page": "s2/ict-olympics/04-exercises.html",
+  "index": 8
  },
  {
   "question": "Utiliser les styles (Titre, Titre 1, Normal) signifie…",
@@ -10527,6 +11139,159 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "Que vient ensuite : 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "Les écarts sont +3, +5, +7, +9, donc le suivant est +11 : 27 + 11 = 38.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana est avant Ben, Ben avant Cara, et Dan avant Ana. Qui est premier ?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan est avant Ana, qui est avant Ben, qui est avant Cara — donc Dan est premier.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Un chemin va à droite, en bas, à droite, en bas. Combien de déplacements ?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Compte les instructions : droite (1), bas (2), droite (3), bas (4).",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Trois lampes sont 101. L’interrupteur du milieu change les trois. Qu’obtient-on ?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Chaque lampe change : 1→0, 0→1, 1→0, ce qui donne 010.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un essai de code 2-4-1 reçoit ●●○. Qu’est-ce que ça veut dire ?",
+  "options": [
+   "Le code est exactement 2-4-1",
+   "Aucun chiffre n’est dans le code",
+   "Deux chiffres sont à la bonne place et un est dans le code mais à la mauvaise place",
+   "Les trois chiffres sont à la mauvaise place"
+  ],
+  "correct": 2,
+  "explanation": "Chaque ● est un bon chiffre à la bonne place et chaque ○ un bon chiffre à la mauvaise place.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Une pièce sur 9 est plus lourde. Peser d’abord 3 contre 3 est malin parce que…",
+  "options": [
+   "Ça utilise toutes les pièces",
+   "Quoi qu’il arrive, seules 3 pièces peuvent encore être la lourde",
+   "La balance penche toujours à gauche",
+   "9 est un nombre impair"
+  ],
+  "correct": 1,
+  "explanation": "Si un côté descend, la pièce lourde est dans ce groupe de 3 ; si c’est équilibré, elle est dans le groupe laissé de côté. Dans les deux cas il reste 3 suspectes.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Un robot exécute → → ↓. Où est-il par rapport au départ ?",
+  "options": [
+   "1 à droite et 2 en bas",
+   "3 à droite",
+   "Revenu au départ",
+   "2 à droite et 1 en bas"
+  ],
+  "correct": 3,
+  "explanation": "Deux déplacements à droite et un en bas : 2 colonnes à droite et 1 rangée en bas.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia a rouge ou bleu. Noah a bleu ou vert. Zoe doit avoir rouge. Qui a bleu ?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Personne"
+  ],
+  "correct": 1,
+  "explanation": "Zoe prend rouge. Il reste bleu et vert pour Mia et Noah, et Mia ne peut pas avoir vert. Donc Mia a bleu et Noah a vert.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "Comment le codage par plages compresse-t-il BBBBAA ?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Compte chaque groupe : 4 B puis 2 A, écrit 4B2A.",
+  "subject": "Olympiades ICT",
+  "subjectKey": "s2/fr/ict-olympics",
+  "year": "S2",
+  "lang": "fr",
+  "page": "s2/fr/ict-olympics/04-exercises.html",
+  "index": 8
+ },
+ {
   "question": "Usar estilos (Título, Título 1, Normal) significa…",
   "options": [
    "El documento se imprime más rápido",
@@ -12497,6 +13262,159 @@ window.EEB3_EXAM_BANK = [
   "lang": "es",
   "page": "s2/es/data-protection-day-2027/02-exercises.html",
   "index": 9
+ },
+ {
+  "question": "¿Qué sigue: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "Los saltos son +3, +5, +7, +9, así que el siguiente es +11: 27 + 11 = 38.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana va antes que Ben, Ben antes que Cara y Dan antes que Ana. ¿Quién es primero?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan va antes que Ana, que va antes que Ben, que va antes que Cara: Dan es primero.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "Un camino va a la derecha, abajo, derecha, abajo. ¿Cuántos movimientos son?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Cuenta las instrucciones: derecha (1), abajo (2), derecha (3), abajo (4).",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Tres luces están 101. El interruptor del medio cambia las tres. ¿Qué queda?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Cada luz cambia: 1→0, 0→1, 1→0, y queda 010.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "Un intento de código 2-4-1 recibe ●●○. ¿Qué significa?",
+  "options": [
+   "El código es exactamente 2-4-1",
+   "Ningún dígito está en el código",
+   "Dos dígitos están en su sitio y uno está en el código pero en sitio equivocado",
+   "Los tres dígitos están en sitio equivocado"
+  ],
+  "correct": 2,
+  "explanation": "Cada ● es un dígito correcto en su sitio y cada ○ un dígito correcto en sitio equivocado.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "Una de 9 monedas pesa más. Pesar primero 3 contra 3 es listo porque…",
+  "options": [
+   "Usa todas las monedas",
+   "Pase lo que pase, solo 3 monedas pueden ser la pesada",
+   "La balanza siempre baja a la izquierda",
+   "9 es un número impar"
+  ],
+  "correct": 1,
+  "explanation": "Si un lado baja, la moneda pesada está en ese grupo de 3; si se equilibra, está en el grupo apartado. En ambos casos quedan 3 sospechosas.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "Un robot ejecuta → → ↓. ¿Dónde está respecto a la salida?",
+  "options": [
+   "1 a la derecha y 2 abajo",
+   "3 a la derecha",
+   "De vuelta en la salida",
+   "2 a la derecha y 1 abajo"
+  ],
+  "correct": 3,
+  "explanation": "Dos movimientos a la derecha y uno abajo: 2 columnas a la derecha y 1 fila abajo.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia tiene rojo o azul. Noah tiene azul o verde. Zoe tiene que tener rojo. ¿Quién tiene azul?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nadie"
+  ],
+  "correct": 1,
+  "explanation": "Zoe se queda el rojo. Quedan azul y verde para Mia y Noah, y Mia no puede tener verde. Así que Mia tiene azul y Noah verde.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "¿Cómo comprime la codificación por longitudes de serie BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Cuenta cada grupo: 4 B y luego 2 A, escrito 4B2A.",
+  "subject": "Olimpiadas ICT",
+  "subjectKey": "s2/es/ict-olympics",
+  "year": "S2",
+  "lang": "es",
+  "page": "s2/es/ict-olympics/04-exercises.html",
+  "index": 8
  },
  {
   "question": "Where is the centre of the Scratch stage, and which way do x and y grow?",
@@ -15083,6 +16001,159 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "The jumps are +3, +5, +7, +9, so the next jump is +11: 27 + 11 = 38.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana is before Ben, Ben is before Cara, and Dan is before Ana. Who is first?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan is before Ana, who is before Ben, who is before Cara — so Dan is first.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A path goes right, down, right, down. How many moves is that?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Count the instructions: right (1), down (2), right (3), down (4).",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Three lights are 101. The middle switch flips all three. What do you get?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Every light flips: 1→0, 0→1, 1→0, giving 010.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A code guess 2-4-1 gets ●●○. What does that mean?",
+  "options": [
+   "The code is exactly 2-4-1",
+   "No digit is in the code",
+   "Two digits are in the right place and one is in the code but in the wrong place",
+   "All three digits are in the wrong place"
+  ],
+  "correct": 2,
+  "explanation": "Each ● is a right digit in the right place and each ○ is a right digit in the wrong place.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "One of 9 coins is heavier. Weighing 3 against 3 first is smart because…",
+  "options": [
+   "It uses all the coins",
+   "Whatever happens, only 3 coins can still be the heavy one",
+   "The balance always tips left",
+   "9 is an odd number"
+  ],
+  "correct": 1,
+  "explanation": "If a side drops, the heavy coin is in that group of 3; if it balances, it is in the group left aside. Either way 3 suspects remain.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A robot runs → → ↓. Where is it compared with the start?",
+  "options": [
+   "1 right and 2 down",
+   "3 right",
+   "Back at the start",
+   "2 right and 1 down"
+  ],
+  "correct": 3,
+  "explanation": "Two right moves and one down move: 2 columns right and 1 row down.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia has red or blue. Noah has blue or green. Zoe must have red. Who has blue?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nobody"
+  ],
+  "correct": 1,
+  "explanation": "Zoe takes red. Blue and green are left for Mia and Noah, and Mia cannot have green, so Mia has blue and Noah has green.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "How does run-length encoding compress BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Count each group: 4 B&#x27;s then 2 A&#x27;s, written 4B2A.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s3/ict-olympics",
+  "year": "S3",
+  "lang": "en",
+  "page": "s3/ict-olympics/04-exercises.html",
+  "index": 8
+ },
+ {
   "question": "Where does the text inside <code>&lt;title&gt;</code> appear?",
   "options": [
    "In the browser tab (and in search results), not in the page itself",
@@ -16662,6 +17733,159 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s4/data-protection-day-2027/02-exercises.html",
   "index": 9
+ },
+ {
+  "question": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "The jumps are +3, +5, +7, +9, so the next jump is +11: 27 + 11 = 38.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana is before Ben, Ben is before Cara, and Dan is before Ana. Who is first?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan is before Ana, who is before Ben, who is before Cara — so Dan is first.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A path goes right, down, right, down. How many moves is that?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Count the instructions: right (1), down (2), right (3), down (4).",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Three lights are 101. The middle switch flips all three. What do you get?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Every light flips: 1→0, 0→1, 1→0, giving 010.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A code guess 2-4-1 gets ●●○. What does that mean?",
+  "options": [
+   "The code is exactly 2-4-1",
+   "No digit is in the code",
+   "Two digits are in the right place and one is in the code but in the wrong place",
+   "All three digits are in the wrong place"
+  ],
+  "correct": 2,
+  "explanation": "Each ● is a right digit in the right place and each ○ is a right digit in the wrong place.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "One of 9 coins is heavier. Weighing 3 against 3 first is smart because…",
+  "options": [
+   "It uses all the coins",
+   "Whatever happens, only 3 coins can still be the heavy one",
+   "The balance always tips left",
+   "9 is an odd number"
+  ],
+  "correct": 1,
+  "explanation": "If a side drops, the heavy coin is in that group of 3; if it balances, it is in the group left aside. Either way 3 suspects remain.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A robot runs → → ↓. Where is it compared with the start?",
+  "options": [
+   "1 right and 2 down",
+   "3 right",
+   "Back at the start",
+   "2 right and 1 down"
+  ],
+  "correct": 3,
+  "explanation": "Two right moves and one down move: 2 columns right and 1 row down.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia has red or blue. Noah has blue or green. Zoe must have red. Who has blue?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nobody"
+  ],
+  "correct": 1,
+  "explanation": "Zoe takes red. Blue and green are left for Mia and Noah, and Mia cannot have green, so Mia has blue and Noah has green.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "How does run-length encoding compress BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Count each group: 4 B&#x27;s then 2 A&#x27;s, written 4B2A.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s4/ict-olympics",
+  "year": "S4",
+  "lang": "en",
+  "page": "s4/ict-olympics/04-exercises.html",
+  "index": 8
  },
  {
   "question": "A field has <code>id=\"firstname\"</code> but no <code>name</code>. What happens when the form is sent?",
@@ -19265,6 +20489,159 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "The jumps are +3, +5, +7, +9, so the next jump is +11: 27 + 11 = 38.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana is before Ben, Ben is before Cara, and Dan is before Ana. Who is first?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan is before Ana, who is before Ben, who is before Cara — so Dan is first.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A path goes right, down, right, down. How many moves is that?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Count the instructions: right (1), down (2), right (3), down (4).",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Three lights are 101. The middle switch flips all three. What do you get?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Every light flips: 1→0, 0→1, 1→0, giving 010.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A code guess 2-4-1 gets ●●○. What does that mean?",
+  "options": [
+   "The code is exactly 2-4-1",
+   "No digit is in the code",
+   "Two digits are in the right place and one is in the code but in the wrong place",
+   "All three digits are in the wrong place"
+  ],
+  "correct": 2,
+  "explanation": "Each ● is a right digit in the right place and each ○ is a right digit in the wrong place.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "One of 9 coins is heavier. Weighing 3 against 3 first is smart because…",
+  "options": [
+   "It uses all the coins",
+   "Whatever happens, only 3 coins can still be the heavy one",
+   "The balance always tips left",
+   "9 is an odd number"
+  ],
+  "correct": 1,
+  "explanation": "If a side drops, the heavy coin is in that group of 3; if it balances, it is in the group left aside. Either way 3 suspects remain.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A robot runs → → ↓. Where is it compared with the start?",
+  "options": [
+   "1 right and 2 down",
+   "3 right",
+   "Back at the start",
+   "2 right and 1 down"
+  ],
+  "correct": 3,
+  "explanation": "Two right moves and one down move: 2 columns right and 1 row down.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia has red or blue. Noah has blue or green. Zoe must have red. Who has blue?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nobody"
+  ],
+  "correct": 1,
+  "explanation": "Zoe takes red. Blue and green are left for Mia and Noah, and Mia cannot have green, so Mia has blue and Noah has green.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "How does run-length encoding compress BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Count each group: 4 B&#x27;s then 2 A&#x27;s, written 4B2A.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s5/ict-olympics",
+  "year": "S5",
+  "lang": "en",
+  "page": "s5/ict-olympics/04-exercises.html",
+  "index": 8
+ },
+ {
   "question": "A school wants the fastest, most stable connection for 30 fixed classroom PCs, and a wireless link for the teacher's headset. Best pairing?",
   "options": [
    "WLAN for the PCs, Ethernet RJ45 for the headset",
@@ -20812,6 +22189,159 @@ window.EEB3_EXAM_BANK = [
   "index": 9
  },
  {
+  "question": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "The jumps are +3, +5, +7, +9, so the next jump is +11: 27 + 11 = 38.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana is before Ben, Ben is before Cara, and Dan is before Ana. Who is first?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan is before Ana, who is before Ben, who is before Cara — so Dan is first.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A path goes right, down, right, down. How many moves is that?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Count the instructions: right (1), down (2), right (3), down (4).",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Three lights are 101. The middle switch flips all three. What do you get?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Every light flips: 1→0, 0→1, 1→0, giving 010.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A code guess 2-4-1 gets ●●○. What does that mean?",
+  "options": [
+   "The code is exactly 2-4-1",
+   "No digit is in the code",
+   "Two digits are in the right place and one is in the code but in the wrong place",
+   "All three digits are in the wrong place"
+  ],
+  "correct": 2,
+  "explanation": "Each ● is a right digit in the right place and each ○ is a right digit in the wrong place.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "One of 9 coins is heavier. Weighing 3 against 3 first is smart because…",
+  "options": [
+   "It uses all the coins",
+   "Whatever happens, only 3 coins can still be the heavy one",
+   "The balance always tips left",
+   "9 is an odd number"
+  ],
+  "correct": 1,
+  "explanation": "If a side drops, the heavy coin is in that group of 3; if it balances, it is in the group left aside. Either way 3 suspects remain.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A robot runs → → ↓. Where is it compared with the start?",
+  "options": [
+   "1 right and 2 down",
+   "3 right",
+   "Back at the start",
+   "2 right and 1 down"
+  ],
+  "correct": 3,
+  "explanation": "Two right moves and one down move: 2 columns right and 1 row down.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia has red or blue. Noah has blue or green. Zoe must have red. Who has blue?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nobody"
+  ],
+  "correct": 1,
+  "explanation": "Zoe takes red. Blue and green are left for Mia and Noah, and Mia cannot have green, so Mia has blue and Noah has green.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "How does run-length encoding compress BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Count each group: 4 B&#x27;s then 2 A&#x27;s, written 4B2A.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s6/ict-olympics",
+  "year": "S6",
+  "lang": "en",
+  "page": "s6/ict-olympics/04-exercises.html",
+  "index": 8
+ },
+ {
   "question": "A museum wants a story visitors hear through headphones while looking at exhibits; no screens are allowed. Which format fits the brief best?",
   "options": [
    "A poster, because it is readable from three metres",
@@ -22289,5 +23819,158 @@ window.EEB3_EXAM_BANK = [
   "lang": "en",
   "page": "s7/data-protection-day-2027/02-exercises.html",
   "index": 9
+ },
+ {
+  "question": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "34",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "The jumps are +3, +5, +7, +9, so the next jump is +11: 27 + 11 = 38.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 0
+ },
+ {
+  "question": "Ana is before Ben, Ben is before Cara, and Dan is before Ana. Who is first?",
+  "options": [
+   "Ana",
+   "Ben",
+   "Cara",
+   "Dan"
+  ],
+  "correct": 3,
+  "explanation": "Dan is before Ana, who is before Ben, who is before Cara — so Dan is first.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 1
+ },
+ {
+  "question": "A path goes right, down, right, down. How many moves is that?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Count the instructions: right (1), down (2), right (3), down (4).",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 2
+ },
+ {
+  "question": "Three lights are 101. The middle switch flips all three. What do you get?",
+  "options": [
+   "111",
+   "010",
+   "000",
+   "101"
+  ],
+  "correct": 1,
+  "explanation": "Every light flips: 1→0, 0→1, 1→0, giving 010.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 3
+ },
+ {
+  "question": "A code guess 2-4-1 gets ●●○. What does that mean?",
+  "options": [
+   "The code is exactly 2-4-1",
+   "No digit is in the code",
+   "Two digits are in the right place and one is in the code but in the wrong place",
+   "All three digits are in the wrong place"
+  ],
+  "correct": 2,
+  "explanation": "Each ● is a right digit in the right place and each ○ is a right digit in the wrong place.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 4
+ },
+ {
+  "question": "One of 9 coins is heavier. Weighing 3 against 3 first is smart because…",
+  "options": [
+   "It uses all the coins",
+   "Whatever happens, only 3 coins can still be the heavy one",
+   "The balance always tips left",
+   "9 is an odd number"
+  ],
+  "correct": 1,
+  "explanation": "If a side drops, the heavy coin is in that group of 3; if it balances, it is in the group left aside. Either way 3 suspects remain.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 5
+ },
+ {
+  "question": "A robot runs → → ↓. Where is it compared with the start?",
+  "options": [
+   "1 right and 2 down",
+   "3 right",
+   "Back at the start",
+   "2 right and 1 down"
+  ],
+  "correct": 3,
+  "explanation": "Two right moves and one down move: 2 columns right and 1 row down.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 6
+ },
+ {
+  "question": "Mia has red or blue. Noah has blue or green. Zoe must have red. Who has blue?",
+  "options": [
+   "Noah",
+   "Mia",
+   "Zoe",
+   "Nobody"
+  ],
+  "correct": 1,
+  "explanation": "Zoe takes red. Blue and green are left for Mia and Noah, and Mia cannot have green, so Mia has blue and Noah has green.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 7
+ },
+ {
+  "question": "How does run-length encoding compress BBBBAA?",
+  "options": [
+   "B4A2",
+   "6BA",
+   "4B2A",
+   "2A4B"
+  ],
+  "correct": 2,
+  "explanation": "Count each group: 4 B&#x27;s then 2 A&#x27;s, written 4B2A.",
+  "subject": "ICT Olympics",
+  "subjectKey": "s7/ict-olympics",
+  "year": "S7",
+  "lang": "en",
+  "page": "s7/ict-olympics/04-exercises.html",
+  "index": 8
  }
 ];

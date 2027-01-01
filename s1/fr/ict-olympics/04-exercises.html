@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exercices — Olympiades ICT</title><meta name="description" content="Olympiades ICT — Neuf mini-jeux de logique, comme l’olympiade belge d’informatique et le concours Castor (Bebras)."><link rel="stylesheet" href="../../../assets/style.css"></head>
+<body><header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Ouvrir le menu">☰ Menu</button><a class="brand" href="../../../index.html">EEB3 ICT</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Mode sombre">☾ Sombre</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Navigation du cours"><a class="back" href="../index.html">← Matières de SS1</a><p class="course-name">Olympiades ICT</p><ol><li class="k-theory"><a href="index.html"><span>Commence ici</span></a></li><li class="k-theory"><a href="01-games-1-3.html"><span>Jeux 1–3</span></a></li><li class="k-theory"><a href="02-games-4-6.html"><span>Jeux 4–6</span></a></li><li class="k-theory"><a href="03-games-7-9.html"><span>Jeux 7–9</span></a></li><li class="k-exercises"><a href="04-exercises.html" class="active" aria-current="page"><span>Exercices</span></a></li><li class="k-summary"><a href="05-summary.html"><span class="badge">Summary</span><span>Résumé</span></a></li></ol><!-- ict-index-examen:exam-link-start --><p class="sidebar-exam"><a href="../../../exam.html?scope=s1%2Ffr%2Fict-olympics">Mode examen →</a></p><!-- ict-index-examen:exam-link-end --></aside><main class="content"><article><h1>Exercices</h1>
+<p class="crumb">Olympiades ICT · Jeux de logique</p>
+<p>Neuf questions dans le style des jeux. Une par jeu.</p>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>1.</strong> Que vient ensuite : 3, 6, 11, 18, 27, ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt" data-correct="true">38</button>
+    <button type="button" class="quiz-opt">34</button>
+    <button type="button" class="quiz-opt">36</button>
+    <button type="button" class="quiz-opt">40</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Les écarts sont +3, +5, +7, +9, donc le suivant est +11 : 27 + 11 = 38.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>2.</strong> Ana est avant Ben, Ben avant Cara, et Dan avant Ana. Qui est premier ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Ana</button>
+    <button type="button" class="quiz-opt">Ben</button>
+    <button type="button" class="quiz-opt">Cara</button>
+    <button type="button" class="quiz-opt" data-correct="true">Dan</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Dan est avant Ana, qui est avant Ben, qui est avant Cara — donc Dan est premier.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>3.</strong> Un chemin va à droite, en bas, à droite, en bas. Combien de déplacements ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">2</button>
+    <button type="button" class="quiz-opt">3</button>
+    <button type="button" class="quiz-opt" data-correct="true">4</button>
+    <button type="button" class="quiz-opt">5</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Compte les instructions : droite (1), bas (2), droite (3), bas (4).</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>4.</strong> Trois lampes sont 101. L’interrupteur du milieu change les trois. Qu’obtient-on ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">111</button>
+    <button type="button" class="quiz-opt" data-correct="true">010</button>
+    <button type="button" class="quiz-opt">000</button>
+    <button type="button" class="quiz-opt">101</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Chaque lampe change : 1→0, 0→1, 1→0, ce qui donne 010.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>5.</strong> Un essai de code 2-4-1 reçoit ●●○. Qu’est-ce que ça veut dire ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Le code est exactement 2-4-1</button>
+    <button type="button" class="quiz-opt">Aucun chiffre n’est dans le code</button>
+    <button type="button" class="quiz-opt" data-correct="true">Deux chiffres sont à la bonne place et un est dans le code mais à la mauvaise place</button>
+    <button type="button" class="quiz-opt">Les trois chiffres sont à la mauvaise place</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Chaque ● est un bon chiffre à la bonne place et chaque ○ un bon chiffre à la mauvaise place.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>6.</strong> Une pièce sur 9 est plus lourde. Peser d’abord 3 contre 3 est malin parce que…</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Ça utilise toutes les pièces</button>
+    <button type="button" class="quiz-opt" data-correct="true">Quoi qu’il arrive, seules 3 pièces peuvent encore être la lourde</button>
+    <button type="button" class="quiz-opt">La balance penche toujours à gauche</button>
+    <button type="button" class="quiz-opt">9 est un nombre impair</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Si un côté descend, la pièce lourde est dans ce groupe de 3 ; si c’est équilibré, elle est dans le groupe laissé de côté. Dans les deux cas il reste 3 suspectes.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>7.</strong> Un robot exécute → → ↓. Où est-il par rapport au départ ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">1 à droite et 2 en bas</button>
+    <button type="button" class="quiz-opt">3 à droite</button>
+    <button type="button" class="quiz-opt">Revenu au départ</button>
+    <button type="button" class="quiz-opt" data-correct="true">2 à droite et 1 en bas</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Deux déplacements à droite et un en bas : 2 colonnes à droite et 1 rangée en bas.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>8.</strong> Mia a rouge ou bleu. Noah a bleu ou vert. Zoe doit avoir rouge. Qui a bleu ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">Noah</button>
+    <button type="button" class="quiz-opt" data-correct="true">Mia</button>
+    <button type="button" class="quiz-opt">Zoe</button>
+    <button type="button" class="quiz-opt">Personne</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Zoe prend rouge. Il reste bleu et vert pour Mia et Noah, et Mia ne peut pas avoir vert. Donc Mia a bleu et Noah a vert.</div>
+</div>
+<div class="quiz" data-quiz>
+  <p class="quiz-q"><strong>9.</strong> Comment le codage par plages compresse-t-il BBBBAA ?</p>
+  <div class="quiz-options">
+    <button type="button" class="quiz-opt">B4A2</button>
+    <button type="button" class="quiz-opt">6BA</button>
+    <button type="button" class="quiz-opt" data-correct="true">4B2A</button>
+    <button type="button" class="quiz-opt">2A4B</button>
+  </div>
+  <p class="quiz-feedback" aria-live="polite"></p>
+  <div class="quiz-explain" hidden><strong>Explication:</strong> Compte chaque groupe : 4 B puis 2 A, écrit 4B2A.</div>
+</div>
+<div class="pager"><a class="prev" href="03-games-7-9.html" rel="prev"><small>← Précédent</small>Jeux 7–9</a><a class="next" href="05-summary.html" rel="next"><small>Suivant →</small>Résumé</a></div></article></main></div><script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script></body></html>

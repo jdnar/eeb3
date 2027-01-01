@@ -352,3 +352,44 @@ img, svg, video, iframe { max-width: 100%; }
   .sidebar .sidebar-exam, .s7-exam-grid { display: none !important; }
 }
 /* ict-index-examen:end */
+
+/* ict-olympics:start */
+/* ICT Olympics mini games (make_ict_olympics.py) */
+.olym-score { font-weight: 700; font-size: 1.1rem; }
+.olym-game { border: 1px solid var(--border); border-radius: 16px;
+  padding: 18px; margin: 0 0 26px; background: var(--bg-soft); }
+.olym-game.olym-done { border-color: var(--accent); }
+.olym-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.olym-btn { font: inherit; font-weight: 600; min-height: 44px; min-width: 44px;
+  padding: 10px 16px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--bg); color: var(--text); cursor: pointer; }
+.olym-btn:hover:not(:disabled), .olym-btn:focus-visible {
+  border-color: var(--accent); }
+.olym-btn:disabled { opacity: .45; cursor: default; }
+.olym-btn.selected { border: 2px solid var(--accent); }
+.olym-btn.olym-primary { background: var(--accent); color: #fff;
+  border-color: var(--accent); }
+.olym-opt { font-size: 1.15rem; }
+.olym-key { padding: 10px 8px; }
+.olym-coin { font-size: 1.05rem; }
+.olym-big { font-size: 1.6rem; font-weight: 700; letter-spacing: .04em; }
+.olym-status { font-weight: 600; color: var(--muted); }
+.olym-feedback { min-height: 1.5em; font-weight: 700; }
+.olym-feedback.ok { color: #15803d; }
+.olym-feedback.bad { color: #b91c1c; }
+.olym-hint, .olym-solution { border-left: 4px solid var(--accent);
+  padding: 8px 14px; margin: 10px 0; background: var(--bg); }
+.olym-grid { display: grid; gap: 8px; margin: 12px 0; }
+.olym-cell { min-height: 52px; min-width: 52px; font-size: 1.3rem;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border); border-radius: 12px;
+  background: var(--bg); color: var(--text); }
+button.olym-cell { cursor: pointer; font: inherit; font-size: 1.3rem; }
+.olym-cell.blocked { opacity: .55; }
+.olym-cell.trail { border-color: var(--accent); }
+.olym-cell.here { border: 3px solid var(--accent); font-weight: 700; }
+.olym-cell.light { font-size: 1.8rem; }
+.olym-clues li { margin: 4px 0; }
+.olym-person { font-weight: 700; min-width: 70px; align-self: center; }
+@media print { .olym-controls, .olym-row { display: none !important; } }
+/* ict-olympics:end */

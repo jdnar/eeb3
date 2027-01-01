@@ -31,7 +31,7 @@
   }
   function poolForScope(bank, scope) {
     if (scope === 's7-prebac' || scope === 's7-bac') {  // ict-prebac + ict-index-examen: core S7 questions
-      return bank.filter(function (entry) { return entry.year === 'S7' && entry.subjectKey !== 's7/data-protection-day-2027'; });
+      return bank.filter(function (entry) { return entry.year === 'S7' && entry.subjectKey !== 's7/data-protection-day-2027' && entry.subjectKey !== 's7/ict-olympics'; });
     }
     return bank.filter(function (entry) {
       var m = scope.match(/^(s[1-7])(?:-(en|fr|es))?$/);
