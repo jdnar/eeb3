@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title">
+<title id="title">Who Has Which Colour?</title>
+<rect width="260" height="240" rx="30" fill="#fce7f3"/>
+<circle cx="70" cy="66" r="26" fill="#f2a65a"/><path d="M34 150 a36 34 0 0 1 72 0 Z" fill="#dc2626"/><circle cx="190" cy="66" r="26" fill="#c68642"/><path d="M154 150 a36 34 0 0 1 72 0 Z" fill="#2563eb"/><circle cx="70" cy="192" r="24" fill="#dc2626"/><circle cx="130" cy="192" r="24" fill="#16a34a"/><circle cx="190" cy="192" r="24" fill="#2563eb"/><text x="130" y="96" text-anchor="middle" font-family="Arial" font-size="52" font-weight="700" fill="#2b1650">?</text>
+</svg>

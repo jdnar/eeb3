@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title">
+<title id="title">Labyrinthe du robot</title>
+<rect width="260" height="240" rx="30" fill="#e0e7ff"/>
+<rect x="34" y="34" width="192" height="172" rx="14" fill="#dbeafe"/><path d="M34 92 H150 M108 34 V150 M108 150 H226 M160 92 V206" stroke="#2563eb" stroke-width="13"/><rect x="52" y="52" width="42" height="34" rx="9" fill="#94a3b8"/><circle cx="66" cy="67" r="6" fill="#0ea5e9"/><circle cx="82" cy="67" r="6" fill="#0ea5e9"/><path d="M73 52 V38 M73 38 h16" stroke="#64748b" stroke-width="6" stroke-linecap="round"/><rect x="62" y="86" width="22" height="18" rx="5" fill="#64748b"/><path d="M188 150 l9 19 21 3 -15 15 3 21 -18 -10 -18 10 3 -21 -15 -15 21 -3 Z" fill="#f59e0b" stroke="#d97706" stroke-width="4"/>
+</svg>

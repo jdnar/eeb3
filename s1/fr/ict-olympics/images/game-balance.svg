@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title">
+<title id="title">Pièce lourde</title>
+<rect width="260" height="240" rx="30" fill="#fef3c7"/>
+<path d="M130 42 V196" stroke="#374151" stroke-width="11" stroke-linecap="round"/><path d="M36 76 L224 52" stroke="#374151" stroke-width="10" stroke-linecap="round"/><circle cx="130" cy="60" r="13" fill="#f59e0b"/><path d="M44 74 L16 128 M44 74 L72 128 M16 128 a30 16 0 0 0 56 0 Z" fill="none" stroke="#374151" stroke-width="7"/><path d="M216 54 L188 108 M216 54 L244 108 M188 108 a30 16 0 0 0 56 0 Z" fill="none" stroke="#374151" stroke-width="7"/><circle cx="36" cy="112" r="15" fill="#fbbf24" stroke="#d97706" stroke-width="5"/><circle cx="58" cy="116" r="13" fill="#fbbf24" stroke="#d97706" stroke-width="5"/><circle cx="216" cy="88" r="19" fill="#fbbf24" stroke="#b45309" stroke-width="6"/><text x="216" y="96" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#92400e">?</text><path d="M88 214 H172" stroke="#374151" stroke-width="12" stroke-linecap="round"/>
+</svg>

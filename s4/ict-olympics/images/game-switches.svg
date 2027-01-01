@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title">
+<title id="title">Light Switches</title>
+<rect width="260" height="240" rx="30" fill="#fef9c3"/>
+<g stroke="#d97706" stroke-width="7" stroke-linecap="round"><path d="M66 34 v18 M34 52 l13 13 M98 52 L85 65"/></g><circle cx="66" cy="96" r="38" fill="#fde047" stroke="#d97706" stroke-width="7"/><rect x="50" y="130" width="32" height="24" rx="5" fill="#6b7280"/><circle cx="170" cy="96" r="38" fill="#e5e7eb" stroke="#9ca3af" stroke-width="7"/><rect x="154" y="130" width="32" height="24" rx="5" fill="#6b7280"/><rect x="38" y="178" width="56" height="34" rx="10" fill="#2563eb"/><circle cx="80" cy="195" r="11" fill="#fff"/><rect x="142" y="178" width="56" height="34" rx="10" fill="#cbd5e1"/><circle cx="156" cy="195" r="11" fill="#fff"/>
+</svg>

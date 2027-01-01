@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" role="img" aria-labelledby="title">
+<title id="title">Nuestra mascota castor saludando</title>
+<rect width="320" height="280" rx="30" fill="#fef3c7"/>
+<path d="M0 238 Q80 218 160 238 T320 238 V280 H0 Z" fill="#7dd3fc"/>
+<g transform="translate(62 22) scale(1.0)">
+<ellipse cx="168" cy="178" rx="42" ry="26" fill="#7c4a21" transform="rotate(-24 168 178)"/>
+<path d="M138 158 L196 198 M150 148 L206 184 M128 172 L182 210" stroke="#5d3717" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="96" cy="150" rx="58" ry="62" fill="#a9713a"/>
+<ellipse cx="96" cy="168" rx="34" ry="40" fill="#e8c39a"/>
+<circle cx="52" cy="46" r="22" fill="#8a5a2b"/><circle cx="140" cy="46" r="22" fill="#8a5a2b"/>
+<circle cx="52" cy="46" r="10" fill="#e8c39a"/><circle cx="140" cy="46" r="10" fill="#e8c39a"/>
+<circle cx="96" cy="86" r="56" fill="#b57f45"/>
+<ellipse cx="96" cy="112" rx="34" ry="26" fill="#f0d2ab"/>
+<circle cx="74" cy="78" r="8" fill="#1f2937"/><circle cx="118" cy="78" r="8" fill="#1f2937"/>
+<circle cx="77" cy="75" r="2.6" fill="#ffffff"/><circle cx="121" cy="75" r="2.6" fill="#ffffff"/>
+<ellipse cx="96" cy="100" rx="11" ry="8" fill="#3f2a18"/>
+<path d="M96 108 Q96 118 84 120 M96 108 Q96 118 108 120" stroke="#3f2a18" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="84" y="118" width="11" height="20" rx="3" fill="#ffffff" stroke="#c9a876" stroke-width="2"/>
+<rect x="97" y="118" width="11" height="20" rx="3" fill="#ffffff" stroke="#c9a876" stroke-width="2"/>
+<circle cx="56" cy="104" r="9" fill="#f2a65a" opacity=".65"/>
+<circle cx="136" cy="104" r="9" fill="#f2a65a" opacity=".65"/>
+<path d="M44 140 Q18 128 14 104" stroke="#8a5a2b" stroke-width="17" fill="none" stroke-linecap="round"/>
+<path d="M148 140 Q176 124 178 98" stroke="#8a5a2b" stroke-width="17" fill="none" stroke-linecap="round"/>
+<ellipse cx="66" cy="212" rx="24" ry="10" fill="#7c4a21"/>
+<ellipse cx="128" cy="212" rx="24" ry="10" fill="#7c4a21"/>
+</g>
+<path d="M34 52 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2 Z" fill="#f59e0b"/>
+<path d="M282 38 l6 13 14 2 -10 10 2 14 -12 -7 -12 7 2 -14 -10 -10 14 -2 Z" fill="#f59e0b"/>
+</svg>

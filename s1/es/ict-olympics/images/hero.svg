@@ -1,10 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
 <title id="title">Olimpiadas ICT</title><desc id="desc">Nueve mini juegos de lógica, como la olimpiada belga de informática y el concurso Castor (Bebras).</desc>
-<rect width="640" height="400" rx="36" fill="#fff7e0"/>
-<circle cx="190" cy="150" r="72" fill="none" stroke="#2563eb" stroke-width="24"/>
-<circle cx="320" cy="150" r="72" fill="none" stroke="#111827" stroke-width="24"/>
-<circle cx="450" cy="150" r="72" fill="none" stroke="#dc2626" stroke-width="24"/>
-<circle cx="255" cy="222" r="72" fill="none" stroke="#f59e0b" stroke-width="24"/>
-<circle cx="385" cy="222" r="72" fill="none" stroke="#16a34a" stroke-width="24"/>
-<text x="320" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#2b1650">Olimpiadas ICT</text>
+<rect width="640" height="400" rx="36" fill="#e0f2fe"/>
+<circle cx="576" cy="58" r="36" fill="#fde047"/>
+<path d="M36 330 L76 238 L116 330 Z" fill="#16a34a"/><rect x="68" y="322" width="16" height="34" fill="#7c4a21"/>
+<path d="M520 330 L552 256 L584 330 Z" fill="#15803d"/><rect x="545" y="322" width="14" height="34" fill="#7c4a21"/>
+<path d="M0 344 Q80 322 160 344 T320 344 T480 344 T640 344 V400 H0 Z" fill="#7dd3fc"/>
+<path d="M0 368 Q80 350 160 368 T320 368 T480 368 T640 368" stroke="#0284c7" stroke-width="6" fill="none" stroke-linecap="round"/>
+<g transform="translate(66 92) scale(1.08)">
+<ellipse cx="168" cy="178" rx="42" ry="26" fill="#7c4a21" transform="rotate(-24 168 178)"/>
+<path d="M138 158 L196 198 M150 148 L206 184 M128 172 L182 210" stroke="#5d3717" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="96" cy="150" rx="58" ry="62" fill="#a9713a"/>
+<ellipse cx="96" cy="168" rx="34" ry="40" fill="#e8c39a"/>
+<circle cx="52" cy="46" r="22" fill="#8a5a2b"/><circle cx="140" cy="46" r="22" fill="#8a5a2b"/>
+<circle cx="52" cy="46" r="10" fill="#e8c39a"/><circle cx="140" cy="46" r="10" fill="#e8c39a"/>
+<circle cx="96" cy="86" r="56" fill="#b57f45"/>
+<ellipse cx="96" cy="112" rx="34" ry="26" fill="#f0d2ab"/>
+<circle cx="74" cy="78" r="8" fill="#1f2937"/><circle cx="118" cy="78" r="8" fill="#1f2937"/>
+<circle cx="77" cy="75" r="2.6" fill="#ffffff"/><circle cx="121" cy="75" r="2.6" fill="#ffffff"/>
+<ellipse cx="96" cy="100" rx="11" ry="8" fill="#3f2a18"/>
+<path d="M96 108 Q96 118 84 120 M96 108 Q96 118 108 120" stroke="#3f2a18" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="84" y="118" width="11" height="20" rx="3" fill="#ffffff" stroke="#c9a876" stroke-width="2"/>
+<rect x="97" y="118" width="11" height="20" rx="3" fill="#ffffff" stroke="#c9a876" stroke-width="2"/>
+<circle cx="56" cy="104" r="9" fill="#f2a65a" opacity=".65"/>
+<circle cx="136" cy="104" r="9" fill="#f2a65a" opacity=".65"/>
+<path d="M44 140 Q18 128 14 104" stroke="#8a5a2b" stroke-width="17" fill="none" stroke-linecap="round"/>
+<path d="M148 140 Q176 124 178 98" stroke="#8a5a2b" stroke-width="17" fill="none" stroke-linecap="round"/>
+<ellipse cx="66" cy="212" rx="24" ry="10" fill="#7c4a21"/>
+<ellipse cx="128" cy="212" rx="24" ry="10" fill="#7c4a21"/>
+</g>
+<circle cx="373" cy="128" r="46" fill="none" stroke="#2563eb" stroke-width="15"/><circle cx="438" cy="128" r="46" fill="none" stroke="#111827" stroke-width="15"/><circle cx="503" cy="128" r="46" fill="none" stroke="#dc2626" stroke-width="15"/><circle cx="405" cy="152" r="46" fill="none" stroke="#f59e0b" stroke-width="15"/><circle cx="471" cy="152" r="46" fill="none" stroke="#16a34a" stroke-width="15"/>
+<path d="M330 238 l10 22 24 3 -17 17 4 24 -21 -11 -21 11 4 -24 -17 -17 24 -3 Z" fill="#f59e0b"/>
+<path d="M540 220 l8 17 19 2 -14 13 3 19 -16 -9 -16 9 3 -19 -14 -13 19 -2 Z" fill="#f59e0b"/>
+<text x="438" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#2b1650">Olimpiadas ICT</text>
 </svg>

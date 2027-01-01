@@ -74,8 +74,19 @@
   }
   function refreshScore() {
     var els = document.querySelectorAll('.olym-score');
+    var total = totalScore();
     for (var i = 0; i < els.length; i++) {
-      els[i].textContent = UI.score + ': ' + totalScore() + ' / 180 ' + UI.points;
+      els[i].innerHTML = '';
+      var medal = document.createElement('img');
+      medal.src = 'images/medal.svg'; medal.alt = '';
+      els[i].appendChild(medal);
+      els[i].appendChild(el('span', '', UI.score + ': ' + total +
+        ' / 180 ' + UI.points));
+      var bar = el('span', 'olym-progress');
+      var fill = el('span', '');
+      fill.style.width = Math.round(total / 180 * 100) + '%';
+      bar.appendChild(fill);
+      els[i].appendChild(bar);
     }
   }
   function award(game, level) {
@@ -135,7 +146,15 @@
         board.innerHTML = '';
         board.appendChild(el('p', 'olym-status',
           UI.round + ' ' + (r + 1) + ' ' + UI.of + ' ' + rounds.length));
-        board.appendChild(el('p', 'olym-big', rounds[r].seq));
+        var seqEl = el('p', 'olym-big', '');
+        rounds[r].seq.split(' ').forEach(function (tok) {
+          var colours = { '▲': '#2563eb', '●': '#dc2626', '★': '#d97706',
+                          '☆': '#d97706', '■': '#16a34a', '?': '#7c3aed' };
+          var span = el('span', '', tok + ' ');
+          if (colours[tok]) span.style.color = colours[tok];
+          seqEl.appendChild(span);
+        });
+        board.appendChild(seqEl);
         var row = el('div', 'olym-row');
         rounds[r].opts.forEach(function (o, i) {
           row.appendChild(btn(o, 'olym-opt', function () {
@@ -189,11 +208,11 @@
         status.textContent = UI.orderNext + ' ' + (picked.length + 1) + '.';
         chosen.textContent = picked.length ? picked.join(' → ') : '—';
         Array.prototype.forEach.call(row.children, function (b) {
-          b.disabled = picked.indexOf(b.textContent) >= 0;
+          b.disabled = picked.indexOf(b.textContent.replace('🏃 ', '')) >= 0;
         });
       }
       data.names.forEach(function (n) {
-        row.appendChild(btn(n, 'olym-opt', function () {
+        row.appendChild(btn('🏃 ' + n, 'olym-opt olymp-runner', function () {
           picked.push(n); refresh();
           if (picked.length === data.answer.length) {
             if (picked.join() === data.answer.join()) ctx.win();
@@ -233,6 +252,7 @@
           rowStr.split('').forEach(function (cell, c) {
             var label = cell === '#' ? '✕' : cell === 'S' ? 'S' : cell === 'G' ? '★' : '·';
             var b = btn(label, 'olym-cell' + (cell === '#' ? ' blocked' : '') +
+              (cell === 'G' ? ' goal' : '') +
               (trail[r + ',' + c] ? ' trail' : '') +
               (pos[0] === r && pos[1] === c ? ' here' : ''), function () {
               if (cell === '#') return;
@@ -365,7 +385,25 @@
       var state = [], weighsLeft = 2, accusing = false, done = false;
       for (var i = 0; i < n; i++) state.push(0); // 0 aside, 1 left, 2 right
       var status = el('p', 'olym-status', '');
+      var beam = el('div', 'olym-beam');
+      beam.innerHTML = '<svg viewBox="0 0 340 130" role="img" aria-label="⚖">' +
+        '<path d="M170 18 V104" stroke="#374151" stroke-width="9" stroke-linecap="round"/>' +
+        '<g class="olym-beam-bar"><path d="M36 34 H304" stroke="#374151" stroke-width="8" stroke-linecap="round"/>' +
+        '<path d="M52 34 L28 84 M52 34 L76 84 M28 84 a26 14 0 0 0 48 0 Z" fill="none" stroke="#374151" stroke-width="6"/>' +
+        '<path d="M288 34 L264 84 M288 34 L312 84 M264 84 a26 14 0 0 0 48 0 Z" fill="none" stroke="#374151" stroke-width="6"/>' +
+        '<circle cx="52" cy="72" r="13" fill="#fbbf24" stroke="#d97706" stroke-width="4"/>' +
+        '<circle cx="288" cy="72" r="13" fill="#fbbf24" stroke="#d97706" stroke-width="4"/></g>' +
+        '<circle cx="170" cy="34" r="11" fill="#f59e0b"/>' +
+        '<path d="M118 118 H222" stroke="#374151" stroke-width="10" stroke-linecap="round"/></svg>';
       var row = el('div', 'olym-row');
+      function tilt(deg) {
+        var bar = beam.querySelector('.olym-beam-bar');
+        if (bar) {
+          bar.style.transformOrigin = '170px 34px';
+          bar.style.transform = 'rotate(' + deg + 'deg)';
+          bar.style.transition = 'transform .45s';
+        }
+      }
       function refresh() {
         status.textContent = UI.weighs + ': ' + weighsLeft +
           (accusing ? ' — ' + UI.accuse : '');
@@ -400,8 +438,9 @@
         }
         weighsLeft--;
         var msg = UI.balanced;
-        if (state[heavy] === 1) msg = UI.leftHeavy;
-        if (state[heavy] === 2) msg = UI.rightHeavy;
+        tilt(0);
+        if (state[heavy] === 1) { msg = UI.leftHeavy; tilt(-7); }
+        if (state[heavy] === 2) { msg = UI.rightHeavy; tilt(7); }
         ctx.feedback(msg, true); refresh();
       }));
       var modeBtn = btn(UI.accuse, '', function () {
@@ -410,7 +449,8 @@
         refresh();
       });
       controls.appendChild(modeBtn);
-      board.appendChild(status); board.appendChild(row); board.appendChild(controls);
+      board.appendChild(status); board.appendChild(beam);
+      board.appendChild(row); board.appendChild(controls);
       refresh();
     }
   };
@@ -539,11 +579,17 @@
       data.people.forEach(function (person, i) {
         var row = el('div', 'olym-row');
         row.appendChild(el('span', 'olym-person', person));
+        var swatches = ['#dc2626', '#2563eb', '#16a34a', '#eab308',
+                        '#ea580c', '#7c3aed'];
         var b = btn('?', 'olym-opt', function () {
           var pool = data.answer.slice();
           var cur = pool.indexOf(choice[i]);
           choice[i] = pool[(cur + 1) % pool.length];
-          b.textContent = colours[choice[i]];
+          b.innerHTML = '';
+          var dot = el('span', 'olym-swatch');
+          dot.style.background = swatches[choice[i]];
+          b.appendChild(dot);
+          b.appendChild(document.createTextNode(colours[choice[i]]));
         });
         row.appendChild(b);
         rows.appendChild(row);
@@ -630,7 +676,7 @@
     var level = 1;
     var controls = el('div', 'olym-row olymp-controls');
     var lvl1 = btn(UI.level1, 'olym-level selected', function () { setLevel(1); });
-    var lvl2 = btn(UI.level2, 'olym-level', function () { setLevel(2); });
+    var lvl2 = btn('★ ' + UI.level2, 'olym-level olymp-challenge', function () { setLevel(2); });
     controls.appendChild(lvl1); controls.appendChild(lvl2);
     controls.appendChild(btn(UI.hint, '', function () {
       hintEl.textContent = game.hint[level][lang];
@@ -658,7 +704,12 @@
         },
         win: function () {
           award(id, n);
-          feedbackEl.textContent = UI.correct + ' (+10 ' + UI.points + ')';
+          feedbackEl.innerHTML = '';
+          var medal = document.createElement('img');
+          medal.src = 'images/medal.svg'; medal.alt = '';
+          feedbackEl.appendChild(medal);
+          feedbackEl.appendChild(el('span', '',
+            UI.correct + ' (+10 ' + UI.points + ')'));
           feedbackEl.className = 'olym-feedback ok';
           section.classList.add('olym-done');
         }

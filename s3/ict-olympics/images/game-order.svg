@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title">
+<title id="title">Finish Line</title>
+<rect width="260" height="240" rx="30" fill="#dcfce7"/>
+<rect x="176" y="36" width="10" height="150" fill="#374151"/><path d="M186 40 h62 v38 h-62 Z" fill="#111827"/><path d="M186 40 h21 v19 h-21 Z M228 40 h20 v19 h-20 Z M207 59 h21 v19 h-21 Z" fill="#ffffff"/><circle cx="62" cy="76" r="18" fill="#f2a65a"/><path d="M62 94 L46 138 L78 128 L96 160 M46 138 L26 172 M62 106 L96 96 M62 106 L34 126" stroke="#2563eb" stroke-width="13" fill="none" stroke-linecap="round"/><circle cx="128" cy="118" r="14" fill="#f2a65a"/><path d="M128 132 L116 164 L142 158 L154 184 M116 164 L100 190" stroke="#dc2626" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M24 208 H240" stroke="#16a34a" stroke-width="8" stroke-linecap="round"/>
+</svg>

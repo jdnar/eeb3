@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img" aria-labelledby="title">
+<title id="title">Medalla de oro</title>
+<path d="M62 8 L92 92 L64 104 L34 20 Z" fill="#2563eb"/>
+<path d="M138 8 L108 92 L136 104 L166 20 Z" fill="#dc2626"/>
+<circle cx="100" cy="152" r="72" fill="#fbbf24" stroke="#d97706" stroke-width="8"/>
+<circle cx="100" cy="152" r="52" fill="#fde68a"/>
+<path d="M100 112 l13 27 30 4 -22 21 5 30 -26 -14 -26 14 5 -30 -22 -21 30 -4 Z" fill="#d97706"/>
+</svg>

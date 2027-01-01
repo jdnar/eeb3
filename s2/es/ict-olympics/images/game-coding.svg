@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title">
+<title id="title">Rompecódigos</title>
+<rect width="260" height="240" rx="30" fill="#ede9fe"/>
+<rect x="34" y="56" width="86" height="58" rx="14" fill="#dbeafe"/><text x="77" y="96" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#1d4ed8">AAA</text><path d="M128 85 H162 M150 70 L166 85 L150 100" stroke="#16a34a" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="176" y="56" width="58" height="58" rx="14" fill="#dcfce7"/><text x="205" y="96" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#15803d">3A</text><rect x="54" y="142" width="152" height="56" rx="14" fill="#fef3c7"/><text x="130" y="180" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#b45309">KHOOR → ?</text>
+</svg>

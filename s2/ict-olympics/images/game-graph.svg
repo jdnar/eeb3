@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title">
+<title id="title">Shortest Path</title>
+<rect width="260" height="240" rx="30" fill="#e0f2fe"/>
+<path d="M56 180 L112 116 L168 148 L214 66" stroke="#16a34a" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="2 16"/><path d="M56 180 L112 64 L214 66 M112 116 L112 64 M168 148 L168 196 L56 180" stroke="#94a3b8" stroke-width="6" fill="none"/><circle cx="56" cy="180" r="24" fill="#2563eb"/><text x="56" y="190" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#fff">S</text><circle cx="112" cy="116" r="17" fill="#f59e0b"/><circle cx="168" cy="148" r="17" fill="#f59e0b"/><circle cx="112" cy="64" r="15" fill="#cbd5e1"/><circle cx="168" cy="196" r="15" fill="#cbd5e1"/><path d="M214 34 l10 22 24 3 -17 17 4 24 -21 -11 -21 11 4 -24 -17 -17 24 -3 Z" fill="#f59e0b" stroke="#d97706" stroke-width="4"/>
+</svg>

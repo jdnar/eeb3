@@ -1,10 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
 <title id="title">ICT Olympics</title>
-<rect width="240" height="240" rx="34" fill="#fff7e0"/>
-<circle cx="72" cy="92" r="34" fill="none" stroke="#2563eb" stroke-width="13"/>
-<circle cx="120" cy="92" r="34" fill="none" stroke="#111827" stroke-width="13"/>
-<circle cx="168" cy="92" r="34" fill="none" stroke="#dc2626" stroke-width="13"/>
-<circle cx="96" cy="126" r="34" fill="none" stroke="#f59e0b" stroke-width="13"/>
-<circle cx="144" cy="126" r="34" fill="none" stroke="#16a34a" stroke-width="13"/>
-<text x="120" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#2b1650">ICT ★</text>
+<rect width="240" height="240" rx="34" fill="#e0f2fe"/>
+<circle cx="204" cy="38" r="22" fill="#fde047"/>
+<path d="M0 196 Q60 176 120 196 T240 196 V240 H0 Z" fill="#7dd3fc"/>
+<g transform="translate(4 14) scale(0.68)">
+<ellipse cx="168" cy="178" rx="42" ry="26" fill="#7c4a21" transform="rotate(-24 168 178)"/>
+<path d="M138 158 L196 198 M150 148 L206 184 M128 172 L182 210" stroke="#5d3717" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="96" cy="150" rx="58" ry="62" fill="#a9713a"/>
+<ellipse cx="96" cy="168" rx="34" ry="40" fill="#e8c39a"/>
+<circle cx="52" cy="46" r="22" fill="#8a5a2b"/><circle cx="140" cy="46" r="22" fill="#8a5a2b"/>
+<circle cx="52" cy="46" r="10" fill="#e8c39a"/><circle cx="140" cy="46" r="10" fill="#e8c39a"/>
+<circle cx="96" cy="86" r="56" fill="#b57f45"/>
+<ellipse cx="96" cy="112" rx="34" ry="26" fill="#f0d2ab"/>
+<circle cx="74" cy="78" r="8" fill="#1f2937"/><circle cx="118" cy="78" r="8" fill="#1f2937"/>
+<circle cx="77" cy="75" r="2.6" fill="#ffffff"/><circle cx="121" cy="75" r="2.6" fill="#ffffff"/>
+<ellipse cx="96" cy="100" rx="11" ry="8" fill="#3f2a18"/>
+<path d="M96 108 Q96 118 84 120 M96 108 Q96 118 108 120" stroke="#3f2a18" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="84" y="118" width="11" height="20" rx="3" fill="#ffffff" stroke="#c9a876" stroke-width="2"/>
+<rect x="97" y="118" width="11" height="20" rx="3" fill="#ffffff" stroke="#c9a876" stroke-width="2"/>
+<circle cx="56" cy="104" r="9" fill="#f2a65a" opacity=".65"/>
+<circle cx="136" cy="104" r="9" fill="#f2a65a" opacity=".65"/>
+<path d="M44 140 Q18 128 14 104" stroke="#8a5a2b" stroke-width="17" fill="none" stroke-linecap="round"/>
+<path d="M148 140 Q176 124 178 98" stroke="#8a5a2b" stroke-width="17" fill="none" stroke-linecap="round"/>
+<ellipse cx="66" cy="212" rx="24" ry="10" fill="#7c4a21"/>
+<ellipse cx="128" cy="212" rx="24" ry="10" fill="#7c4a21"/>
+</g>
+<circle cx="148" cy="152" r="20" fill="none" stroke="#2563eb" stroke-width="8"/><circle cx="176" cy="152" r="20" fill="none" stroke="#111827" stroke-width="8"/><circle cx="204" cy="152" r="20" fill="none" stroke="#dc2626" stroke-width="8"/><circle cx="162" cy="162" r="20" fill="none" stroke="#f59e0b" stroke-width="8"/><circle cx="190" cy="162" r="20" fill="none" stroke="#16a34a" stroke-width="8"/>
+<text x="120" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#2b1650">ICT ★</text>
 </svg>
